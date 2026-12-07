@@ -1,0 +1,14 @@
+{
+ "note": "The line printed by the unmodified official evaluate.py when run on each predictions file in predictions/ (see reproduction.md).",
+ "by_arm_model": {
+  "tuned-sonnet": "AUPR: 0.567, Precision at 80% Recall: 0.422, Precision at 90% Recall: 0.000",
+  "tuned-haiku": "AUPR: 0.418, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000",
+  "tuned-opus": "AUPR: 0.554, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000",
+  "native-sonnet": "AUPR: 0.565, Precision at 80% Recall: 0.430, Precision at 90% Recall: 0.000",
+  "native-haiku": "AUPR: 0.383, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000",
+  "native-opus": "AUPR: 0.523, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000",
+  "default-sonnet": "AUPR: 0.596, Precision at 80% Recall: 0.373, Precision at 90% Recall: 0.000",
+  "default-haiku": "AUPR: 0.386, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000",
+  "default-opus": "AUPR: 0.575, Precision at 80% Recall: 0.000, Precision at 90% Recall: 0.000"
+ }
+}
