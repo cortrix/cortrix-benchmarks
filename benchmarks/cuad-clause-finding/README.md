@@ -26,27 +26,58 @@ The upstream CUAD data and the official `evaluate.py` are **not** in this reposi
 
 ## Requirements
 
-- Python 3.10 or later; `python3 -m pip install -r benchmarks/cuad-clause-finding/requirements.txt`.
-- The CUAD files from [github.com/TheAtticusProject/cuad](https://github.com/TheAtticusProject/cuad) at commit `67faa0e6023b04fcaae6cc09497ab00e5d63a2a2`: `data.zip`, `evaluate.py`, `category_descriptions.csv`. `python3 benchmarks/cuad-clause-finding/runner/prepare_data.py --urls` prints the URLs, sizes and SHA-256 values.
-- For the Cortrix arm: a Cortrix server built from commit [`62e6fd3`](https://github.com/cortrix/cortrix/commit/62e6fd3d04c87f8ece320f74832cf5df59a896bd) in its default configuration (later commits change the query path), and `cortrix-mcp` from commit `e7122e89310fff0d4a733614d898f0794cdee270`:
+- Python 3.10 or later. Create and activate a virtual environment first, then install the requirements into it:
 
   ```bash
-  python3 -m pip install "git+https://github.com/cortrix/cortrix.git@e7122e89310fff0d4a733614d898f0794cdee270#subdirectory=cortrix-mcp"
+  python3 -m venv .venv
+  source .venv/bin/activate
+  python -m pip install -r benchmarks/cuad-clause-finding/requirements.txt
   ```
 
-  A server instance holds at most 64 namespaces by default and the benchmark needs one per contract, so the 102 test contracts need at least two instances. The measured `cortrix-mcp` build differs from this pin only in the description of one parameter; see the bundle manifest.
-- Claude Code 2.1.332 (`claude --version`), logged in. The study disabled the auto-updater; set `DISABLE_AUTOUPDATER=1` yourself. The runner refuses another version unless you pass `--allow-client-version-mismatch`.
+  Run every command below with that interpreter (`python` while the environment is active). The `cortrix-mcp` console script installed below must come from the same environment.
+- The CUAD files from [github.com/TheAtticusProject/cuad](https://github.com/TheAtticusProject/cuad) at commit `67faa0e6023b04fcaae6cc09497ab00e5d63a2a2`: `data.zip`, `evaluate.py`, `category_descriptions.csv`. `python benchmarks/cuad-clause-finding/runner/prepare_data.py --urls` prints the URLs, sizes and SHA-256 values.
+- For the Cortrix arm: a Cortrix server built from commit [`62e6fd3`](https://github.com/cortrix/cortrix/commit/62e6fd3d04c87f8ece320f74832cf5df59a896bd) in its default configuration (later commits change the query path), and `cortrix-mcp` from commit `e7122e89310fff0d4a733614d898f0794cdee270`. See the next two subsections.
+
+  A server instance holds at most 64 namespaces by default and the benchmark needs one per contract, so the 102 test contracts need at least two instances; that is why the full run uses several instances. The measured `cortrix-mcp` build differs from this pin only in the description of one parameter; see the bundle manifest.
+- Claude Code 2.1.332 (`claude --version`), logged in. The study disabled the auto-updater; set `DISABLE_AUTOUPDATER=1` yourself. This client version is pinned. The runner refuses another version unless you pass `--allow-client-version-mismatch`; a run with a newer client is marked as not comparable with the published results.
 - A working directory outside any directory that contains `AGENTS.md`, `CLAUDE.md` or a `.claude` folder, your home directory included. The isolation check looks at every parent of a session's directory and marks the session invalid if it finds one.
 
 Sessions spend model usage. A dry run starts nothing and costs nothing.
 
+### Build and start the Cortrix server
+
+You need Git, Docker with Docker Compose, `curl`, and local space for the image, the build cache and about 1.17 GB of model assets. Clone the repository, check out the pinned commit, then build and start the stack with the Docker Compose file the repository ships:
+
+```bash
+git clone https://github.com/cortrix/cortrix.git
+cd cortrix
+git checkout 62e6fd3d04c87f8ece320f74832cf5df59a896bd
+CORTRIX_SOURCE_REVISION="$(git rev-parse HEAD)" CORTRIX_HTTP_PORT=8080 \
+  docker compose -f deploy/docker-compose.yml up --build --wait
+curl -fsS http://127.0.0.1:8080/api/v1/system/health/ready
+```
+
+The image is built from `deploy/Dockerfile`; Compose waits until the API, the embedding model and the reranker model are ready. The server listens on `127.0.0.1` only and has no authentication. Nothing else needs configuring: the benchmark uses the server's default configuration, which loads both the embedding model and the reranker. The `tuned` arm turns reranking off per query (`rerank=false` in its first call), so that needs no server setting; the `default` arm leaves reranking on.
+
+On the first start the server downloads about 1.17 GB of model assets (the embedding model and the reranker), so the machine needs network access to the model sources and the first start can take several minutes. Later starts reuse the `cortrix-data` Docker volume. The Quick Start fixture also creates a namespace named `demo`, which counts toward the 64-namespace limit. To stop the server, run `docker compose -f deploy/docker-compose.yml down` in the same directory; add `--volumes` to delete the data and the downloaded models too.
+
+The port is arbitrary: the examples use `8080` because it is the scripts' default `--base-url`. Use any free port and pass the same URL to `ingest.py` and `run_cell.py`. For a second instance, start another stack from the same clone on another port with its own Compose project name, for example `CORTRIX_HTTP_PORT=8081 docker compose -p cortrix-2 -f deploy/docker-compose.yml up --build --wait`.
+
+### Install `cortrix-mcp`
+
+```bash
+python -m pip install "git+https://github.com/cortrix/cortrix.git@e7122e89310fff0d4a733614d898f0794cdee270#subdirectory=cortrix-mcp"
+```
+
+This installs the `cortrix-mcp` console script into the active virtual environment. `run_cell.py` looks for it on `PATH`, so keep the environment active when you run the benchmark, or pass the script's full path with `--mcp-command /path/to/.venv/bin/cortrix-mcp`.
+
 ## Check everything without a model
 
 ```bash
-python3 benchmarks/cuad-clause-finding/runner/prepare_data.py --zip <path>/data.zip --out-dir <data dir>
-python3 benchmarks/cuad-clause-finding/runner/sample_cells.py check --test-json <data dir>/test.json
-python3 -m pytest -q benchmarks/cuad-clause-finding/tests
-python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py results/published/cuad-test840-claude-2026-12-v1
+python benchmarks/cuad-clause-finding/runner/prepare_data.py --zip <path>/data.zip --out-dir <data dir>
+python benchmarks/cuad-clause-finding/runner/sample_cells.py check --test-json <data dir>/test.json
+python -m unittest discover -s benchmarks/cuad-clause-finding/tests
+python benchmarks/cuad-clause-finding/tools/validate_bundle.py results/published/cuad-test840-claude-2026-12-v1
 ```
 
 `prepare_data.py` verifies the size and SHA-256 of `data.zip` and of `test.json`. `sample_cells.py check` recomputes the 840-cell draw from the data and compares it with `cells/test840.json`. The tests run offline; set `CUAD_EVALUATE_PY` and `CUAD_CATEGORY_DESCRIPTIONS` to the upstream files to let them also compare the reimplementation with the official script on random inputs. The last command recomputes the published analysis.
@@ -55,26 +86,26 @@ python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py results/publishe
 
 A bounded rerun checks that your installation reproduces the pipeline end to end. It does not reproduce the published numbers: a sample of a few cells is far too small, and a session is not deterministic. The first 6 cells of `cells/test840.json` belong to one contract, so one instance and one ingest are enough.
 
-1. Start a Cortrix server (commit `62e6fd3`, default configuration) at `http://127.0.0.1:8080` and ingest the contract of those cells:
+1. Start a Cortrix server as described above (commit `62e6fd3`, default configuration) at `http://127.0.0.1:8080` and ingest the contract of those cells. To ingest the contracts of chosen cells instead of the first N, repeat `--cell <cell id>` with the `qa_id` values of `cells/test840.json` (the same ids `run_cell.py --cell` takes). It combines with `--limit-cells` (the union is ingested), `--instances` and `--shard`:
 
    ```bash
-   python3 benchmarks/cuad-clause-finding/runner/ingest.py --test-json <data dir>/test.json \
+   python benchmarks/cuad-clause-finding/runner/ingest.py --test-json <data dir>/test.json \
      --out-dir <work dir>/ingest --base-url http://127.0.0.1:8080 --instances 1 --limit-cells 6
    ```
 
 2. Look at exactly what would run. This prints the command, the MCP configuration, the environment keys and the prompt for each cell, and starts nothing:
 
    ```bash
-   python3 benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
+   python benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
      --work-dir <work dir> --arm cortrix --config tuned --model haiku --limit-cells 6 --dry-run
    ```
 
-3. Run the same cells in both arms, for example with Haiku (6 sessions per arm):
+3. Run the same cells in both arms, for example with Haiku (6 sessions per arm). `run_cell.py` also takes `--claude <path>` for a Claude Code binary that is not `claude` on `PATH`, and `--mcp-command <path>` for a `cortrix-mcp` script that is not on `PATH`:
 
    ```bash
-   python3 benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
+   python benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
      --work-dir <work dir> --arm cortrix --config tuned --model haiku --limit-cells 6 --base-url http://127.0.0.1:8080
-   python3 benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
+   python benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
      --work-dir <work dir> --arm native --model haiku --limit-cells 6
    ```
 
@@ -83,7 +114,7 @@ A bounded rerun checks that your installation reproduces the pipeline end to end
 4. Score each arm. The scorer pairs on valid sessions and assigns probabilities over exactly the sessions it scores:
 
    ```bash
-   python3 benchmarks/cuad-clause-finding/runner/score.py sessions --test-json <data dir>/test.json \
+   python benchmarks/cuad-clause-finding/runner/score.py sessions --test-json <data dir>/test.json \
      --evaluate-py <path>/evaluate.py --category-descriptions <path>/category_descriptions.csv \
      --python <python with numpy, pandas and scikit-learn> \
      --sessions <work dir>/sessions/tuned-haiku --paired-with <work dir>/sessions/native-haiku \
@@ -91,6 +122,21 @@ A bounded rerun checks that your installation reproduces the pipeline end to end
    ```
 
    With only a few cells, AUPR and precision at recall are not meaningful; read the per-cell counts in `scores.json` and the spans in each session's `postprocess.json`.
+
+### Smoke test
+
+To check cheaply that the setup works, run 2 cells in 2 arms for one model, which is 4 sessions. The first 2 cells belong to one contract, so one instance and one ingest are enough:
+
+```bash
+python benchmarks/cuad-clause-finding/runner/ingest.py --test-json <data dir>/test.json \
+  --out-dir <work dir>/ingest --base-url http://127.0.0.1:8080 --instances 1 --limit-cells 2
+python benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
+  --work-dir <work dir> --arm cortrix --config tuned --model haiku --limit-cells 2 --base-url http://127.0.0.1:8080
+python benchmarks/cuad-clause-finding/runner/run_cell.py --test-json <data dir>/test.json \
+  --work-dir <work dir> --arm native --model haiku --limit-cells 2
+```
+
+If both arms leave valid sessions (`metrics.json` says `"valid": true`), the setup works. Scores on 2 cells are meaningless: do not read anything into them. To pick other cells, pass the same `--cell <cell id>` options to `ingest.py` and `run_cell.py` (with `--instances 1`).
 
 For the whole sample, ingest the 102 contracts over two instances (`--instances 2 --shard 1` and `--shard 2`, one run each) and pass both `--base-url` values to `run_cell.py` in shard order, without `--limit-cells`. That is 840 sessions per arm and model. The published tuned run, 2,520 sessions with four in parallel, took about 2.3 hours; `run_cell.py` runs sessions one at a time, so parallelize by starting several processes on disjoint `--cell` selections or by adapting the loop.
 
@@ -105,7 +151,7 @@ For the whole sample, ingest the 102 contracts over two instances (`--instances 
 - `answer.txt`: the agent's final answer, exactly the JSON the prompt asks for;
 - for the Cortrix arm, `queries.jsonl`: the recording proxy's log of the `/api/v1/query` calls the agent made. `query_recorder.Recorder(base_url, log_path)` is a ready proxy: point the agent's Cortrix connection at the URL it returns. Without the log, passages inside one confidence level are ordered by text instead of by retrieval score, and the AUPR is not comparable with the published Cortrix arms.
 
-Then run `python3 benchmarks/cuad-clause-finding/runner/postprocess.py --test-json <data dir>/test.json <session folders>` and `score.py sessions` as above. The prompts are in `prompts/`; `prompts/task-cortrix.md` is a template filled by `common.cortrix_prompt`, `prompts/task-native.md` by `common.native_prompt`. Tool surface: the Cortrix arm allows `cortrix_query`, `cortrix_list_documents`, `cortrix_document_status` and `cortrix_find_documents` and nothing else; the native arm allows Read, Grep and Glob over `contract.txt`.
+Then run `python benchmarks/cuad-clause-finding/runner/postprocess.py --test-json <data dir>/test.json <session folders>` and `score.py sessions` as above. The prompts are in `prompts/`; `prompts/task-cortrix.md` is a template filled by `common.cortrix_prompt`, `prompts/task-native.md` by `common.native_prompt`. Tool surface: the Cortrix arm allows `cortrix_query`, `cortrix_list_documents`, `cortrix_document_status` and `cortrix_find_documents` and nothing else; the native arm allows Read, Grep and Glob over `contract.txt`.
 
 ## Licenses
 

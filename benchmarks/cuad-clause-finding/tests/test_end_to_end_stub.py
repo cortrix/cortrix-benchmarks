@@ -147,6 +147,22 @@ class EndToEnd(unittest.TestCase):
                          (self.tag, CONTEXT, {"tags": [self.tag], "cuad_title": self.title, "cuad_split": "test"}))
         self.assertEqual(StubCortrix.namespaces, {self.tag: 1})
 
+    def test_ingest_select_by_cell(self):
+        cells = common.load_cells()
+        first, other = cells[0], next(c for c in cells if c["tag"] != cells[0]["tag"])
+        self.assertEqual(ingest.select_tags(), sorted({c["tag"] for c in cells}))  # unchanged without the new option
+        self.assertEqual(ingest.select_tags(limit_cells=6), [first["tag"]])
+        self.assertEqual(ingest.select_tags(cell_ids=[other["qa_id"]]), [other["tag"]])
+        self.assertEqual(ingest.select_tags(cell_ids=[other["qa_id"], other["qa_id"]]), [other["tag"]])
+        self.assertEqual(ingest.select_tags(limit_cells=6, cell_ids=[other["qa_id"]]), sorted([first["tag"], other["tag"]]))
+        with self.assertRaises(SystemExit):
+            ingest.select_tags(cell_ids=["no such cell"])
+
+    def test_ingest_cell_option_plans_that_contract(self):
+        cell = next(c for c in common.load_cells() if c["tag"] == self.tag)
+        plan = ingest.plan_for_shard(self.test_json, 1, 1, cell_ids=[cell["qa_id"]])
+        self.assertEqual(plan, [(self.tag, self.title, CONTEXT)])
+
     def run_arm(self, arm):
         argv = ["--test-json", self.test_json, "--work-dir", str(self.root / "work"), "--arm", arm, "--model", "haiku",
                 "--limit-cells", "1", "--base-url", self.base, "--claude", str(self.claude), "--mcp-command", sys.executable]

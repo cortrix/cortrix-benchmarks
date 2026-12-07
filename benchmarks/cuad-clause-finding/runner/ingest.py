@@ -59,13 +59,30 @@ def contracts(test_json) -> dict:
     return out
 
 
-def plan_for_shard(test_json, instances: int, shard: int, limit_cells: int | None = None) -> list[tuple[str, str, str]]:
+def select_tags(limit_cells: int | None = None, cell_ids: list[str] | None = None) -> list[str]:
+    """Sorted tags of the contracts in play. Without `limit_cells` and `cell_ids`, all contracts of the published cells.
+    With `limit_cells`, the contracts of the first N cells; with `cell_ids`, the contracts of those cells (qa_id form of
+    run_cell.py --cell). With both, the union."""
+    if not limit_cells and not cell_ids:
+        return sorted({c["tag"] for c in common.load_cells()})
+    tags = {c["tag"] for c in common.load_cells(limit_cells)} if limit_cells else set()
+    if cell_ids:
+        by_id = {c["qa_id"]: c["tag"] for c in common.load_cells()}
+        missing = sorted(set(cell_ids) - set(by_id))
+        if missing:
+            raise SystemExit(f"unknown cell(s): {missing}")
+        tags |= {by_id[i] for i in cell_ids}
+    return sorted(tags)
+
+
+def plan_for_shard(test_json, instances: int, shard: int, limit_cells: int | None = None,
+                   cell_ids: list[str] | None = None) -> list[tuple[str, str, str]]:
     """[(tag, title, text)] of the contracts on instance `shard` (1-based) of `instances`, in tag order. With `limit_cells`
-    only the contracts of the first N published cells are in play."""
+    only the contracts of the first N published cells are in play; with `cell_ids` only those of the named cells."""
     texts = contracts(test_json)
     tagged = {common.tag_for(t): t for t in texts}
     assert len(tagged) == len(texts)
-    tags = sorted({c["tag"] for c in common.load_cells(limit_cells)})
+    tags = select_tags(limit_cells, cell_ids)
     assert all(t in tagged for t in tags), "cells/test840.json names a contract that is not in this test.json"
     size = common.shard_count(len(tags), instances)
     assert size <= common.MAX_NAMESPACES_PER_INSTANCE, (
@@ -83,6 +100,8 @@ def main(argv=None) -> None:
     ap.add_argument("--shard", type=int, default=1, help="1-based slice held by --base-url")
     ap.add_argument("--api-key", default=os.environ.get("CORTRIX_API_KEY"), help="bearer token, if the server needs one")
     ap.add_argument("--limit-cells", type=int, help="bounded rerun: only the contracts of the first N cells of cells/test840.json")
+    ap.add_argument("--cell", action="append", help="qa_id of one cell, as in run_cell.py --cell (repeatable): ingest the "
+                    "contract of that cell; combines with --limit-cells as a union")
     ap.add_argument("--dry-run", action="store_true", help="print the slice and exit without contacting the server")
     a = ap.parse_args(argv)
     assert 1 <= a.shard <= a.instances
