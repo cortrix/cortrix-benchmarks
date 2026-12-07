@@ -163,6 +163,21 @@ class EndToEnd(unittest.TestCase):
         plan = ingest.plan_for_shard(self.test_json, 1, 1, cell_ids=[cell["qa_id"]])
         self.assertEqual(plan, [(self.tag, self.title, CONTEXT)])
 
+    def test_ingest_cell_option_reaches_the_command_line(self):
+        cell = next(c for c in common.load_cells() if c["tag"] != self.tag)
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf), self.assertRaises(AssertionError):
+            # the stub test.json holds only this test's contract, so planning another cell's contract must fail
+            ingest.main(["--test-json", self.test_json, "--out-dir", str(self.root / "unused"), "--dry-run",
+                         "--cell", cell["qa_id"]])
+        own = next(c for c in common.load_cells() if c["tag"] == self.tag)
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            ingest.main(["--test-json", self.test_json, "--out-dir", str(self.root / "unused"), "--dry-run",
+                         "--cell", own["qa_id"]])
+        out = json.loads(buf.getvalue())
+        self.assertEqual((out["contracts"], out["first_tag"]), (1, self.tag))
+
     def run_arm(self, arm):
         argv = ["--test-json", self.test_json, "--work-dir", str(self.root / "work"), "--arm", arm, "--model", "haiku",
                 "--limit-cells", "1", "--base-url", self.base, "--claude", str(self.claude), "--mcp-command", sys.executable]

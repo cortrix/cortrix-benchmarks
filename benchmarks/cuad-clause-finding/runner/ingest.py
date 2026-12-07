@@ -106,7 +106,7 @@ def main(argv=None) -> None:
     a = ap.parse_args(argv)
     assert 1 <= a.shard <= a.instances
     base = a.base_url.rstrip("/") + "/api/v1"
-    plan = plan_for_shard(a.test_json, a.instances, a.shard, a.limit_cells)
+    plan = plan_for_shard(a.test_json, a.instances, a.shard, a.limit_cells, a.cell)
     if a.dry_run:
         print(json.dumps({"base_url": a.base_url, "shard": f"{a.shard}/{a.instances}", "contracts": len(plan),
                           "first_tag": plan[0][0], "last_tag": plan[-1][0]}))
