@@ -97,7 +97,7 @@ The client reports a list-price-equivalent cost per session. Summed over 840 ses
 
 - That Cortrix finds more labeled passages. For the tuned arm no recall difference from native tools was detected, and recall depends on the model. For the default arm, Haiku found fewer labeled passages than with native tools (TP 352 against 380; sign test p = 0.010, post hoc).
 - That the false-alarm reduction holds for the default first call (not detected for Sonnet and Opus; for Haiku it came with fewer labeled passages found), or for Opus with the tuned first call.
-- That any arm is more accurate than another by AUPR: every interval contains zero, and a detected absence of difference is not proof that the arms are equal.
+- That any arm is more accurate than another by AUPR: every interval contains zero, and not detecting a difference is not proof that the arms are equal.
 - Anything about other agents, other models, other contract collections or other clause definitions.
 - That the tuned configuration is cheaper: across all cells it used more tokens than native for every model.
 
@@ -110,7 +110,7 @@ The client reports a list-price-equivalent cost per session. Summed over 840 ses
 - The false-alarm and cross-model comparisons, the token statistics and the tier-only AUPR below are post hoc. The primary metric, AUPR, and the rule that chose the tuned configuration were fixed in the study plan before the test results were read; there is no public registry entry, so this is a maintainer statement.
 - The AUPR orders passages inside a confidence level by the passage's retrieval score where one exists. The native arm has none. With every prediction reduced to its confidence tier (`tools/tier_only_aupr.py`), AUPR is: Sonnet tuned 0.553, native 0.548, default 0.536; Haiku 0.415, 0.373, 0.351; Opus 0.556, 0.515, 0.534. The default arm gains 3.5 to 6.0 points from the within-tier order, the tuned arm -0.2 to 1.4 and native 0.8 to 1.7, so the default arm's higher AUPR for Sonnet and Opus above is not a clean comparison.
 - For three Haiku sessions the first tuned call carried two extra arguments set to their default values (`compact`, `include_parent`), and for one Haiku default session the query text differed in whitespace from the fixed text. The first-call check records this and does not invalidate a session. Later queries kept the configured `rerank`, `parent_expand_top_k` and `parent_max_bytes` in 1,226 of 1,227 Sonnet, 799 of 800 Haiku and 769 of 769 Opus later calls (counted from the session logs, which are not published).
-- The measured `cortrix-mcp` build is a local commit that is not published. Over `cortrix-mcp/src` the maintainers found it identical to the pinned public commit [`8cf7e8b`](https://github.com/cortrix/cortrix/commit/8cf7e8b97cda14b8f87aa8169e74fb78122414e7); see `manifest.json`.
+- The measured `cortrix-mcp` build is commit [`8bdc877`](https://github.com/cortrix/cortrix/commit/8bdc877dd3f26b59178193c9721c6659f46636f6), which is not on any branch of the public repository. Over `cortrix-mcp/src` the maintainers found it identical to the pinned public commit [`8cf7e8b`](https://github.com/cortrix/cortrix/commit/8cf7e8b97cda14b8f87aa8169e74fb78122414e7); see `manifest.json`.
 - The prediction files contain short excerpts of CUAD contracts (CC BY 4.0, The Atticus Project); see Attribution.
 
 ## Files

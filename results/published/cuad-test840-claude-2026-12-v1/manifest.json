@@ -52,7 +52,7 @@
         "base": "62e6fd3d04c87f8ece320f74832cf5df59a896bd",
         "published": false,
         "sessions": "All 5,040 Cortrix-arm sessions (tuned and default) used this build.",
-        "difference_to_public_pin": "Compared over cortrix-mcp/src, the maintainers found the measured build identical to the public pin. The measured build is a local commit that is not published, so this comparison cannot be repeated from the public repository. What a reader can check is that git diff 62e6fd3 8cf7e8b -- cortrix-mcp/src shows only the addition of the granularity parameter to cortrix_query."
+        "difference_to_public_pin": "Compared over cortrix-mcp/src, the maintainers found the measured build identical to the public pin. The measured build, commit 8bdc877, is not on any branch of the public repository; GitHub shows it at https://github.com/cortrix/cortrix/commit/8bdc877dd3f26b59178193c9721c6659f46636f6. A reader can also check that git diff 62e6fd3 8cf7e8b -- cortrix-mcp/src shows only the addition of the granularity parameter to cortrix_query."
       }
     },
     "claude_code": {"version": "2.1.332", "effort": "high", "auto_update": "disabled", "login": "subscription login; no API key"},
@@ -127,7 +127,7 @@
     "The false-alarm reduction of the tuned arm is a post hoc finding for Sonnet and Haiku. For Opus it is small and its interval includes zero. With the default first call, no difference from native was detected for Sonnet and Opus; Haiku shows a reduction in false alarms but also found fewer labeled passages (TP 352 against 380; sign test p = 0.010, post hoc).",
     "Finding gold passages (recall) depends on the model: no arm removes the gap between models. No recall difference from native was detected for the tuned arm.",
     "The AUPR orders passages inside a confidence level by the retrieval score of the passage when one exists; the native arm has none. Reducing every prediction to its confidence tier lowers the AUPR of the default arm by 3.5 to 6.0 percentage points, of the tuned arm by -0.2 to 1.4 and of the native arm by 0.8 to 1.7. The default arm's AUPR advantage over native (+3.1, +0.3 and +5.2 points for Sonnet, Haiku and Opus) is therefore not a clean comparison; with tiers only it is -1.2, -2.2 and +1.9 points.",
-    "The measured cortrix-mcp build is a local commit that is not published; over cortrix-mcp/src the maintainers found it identical to the pinned public commit.",
+    "The measured cortrix-mcp build, commit 8bdc877, is not on any branch of the public repository; over cortrix-mcp/src the maintainers found it identical to the pinned public commit.",
     "The tuned configuration was chosen on 820 training cells that are not part of this bundle; the training results are reported in docs/methodology.md as maintainer-reported numbers."
   ],
   "not_evidence_of": [
