@@ -26,7 +26,7 @@ Contributors retain copyright in their contributions. No separate CLA grant is r
 
 - Keep runner changes scoped to benchmark behavior.
 - Add or update tests when changing metrics, sampling, manifests, source-document mapping, or result parsing.
-- Do not commit downloaded datasets, derived dataset fixtures, raw runs, logs, model assets, credentials, or local infrastructure details.
+- Do not commit downloaded datasets, derived dataset fixtures, raw runs, logs, model assets, credentials, or local infrastructure details. The one exception is the CUAD clause-finding material stated in [NOTICE.md](NOTICE.md): short contract excerpts in the published prediction files, and the cell list `benchmarks/cuad-clause-finding/cells/test840.json` with its CUAD question ids, contract titles and category names. Do not add other dataset-derived material.
 - Keep capped validation separate from published full-corpus measurements.
 - Do not change curated metrics or source locks without a new measurement review.
 

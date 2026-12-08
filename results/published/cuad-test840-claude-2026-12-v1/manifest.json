@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "cuad-test840-claude-2026-12",
+  "status": "complete",
+  "public_label": "CUAD clause finding: 840 test cells, three Claude models, three arms",
+  "created_at": "2026-12-07",
+  "scope": "end_to_end_agent_clause_finding",
+  "benchmark": "benchmarks/cuad-clause-finding",
+  "task": "Given one contract and one of the 41 CUAD clause categories, an agent returns every passage of the clause as verbatim spans, each with a confidence level from 1 to 5. Spans are scored with the official CUAD evaluate.py.",
+  "upstream": {
+    "dataset": "CUAD v1, The Atticus Project, CC BY 4.0",
+    "repository": "https://github.com/TheAtticusProject/cuad",
+    "cuad_commit": "67faa0e6023b04fcaae6cc09497ab00e5d63a2a2",
+    "data_zip_bytes": 18309308,
+    "data_zip_sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a",
+    "test_json_bytes": 7378232,
+    "test_json_sha256": "007b6a40b0c65247f881627375c3d2e9b6aeeb5dfa89957494feed0765a1a073",
+    "evaluate_py_bytes": 7132,
+    "evaluate_py_sha256": "5c56ac9fc82fe56ef77616a1dffba0707e4366ba916f7ab5d3e4434013d0a624",
+    "category_descriptions_csv_bytes": 8987,
+    "category_descriptions_csv_sha256": "7499950ee04d2ed2841c0f8ec2ef96b91be039bc2ea3c4edcc36334a465b1f36",
+    "evaluate_py_license": "The upstream repository declares no license for evaluate.py. It is not distributed here; readers download it and the runner checks its SHA-256."
+  },
+  "sample": {
+    "split": "test",
+    "contracts": 102,
+    "questions_per_contract": 41,
+    "cells": 840,
+    "cells_file": "benchmarks/cuad-clause-finding/cells/test840.json",
+    "rule": "Each category gets 20 or 21 contracts (21 for 20 categories drawn by the seed); contracts are picked least-loaded first with a seeded random tie-break; every contract holds 8 or 9 cells. random.Random(20261202). The draw never reads a gold answer.",
+    "seed": 20261202,
+    "cells_with_gold": 244,
+    "gold_spans": 533
+  },
+  "software": {
+    "cortrix_server": {
+      "repository": "https://github.com/cortrix/cortrix",
+      "commit": "62e6fd3d04c87f8ece320f74832cf5df59a896bd",
+      "configuration": "default",
+      "instances": "two server instances, each holding one namespace per contract",
+      "hardware": "32-core, CPU-only server; the reranker ran on CPU"
+    },
+    "cortrix_mcp": {
+      "public_pin": {
+        "repository": "https://github.com/cortrix/cortrix",
+        "path": "cortrix-mcp",
+        "commit": "8cf7e8b97cda14b8f87aa8169e74fb78122414e7",
+        "note": "The commit that added the granularity parameter to cortrix_query (feat(mcp): add granularity parameter to cortrix_query). Pin this commit to rerun the benchmark. Over cortrix-mcp/src the measured build is identical to it."
+      },
+      "measured_build": {
+        "commit": "8bdc877dd3f26b59178193c9721c6659f46636f6",
+        "base": "62e6fd3d04c87f8ece320f74832cf5df59a896bd",
+        "published": false,
+        "sessions": "All 5,040 Cortrix-arm sessions (tuned and default) used this build.",
+        "difference_to_public_pin": "Compared over cortrix-mcp/src, the maintainers found the measured build identical to the public pin. The measured build, commit 8bdc877, is not on any branch of the public repository; GitHub shows it at https://github.com/cortrix/cortrix/commit/8bdc877dd3f26b59178193c9721c6659f46636f6. A reader can also check that git diff 62e6fd3 8cf7e8b -- cortrix-mcp/src shows only the addition of the granularity parameter to cortrix_query."
+      }
+    },
+    "claude_code": {"version": "2.1.332", "effort": "high", "auto_update": "disabled", "login": "subscription login; no API key"},
+    "scoring_environment": {"python": "3.12.13", "numpy": "2.5.5", "pandas": "3.1.1", "scikit-learn": "1.9.1"}
+  },
+  "models": {
+    "sonnet": "claude-sonnet-5-5",
+    "haiku": "claude-haiku-5-5",
+    "opus": "claude-opus-5-5"
+  },
+  "arms": [
+    {
+      "id": "tuned",
+      "label": "Through Cortrix, tuned first call (configuration A)",
+      "tools": "four read-only cortrix-mcp tools: cortrix_query, cortrix_list_documents, cortrix_document_status, cortrix_find_documents",
+      "first_call": "cortrix_query(query=<category name>, namespaces=[<contract tag>], granularity=\"chunk\", top_k=16, rerank=false, parent_expand_top_k=5, parent_max_bytes=32768); later queries keep namespaces, rerank, parent_expand_top_k and parent_max_bytes",
+      "prompt": "benchmarks/cuad-clause-finding/prompts/task-cortrix.md"
+    },
+    {
+      "id": "native",
+      "label": "Native tools over the contract file",
+      "tools": "Read, Grep, Glob",
+      "contract_file": "contract.txt, the contract text with lines wrapped at 1,000 characters, alone in the working directory",
+      "prompt": "benchmarks/cuad-clause-finding/prompts/task-native.md"
+    },
+    {
+      "id": "default",
+      "label": "Through Cortrix, default first call",
+      "tools": "the same four read-only cortrix-mcp tools",
+      "first_call": "cortrix_query(query=<the full CUAD question>, namespaces=[<contract tag>], granularity=\"chunk\", top_k=16); every other parameter at its default, reranking on",
+      "prompt": "benchmarks/cuad-clause-finding/prompts/task-cortrix.md"
+    }
+  ],
+  "runs": {
+    "sessions_per_arm_and_model": 840,
+    "sessions_total": 7560,
+    "valid_sessions": 7560,
+    "runs_per_cell": 1,
+    "session_starts_utc": {
+      "native": "2026-12-02 15:34 to 2026-12-02 17:36",
+      "default": "2026-12-02 21:15 to 2026-12-03 11:52",
+      "tuned": "2026-12-04 22:23 to 2026-12-05 00:43"
+    },
+    "note": "The arms ran on different days, so arm and run day are confounded. Pairing by cell removes differences between cells, not changes between days in the model service or the client. Wall-clock times are comparable in magnitude only."
+  },
+  "metrics": {
+    "primary": "AUPR, the area under the precision-recall curve of the official evaluate.py, plus a paired cell bootstrap of the AUPR difference between arms (2,000 draws, seed 20261205)",
+    "working_point": "precision, recall and the true positive, false positive and false negative counts at the official 0.5 probability threshold",
+    "post_hoc": [
+      "per-cell comparison of false positives between arms: two-sided sign test and cell bootstrap (2,000 draws, seed 20261207)",
+      "cross-model spread of false positives, recall and yes/no answers",
+      "token, time and cost statistics",
+      "AUPR with every prediction reduced to its confidence tier (benchmarks/cuad-clause-finding/tools/tier_only_aupr.py)"
+    ]
+  },
+  "artifacts": {
+    "readme": "README.md",
+    "reproduction": "reproduction.md",
+    "analysis": "analysis.json",
+    "official_output": "official-evaluate-output.json",
+    "per_cell": "per-cell/<arm>-<model>.json: official true positives, false positives and false negatives of every cell at the 0.5 threshold, and the pooled counts at each of the 101 official thresholds as change points",
+    "sessions": "sessions/<arm>-<model>.csv: tokens, wall-clock seconds, queries and cost of every session",
+    "predictions": "predictions/<arm>-<model>.json: the spans each session returned after post-processing, in the official n-best format, with the probability assigned to each",
+    "checksums": "checksums.sha256"
+  },
+  "limitations": [
+    "One run per cell and arm. Run-to-run variation of a session was not estimated.",
+    "840 of the 4,182 questions of the CUAD test split, drawn by a fixed rule; not the whole split.",
+    "The arms ran on different days, so arm and run day are confounded. Wall-clock times (seconds) compare in magnitude only.",
+    "The reranker ran on a 32-core, CPU-only server. The time the default first call spends on reranking is specific to that machine and much smaller on an accelerator.",
+    "Median token savings of the tuned arm appear only for contracts of 100,000 characters or more and only for Sonnet and Haiku; across all cells the tuned arm used more tokens than native for all three models.",
+    "The false-alarm reduction of the tuned arm is a post hoc finding for Sonnet and Haiku. For Opus it is small and its interval includes zero. With the default first call, no difference from native was detected for Sonnet and Opus; Haiku shows a reduction in false alarms but also found fewer labeled passages (TP 352 against 380; sign test p = 0.010, post hoc).",
+    "Finding gold passages (recall) depends on the model: no arm removes the gap between models. No recall difference from native was detected for the tuned arm.",
+    "The AUPR orders passages inside a confidence level by the retrieval score of the passage when one exists; the native arm has none. Reducing every prediction to its confidence tier lowers the AUPR of the default arm by 3.5 to 6.0 percentage points, of the tuned arm by -0.2 to 1.4 and of the native arm by 0.8 to 1.7. The default arm's AUPR advantage over native (+3.1, +0.3 and +5.2 points for Sonnet, Haiku and Opus) is therefore not a clean comparison; with tiers only it is -1.2, -2.2 and +1.9 points.",
+    "The measured cortrix-mcp build, commit 8bdc877, is not on any branch of the public repository; over cortrix-mcp/src the maintainers found it identical to the pinned public commit.",
+    "The tuned configuration was chosen on 820 training cells that are not part of this bundle; the training results are reported in docs/methodology.md as maintainer-reported numbers."
+  ],
+  "not_evidence_of": [
+    "legal advice quality or suitability for any legal task",
+    "performance on other contract types, languages or clause definitions than CUAD's",
+    "performance of other models, agents or Cortrix configurations",
+    "retrieval quality of Cortrix in isolation (the retrieval-only benchmark is separate)",
+    "cost or latency on other hardware, other load or other pricing",
+    "business outcomes of any kind"
+  ]
+}

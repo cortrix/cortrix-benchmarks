@@ -1,0 +1,4 @@
+# analyze.py, score.py, tools/: numpy. The official evaluate.py (downloaded separately) also needs pandas and scikit-learn.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3

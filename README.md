@@ -13,6 +13,19 @@ The bundle includes exact scorecards, profile identity, source locks, validity s
 
 The published scores are maintainer-reported full-corpus measurements. The repository lets readers inspect and checksum the scorecards, requested profiles, method, and source identities. It does not yet provide a completed independent public rerun or independent per-query recomputation. A requested Full Stack profile included the configured embedding, reranking, and query-processing stages; the profile comparison does not isolate the causal contribution of any one feature.
 
+## Agent clause-finding benchmark
+
+[CUAD clause finding](benchmarks/cuad-clause-finding/README.md) measures an end-to-end task rather than retrieval alone: an agent finds every passage of one clause category in one contract and returns verbatim spans with a confidence level, scored with the official CUAD `evaluate.py`. It compares an agent that reads the contract through Cortrix with one that reads the contract file with native tools.
+
+The [840-cell result bundle](results/published/cuad-test840-claude-2026-12-v1/README.md) records three Claude models in three arms: through Cortrix with a tuned first call, native tools, and through Cortrix with the default first call. On AUPR no difference between the arms was detected at this sample size. With the tuned first call, Sonnet and Haiku report fewer non-labeled passages than with native tools, no difference was detected for Opus, and with the default first call only Haiku shows a reduction, together with fewer labeled passages found (TP 352 against 380; sign test p = 0.010, post hoc). The bundle includes per-cell counts, per-session statistics and the predictions, so readers can recompute every number without running a model:
+
+```bash
+python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py \
+  results/published/cuad-test840-claude-2026-12-v1
+```
+
+The scores are maintainer-reported measurements of one run per cell on an 840-question subset of the CUAD test split. The upstream CUAD data and its official scoring script are not distributed here; the benchmark README says how to obtain and verify them.
+
 ## Source access and historical provenance
 
 The Core snapshot used for these measurements, [`4a6299ca86c7bec21ed7b8989a729a198fe5a42a`](https://github.com/cortrix/cortrix/tree/4a6299ca86c7bec21ed7b8989a729a198fe5a42a), is now publicly inspectable. The immutable v1 bundle's reproduction guide and [`provenance/source-equivalence.json`](provenance/source-equivalence.json) retain the source-availability wording recorded before the Core repository became public. Read that wording as historical snapshot metadata, not as the current availability state.
@@ -59,6 +72,9 @@ Downloaded datasets, raw runs, logs, model files, and runtime databases are not 
 - [Local reproduction](benchmarks/beir-retrieval-quality/docs/local-reproduction.md)
 - [Result interpretation](benchmarks/beir-retrieval-quality/docs/result-interpretation.md)
 - [Source equivalence](provenance/README.md)
+- [CUAD clause finding: overview](benchmarks/cuad-clause-finding/README.md)
+- [CUAD clause finding: methodology](benchmarks/cuad-clause-finding/docs/methodology.md)
+- [CUAD clause finding: result interpretation](benchmarks/cuad-clause-finding/docs/result-interpretation.md)
 
 ## Project governance
 
@@ -69,8 +85,8 @@ Downloaded datasets, raw runs, logs, model files, and runtime databases are not 
 
 ## License
 
-- Code under `benchmarks/beir-retrieval-quality/runner/`, `tests/`, and `tools/` is licensed under `Apache-2.0`.
-- Documentation, schemas, curated results, and provenance are licensed under `CC-BY-4.0`.
-- Third-party datasets are not included. Their original terms continue to apply.
+- Code under `benchmarks/beir-retrieval-quality/runner/`, `tests/`, and `tools/` and under `benchmarks/cuad-clause-finding/runner/`, `tests/`, and `tools/` is licensed under `Apache-2.0`.
+- Documentation, schemas, prompts, cell lists, curated results, and provenance are licensed under `CC-BY-4.0`.
+- Third-party datasets are not included, with one exception: the CUAD result bundle contains short contract excerpts from CUAD v1 (The Atticus Project, CC BY 4.0) in its prediction files, with attribution. Their original terms continue to apply.
 
 Historical code revisions before this license mapping changed remain available under `AGPL-3.0-only`; history is not rewritten or dual-licensed. See [LICENSES/README.md](LICENSES/README.md) for the current path mapping, current and historical license texts, and [COPYRIGHT.md](COPYRIGHT.md) for copyright information.
