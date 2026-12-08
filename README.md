@@ -17,14 +17,14 @@ The published scores are maintainer-reported full-corpus measurements. The repos
 
 [CUAD clause finding](benchmarks/cuad-clause-finding/README.md) measures an end-to-end task rather than retrieval alone: an agent finds every passage of one clause category in one contract and returns verbatim spans with a confidence level, scored with the official CUAD `evaluate.py`. It compares an agent that reads the contract through Cortrix with one that reads the contract file with native tools.
 
-The [840-cell result bundle](results/published/cuad-test840-claude-2026-12-v1/README.md) records three Claude models in three arms: through Cortrix with a tuned first call, native tools, and through Cortrix with the default first call. On AUPR the arms are indistinguishable at this sample size. With the tuned first call, Sonnet and Haiku report fewer non-labeled passages than with native tools, Opus does not measurably differ, and with the default first call only Haiku does. The bundle includes per-cell counts, per-session statistics and the predictions, so readers can recompute every number without running a model:
+The [840-cell result bundle](results/published/cuad-test840-claude-2026-12-v1/README.md) records three Claude models in three arms: through Cortrix with a tuned first call, native tools, and through Cortrix with the default first call. On AUPR no difference between the arms was detected at this sample size. With the tuned first call, Sonnet and Haiku report fewer non-labeled passages than with native tools, no difference was detected for Opus, and with the default first call only Haiku shows a reduction, together with fewer labeled passages found (TP 352 against 380; sign test p = 0.010, post hoc). The bundle includes per-cell counts, per-session statistics and the predictions, so readers can recompute every number without running a model:
 
 ```bash
 python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py \
   results/published/cuad-test840-claude-2026-12-v1
 ```
 
-The scores are maintainer-reported measurements of one run per cell on a 840-question subset of the CUAD test split. The upstream CUAD data and its official scoring script are not distributed here; the benchmark README says how to obtain and verify them.
+The scores are maintainer-reported measurements of one run per cell on an 840-question subset of the CUAD test split. The upstream CUAD data and its official scoring script are not distributed here; the benchmark README says how to obtain and verify them.
 
 ## Source access and historical provenance
 

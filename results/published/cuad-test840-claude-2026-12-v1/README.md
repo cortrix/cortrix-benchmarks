@@ -12,13 +12,13 @@ Three arms were run for each of three models, one session per cell:
 
 - **Cortrix, tuned** (`tuned`): the agent reads the contract only through four read-only `cortrix-mcp` tools. The first call is fixed: the category name as the query, `granularity="chunk"`, `top_k=16`, reranking off, up to five parent sections of at most 32 KiB.
 - **Native tools** (`native`): the agent gets the contract as one text file and may use only Read, Grep and Glob.
-- **Cortrix, default** (`default`): the same Cortrix tools, with a first call that sends the full CUAD question and leaves every other parameter at its default, reranking on.
+- **Cortrix, default** (`default`): the same Cortrix tools, with a first call that sends the full CUAD question with `granularity="chunk"` and `top_k=16`, other parameters at their `cortrix-mcp` defaults (reranking on).
 
 The models are `claude-sonnet-5-5`, `claude-haiku-5-5` and `claude-opus-5-5` at effort `high`. All 7,560 sessions (840 cells, 3 arms, 3 models) were valid under the isolation checks in the methodology.
 
 ## Results
 
-True positives (TP), false positives (FP) and false negatives (FN) are official counts at the 0.5 probability threshold. AUPR is the area under the precision-recall curve printed by the official script. Seconds are the median wall-clock time of a session; the arms ran on different days, so compare them in magnitude only.
+True positives (TP), false positives (FP) and false negatives (FN) are official counts at the 0.5 probability threshold. AUPR is the area under the precision-recall curve printed by the official script. Seconds are the median wall-clock time of a session; the arms ran on different days (arm and run day are confounded), so compare them in magnitude only.
 
 | Model | Arm | TP | FP | FN | Precision | Recall | AUPR | Median seconds |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -42,7 +42,7 @@ Percentage points of AUPR, point estimate and 95% interval of a paired bootstrap
 | Haiku 5.5 | +3.5 [-2.0, +8.3] | +3.2 [-1.8, +9.0] | +0.3 [-5.5, +4.9] |
 | Opus 5.5 | +3.1 [-2.3, +9.3] | -2.1 [-5.3, +2.7] | +5.2 [-1.4, +10.8] |
 
-Every interval contains zero. On accuracy as AUPR measures it, the three arms are indistinguishable at this sample size. The default arm's AUPR also benefits from how the benchmark orders passages inside a confidence level; see [Limitations](#limitations).
+Every interval contains zero. On accuracy as AUPR measures it, no difference between the arms was detected at this sample size. The default arm's AUPR also benefits from how the benchmark orders passages inside a confidence level; see [Limitations](#limitations).
 
 ### False alarms (post hoc)
 
@@ -54,7 +54,7 @@ False positives per cell at the 0.5 threshold, tuned or default Cortrix arm agai
 | Haiku 5.5 | 1103 | 789 | -28.5% | 209 / 75 | 8.5e-16 | [-381, -248] | 880 | -20.2% | 191 / 101 | 1.5e-07 | [-294, -153] |
 | Opus 5.5 | 480 | 465 | -3.1% | 80 / 59 | 0.089 | [-50, +19] | 501 | +4.4% | 65 / 72 | 0.61 | [-13, +56] |
 
-With the tuned first call, Sonnet and Haiku report fewer non-labeled passages than with native tools; for Opus the reduction is small and not distinguishable from zero. With the default first call, Sonnet and Opus show no difference from native tools; Haiku still shows a reduction. Recall does not move reliably: the tuned arm found more labeled passages in 9, 23 and 18 cells and fewer in 16, 37 and 13 cells (Sonnet, Haiku, Opus; sign test p = 0.23, 0.09, 0.47).
+With the tuned first call, Sonnet and Haiku report fewer non-labeled passages than with native tools; for Opus the reduction is small and its interval includes zero. With the default first call, no difference from native tools was detected for Sonnet and Opus; Haiku still shows a reduction in false alarms, but it also found fewer labeled passages: TP 352 against 380, more labeled passages in 18 cells and fewer in 38 (sign test p = 0.010, post hoc). For the tuned arm no reliable change in recall was detected: it found more labeled passages in 9, 23 and 18 cells and fewer in 16, 37 and 13 cells (Sonnet, Haiku, Opus; sign test p = 0.23, 0.09, 0.47). For the default arm the same counts are 7, 18 and 14 cells more and 16, 38 and 13 cells fewer (p = 0.093, 0.010, 1.0).
 
 ### Cross-model spread (post hoc)
 
@@ -88,16 +88,16 @@ The client reports a list-price-equivalent cost per session. Summed over 840 ses
 
 ## What this shows
 
-- With a fixed, tuned first call, an agent that reads through Cortrix and an agent that reads the whole contract file are indistinguishable in AUPR on this sample, for these three models.
+- With a fixed, tuned first call, no AUPR difference was detected between an agent that reads through Cortrix and an agent that reads the whole contract file, on this sample, for these three models.
 - For Sonnet and Haiku the tuned arm reports fewer non-labeled passages, and the three models differ less from each other in false alarms.
 - The tuned first call brings the session time of the default Cortrix configuration from about 40 to 49 seconds down to about 10 seconds on the measuring hardware, at the AUPR shown above. Reranking is the main difference: on the 820 training cells, the same first call with reranking on had a median session time of 30.4 to 38.2 seconds against 11.7 to 12.2 seconds with reranking off (maintainer-reported, training data not published).
 - On contracts of 100,000 characters or more, the tuned arm used fewer tokens than native tools for Sonnet and Haiku.
 
 ## What this does not show
 
-- That Cortrix finds more labeled passages. Recall is equal within noise, and it depends on the model.
-- That the false-alarm reduction holds for the default first call (not for Sonnet and Opus), or for Opus with the tuned first call.
-- That any arm is more accurate than another by AUPR: every interval contains zero.
+- That Cortrix finds more labeled passages. For the tuned arm no recall difference from native tools was detected, and recall depends on the model. For the default arm, Haiku found fewer labeled passages than with native tools (TP 352 against 380; sign test p = 0.010, post hoc).
+- That the false-alarm reduction holds for the default first call (not detected for Sonnet and Opus; for Haiku it came with fewer labeled passages found), or for Opus with the tuned first call.
+- That any arm is more accurate than another by AUPR: every interval contains zero, and a detected absence of difference is not proof that the arms are equal.
 - Anything about other agents, other models, other contract collections or other clause definitions.
 - That the tuned configuration is cheaper: across all cells it used more tokens than native for every model.
 
@@ -105,12 +105,12 @@ The client reports a list-price-equivalent cost per session. Summed over 840 ses
 
 - One run per cell and arm. Variation of a session when repeated was not estimated.
 - 840 of the 4,182 questions of the CUAD test split; the sample rule is in the methodology.
-- The arms ran on different days (native on 2026-12-02, default 2026-12-02 and 2026-12-03, tuned 2026-12-04 and 2026-12-05, UTC). Accuracy is paired by cell and is not affected; wall-clock times are comparable in magnitude only.
+- The arms ran on different days (native on 2026-12-02, default 2026-12-02 and 2026-12-03, tuned 2026-12-04 and 2026-12-05, UTC). Arm and run day are confounded: pairing by cell removes differences between cells, not changes between days in the model service or the client, and the bundle has no same-day control. This applies to accuracy and to wall-clock times; times are comparable in magnitude only.
 - The reranker ran on a 32-core, CPU-only server. The 12 to 15 seconds per query with reranking on is specific to that machine.
 - The false-alarm and cross-model comparisons, the token statistics and the tier-only AUPR below are post hoc. The primary metric, AUPR, and the rule that chose the tuned configuration were fixed in the study plan before the test results were read; there is no public registry entry, so this is a maintainer statement.
 - The AUPR orders passages inside a confidence level by the passage's retrieval score where one exists. The native arm has none. With every prediction reduced to its confidence tier (`tools/tier_only_aupr.py`), AUPR is: Sonnet tuned 0.553, native 0.548, default 0.536; Haiku 0.415, 0.373, 0.351; Opus 0.556, 0.515, 0.534. The default arm gains 3.5 to 6.0 points from the within-tier order, the tuned arm -0.2 to 1.4 and native 0.8 to 1.7, so the default arm's higher AUPR for Sonnet and Opus above is not a clean comparison.
-- For three Haiku sessions the first tuned call carried two extra arguments set to their default values (`compact`, `include_parent`), and for one Haiku default session the query text differed in whitespace from the fixed text. The first-call check records this and does not invalidate a session. Later queries kept the configured parameters in 1,226 of 1,227 Sonnet, 799 of 800 Haiku and 769 of 769 Opus later calls (counted from the session logs, which are not published).
-- The measured `cortrix-mcp` build is not a published commit. Over `cortrix-mcp/src` it differs from the pinned public commit [`e7122e8`](https://github.com/cortrix/cortrix/commit/e7122e89310fff0d4a733614d898f0794cdee270) only in the description of the `granularity` parameter; see `manifest.json`.
+- For three Haiku sessions the first tuned call carried two extra arguments set to their default values (`compact`, `include_parent`), and for one Haiku default session the query text differed in whitespace from the fixed text. The first-call check records this and does not invalidate a session. Later queries kept the configured `rerank`, `parent_expand_top_k` and `parent_max_bytes` in 1,226 of 1,227 Sonnet, 799 of 800 Haiku and 769 of 769 Opus later calls (counted from the session logs, which are not published).
+- The measured `cortrix-mcp` build is a local commit that is not published. Over `cortrix-mcp/src` the maintainers found it identical to the pinned public commit [`8cf7e8b`](https://github.com/cortrix/cortrix/commit/8cf7e8b97cda14b8f87aa8169e74fb78122414e7); see `manifest.json`.
 - The prediction files contain short excerpts of CUAD contracts (CC BY 4.0, The Atticus Project); see Attribution.
 
 ## Files

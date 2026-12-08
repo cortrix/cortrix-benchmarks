@@ -75,7 +75,7 @@ class BundleStructureTests(unittest.TestCase):
     def test_manifest_pins(self):
         m = json.loads((BUNDLE / "manifest.json").read_text())
         self.assertEqual(m["software"]["cortrix_server"]["commit"], "62e6fd3d04c87f8ece320f74832cf5df59a896bd")
-        self.assertEqual(m["software"]["cortrix_mcp"]["public_pin"]["commit"], "e7122e89310fff0d4a733614d898f0794cdee270")
+        self.assertEqual(m["software"]["cortrix_mcp"]["public_pin"]["commit"], "8cf7e8b97cda14b8f87aa8169e74fb78122414e7")
         self.assertEqual(m["upstream"]["cuad_commit"], common.CUAD_COMMIT)
         self.assertEqual(m["upstream"]["data_zip_sha256"], common.DATA_ZIP_SHA256)
         self.assertEqual(m["runs"]["valid_sessions"], m["runs"]["sessions_total"])

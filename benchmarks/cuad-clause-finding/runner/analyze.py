@@ -3,15 +3,15 @@ cross-model spread, and session statistics (tokens, time, cost).
 
 It reads only files a bundle publishes: per-cell/<arm>-<model>.json (official TP/FP/FN per cell, and the pooled counts at
 each of the 101 official thresholds as change points) and sessions/<arm>-<model>.csv. It needs numpy; it does not need
-the CUAD data or the official script. The bootstrap uses numpy's default_rng with the seeds below, so the numbers are
-reproducible bit for bit on the same numpy generator.
+the CUAD data or the official script. The AUPR bootstrap uses numpy's default_rng and the false-alarm and cross-model bootstraps use random.Random, with the seeds
+below, so the numbers are reproducible bit for bit on the same implementations.
 
   python3 analyze.py --bundle results/published/cuad-test840-claude-2026-12-v1 --out analysis.json
   python3 analyze.py --bundle results/published/cuad-test840-claude-2026-12-v1 --check
 
 --check compares the recomputed analysis with the bundle's analysis.json and exits non-zero on any difference.
 
-Pre-registered primary metric: AUPR, with the paired cell bootstrap below (the selection rule of the tuned configuration
+Primary metric: AUPR, with the paired cell bootstrap below (the selection rule of the tuned configuration
 was fixed before any training result was read). The false-alarm comparison and the cross-model spread are POST HOC: they
 were chosen after the primary results were known.
 """

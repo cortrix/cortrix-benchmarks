@@ -4,10 +4,10 @@ This benchmark measures how well an agent finds a contract clause. Given one con
 
 It compares agents that read the contract in two ways:
 
-- **Through Cortrix** (`--arm cortrix`): the contract is stored in Cortrix, one namespace per contract, and the agent reads it through four read-only `cortrix-mcp` tools. The first call is fixed: `--config tuned` (the default) is the tuned first-call configuration of the study, `--config default` sends the full CUAD question and leaves reranking on.
+- **Through Cortrix** (`--arm cortrix`): the contract is stored in Cortrix, one namespace per contract, and the agent reads it through four read-only `cortrix-mcp` tools. The first call is fixed: `--config tuned` (the default) is the tuned first-call configuration of the study, `--config default` sends the full CUAD question with `granularity="chunk"` and `top_k=16`, other parameters at their `cortrix-mcp` defaults (reranking on).
 - **Native tools** (`--arm native`): the agent gets the contract as one text file in an empty working directory and may use only Read, Grep and Glob.
 
-The harness runs Claude Code sessions. The same prompt, isolation and scoring apply to both arms, so the arm is the only variable. The measured results of three Claude models on 840 test cells are in [results/published/cuad-test840-claude-2026-12-v1](../../results/published/cuad-test840-claude-2026-12-v1/README.md). They are maintainer-reported; this repository lets you recompute them from the published per-cell files and the published predictions, and rerun a few cells yourself.
+The harness runs Claude Code sessions. The two arms share the task text, the level scale, the reply format, the isolation checks and the scoring. They differ in the tool surface and the instructions about it in the prompt. In the published run they also differ in run day, so the arm is not the only variable there; see the bundle README. The measured results of three Claude models on 840 test cells are in [results/published/cuad-test840-claude-2026-12-v1](../../results/published/cuad-test840-claude-2026-12-v1/README.md). They are maintainer-reported; this repository lets you recompute them from the published per-cell files and the published predictions, and rerun a few cells yourself.
 
 ## What is here
 
@@ -36,10 +36,10 @@ The upstream CUAD data and the official `evaluate.py` are **not** in this reposi
 
   Run every command below with that interpreter (`python` while the environment is active). The `cortrix-mcp` console script installed below must come from the same environment.
 - The CUAD files from [github.com/TheAtticusProject/cuad](https://github.com/TheAtticusProject/cuad) at commit `67faa0e6023b04fcaae6cc09497ab00e5d63a2a2`: `data.zip`, `evaluate.py`, `category_descriptions.csv`. `python benchmarks/cuad-clause-finding/runner/prepare_data.py --urls` prints the URLs, sizes and SHA-256 values.
-- For the Cortrix arm: a Cortrix server built from commit [`62e6fd3`](https://github.com/cortrix/cortrix/commit/62e6fd3d04c87f8ece320f74832cf5df59a896bd) in its default configuration (later commits change the query path), and `cortrix-mcp` from commit `e7122e89310fff0d4a733614d898f0794cdee270`. See the next two subsections.
+- For the Cortrix arm: a Cortrix server built from commit [`62e6fd3`](https://github.com/cortrix/cortrix/commit/62e6fd3d04c87f8ece320f74832cf5df59a896bd) in its default configuration (later commits change the query path), and `cortrix-mcp` from commit [`8cf7e8b`](https://github.com/cortrix/cortrix/commit/8cf7e8b97cda14b8f87aa8169e74fb78122414e7). See the next two subsections.
 
-  A server instance holds at most 64 namespaces by default and the benchmark needs one per contract, so the 102 test contracts need at least two instances; that is why the full run uses several instances. The measured `cortrix-mcp` build differs from this pin only in the description of one parameter; see the bundle manifest.
-- Claude Code 2.1.332 (`claude --version`), logged in. The study disabled the auto-updater; set `DISABLE_AUTOUPDATER=1` yourself. This client version is pinned. The runner refuses another version unless you pass `--allow-client-version-mismatch`; a run with a newer client is marked as not comparable with the published results.
+  A server instance holds at most 64 namespaces by default and the benchmark needs one per contract, so the 102 test contracts need at least two instances; that is why the full run uses several instances. The measured `cortrix-mcp` build is a local commit; over `cortrix-mcp/src` the maintainers found it identical to this pin; see the bundle manifest.
+- Claude Code 2.1.332 (`claude --version`), logged in. The study disabled the auto-updater; set `DISABLE_AUTOUPDATER=1` yourself. This client version is pinned. The runner refuses another version unless you pass `--allow-client-version-mismatch`; the runner then records the version it found and nothing else marks the run, so state the client version when you compare it with the published results.
 - A working directory outside any directory that contains `AGENTS.md`, `CLAUDE.md` or a `.claude` folder, your home directory included. The isolation check looks at every parent of a session's directory and marks the session invalid if it finds one.
 
 Sessions spend model usage. A dry run starts nothing and costs nothing.
@@ -66,7 +66,7 @@ The port is arbitrary: the examples use `8080` because it is the scripts' defaul
 ### Install `cortrix-mcp`
 
 ```bash
-python -m pip install "git+https://github.com/cortrix/cortrix.git@e7122e89310fff0d4a733614d898f0794cdee270#subdirectory=cortrix-mcp"
+python -m pip install "git+https://github.com/cortrix/cortrix.git@8cf7e8b97cda14b8f87aa8169e74fb78122414e7#subdirectory=cortrix-mcp"
 ```
 
 This installs the `cortrix-mcp` console script into the active virtual environment. `run_cell.py` looks for it on `PATH`, so keep the environment active when you run the benchmark, or pass the script's full path with `--mcp-command /path/to/.venv/bin/cortrix-mcp`.

@@ -26,7 +26,7 @@ python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py \
   results/published/cuad-test840-claude-2026-12-v1
 ```
 
-`analyze.py` reads `per-cell/` and `sessions/` only. It recomputes the arm summaries, the AUPR from the pooled counts at the 101 official thresholds, the paired bootstrap, the false-alarm comparison, the cross-model spread and the token, time and cost statistics, and requires the result to equal `analysis.json` exactly. The bootstrap draws come from `numpy.random.default_rng` with the seeds in `manifest.json`; a different numpy generator implementation would change the draws, not the method. The validator also requires that the AUPR and precision-at-recall recomputed from the per-cell curves equal the lines recorded in `official-evaluate-output.json`.
+`analyze.py` reads `per-cell/` and `sessions/` only. It recomputes the arm summaries, the AUPR from the pooled counts at the 101 official thresholds, the paired bootstrap, the false-alarm comparison, the cross-model spread and the token, time and cost statistics, and requires the result to equal `analysis.json` exactly. The AUPR bootstrap draws come from `numpy.random.default_rng` and the false-alarm and cross-model bootstrap draws from `random.Random`, with the seeds in `manifest.json`; a different generator implementation would change the draws, not the method. The validator also requires that the AUPR and precision-at-recall recomputed from the per-cell curves equal the lines recorded in `official-evaluate-output.json`.
 
 ## 3. The predictions under the official script
 
