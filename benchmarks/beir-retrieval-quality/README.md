@@ -10,10 +10,23 @@ This benchmark evaluates Cortrix retrieval quality against supported BEIR datase
 - SciFact
 - NFCorpus
 - FiQA
+- Quora
 - Webis-Touche2020
 - HotpotQA
 
 No dataset corpus, queries, qrels, or derived fixture is distributed here. The runner obtains supported archives from the configured upstream source and stores them under `--work-dir`.
+
+## Dataset sources
+
+The archives are the [BEIR](https://github.com/beir-cellar/beir) packaging (Thakur et al., 2021, [arXiv:2104.08663](https://arxiv.org/abs/2104.08663)) of these datasets:
+
+- [SciFact](https://github.com/allenai/scifact): Wadden et al., 2020, [arXiv:2004.14974](https://arxiv.org/abs/2004.14974).
+- [NFCorpus](https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/): Boteva et al., 2016, ECIR 2016.
+- [FiQA-2018](https://sites.google.com/view/fiqa/): Maia et al., 2018, WWW '18 Companion.
+- Quora Question Pairs: Quora, 2017.
+- Webis-Touche2020 and HotpotQA: see the BEIR paper for their sources.
+
+Each dataset remains under its owners' terms. Published results here report dataset names and measured scores only. Anyone rerunning the benchmark obtains each dataset from its source and is responsible for following its terms.
 
 ## Profiles
 
