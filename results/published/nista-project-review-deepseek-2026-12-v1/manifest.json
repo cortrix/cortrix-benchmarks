@@ -1,0 +1,111 @@
+{
+  "schema": "nista-run-manifest-1",
+  "cortrix": {
+    "commit": "1540fbc2293c17de324d32f38ec19ccf186f2590",
+    "image": "cortrix-pm-review:local",
+    "image_id": "sha256:7cbb376a1820893704eab2981a5ee3fcce272b3a75e16567746f199278bdc890",
+    "running_container_image_id": "sha256:7cbb376a1820893704eab2981a5ee3fcce272b3a75e16567746f199278bdc890"
+  },
+  "application": {
+    "build_sha": "9e9169741dc9eaeaa94d3906c0bb413504cb7d1c82061e8324cc9c8359abcded"
+  },
+  "harness": {
+    "sdk": "0.2.1rc2",
+    "runtime_bin": "0.2.1rc2",
+    "runtime_binary_sha256": "b6f70327db1392b4ff879b8be26c87349b14933c1b4f7a90b391446bb005aae8"
+  },
+  "native_container": {
+    "image": "python:3.14-slim",
+    "image_id": "sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e",
+    "control_sha256": {
+      "container_run.py": "edd358dff788b8cee6bc23e87febc11d9a6ae5e712b68d5546562cded9d37c6d",
+      "native.patch.yml": "09126abd69fee422cb49f214dabb87463e40e77c16fc531843de603f4aedd195",
+      "path-policy.mjs": "535a76ff5af00ce601b160e1302f180cc0801af1cc0457261c53b151c5aca303",
+      "sandbox-exec": "f2464cdd44c21dfae9185559d35e5f08b95efa47c2ea181e618c73c7a9802dc8"
+    },
+    "csv_sha256": {
+      "nista-2024-25.csv": "cac14ed4e6a90a81486bdc24295ea40996e7fd6fcd3834e3ffad8a2685f8c8b3",
+      "nista-2025-26.csv": "434e3667308157be0539f4ce85f208e7b69af373a2638df457f40c1197d8524e"
+    }
+  },
+  "model": {
+    "provider": "DeepSeek",
+    "model": "deepseek-flash",
+    "reasoning_effort": "low",
+    "max_output_tokens": 8192,
+    "concurrency": 1,
+    "automatic_retries": 0
+  },
+  "judges": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "client": "Codex CLI",
+    "network": "disabled",
+    "web": "disabled",
+    "primary_group_size": 40,
+    "secondary_sample_fraction": 0.2,
+    "adjudicator": "third fresh session",
+    "human_review": false,
+    "codex_cli_version": "codex-cli 0.167.1"
+  },
+  "dataset": {
+    "nista-2024-25.csv": {
+      "url": "https://assets.publishing.service.gov.uk/media/6895fbb63080e72710b2e2ef/nista_annual_report_data_2425.csv",
+      "bytes": 629559,
+      "sha256": "cac14ed4e6a90a81486bdc24295ea40996e7fd6fcd3834e3ffad8a2685f8c8b3",
+      "data_rows": 213,
+      "columns": 21
+    },
+    "nista-2025-26.csv": {
+      "url": "https://assets.publishing.service.gov.uk/media/6a4fb28da6586e258d371bfd/NISTA_Major_Projects_Annual_Report_2025-2026_Data.csv",
+      "bytes": 521941,
+      "sha256": "434e3667308157be0539f4ce85f208e7b69af373a2638df457f40c1197d8524e",
+      "data_rows": 189,
+      "columns": 21
+    }
+  },
+  "question_set": {
+    "questions_sha256": "dc142b66c0c7cbbb3131e3da36e1b3d8be95faf3873f53bdc392f4410b1d53e1",
+    "references_sha256": "ba73d86ce965e6a5449e379a51e83c3ca1a4bfca3d201f3a424462a3b5be8a18",
+    "judge_criteria_sha256": "962dd1571f647d04eec91676e0fe97963f07e9db09dd2e6505812bdefece5744",
+    "rubric_sha256": "563d26c7b15ec51f73c333743618ac6d9b0565f248a16b6e441d770b87878351",
+    "prompts_sha256": {
+      "answer-side.md": "6c7d452fef2f5966aad1307b85fce5fc2708c11f107b1eae552b98172b4eaabb",
+      "judge-adjudication.md": "cbb9fe477fbeaed276490c6bf62462574c77546abf7666807b6331e302c48009",
+      "judge-primary.md": "66b1f2c2f65b429cb0b9d1e1d58db6e262f737578a951ef4435da95123b25e5f"
+    }
+  },
+  "spend": {
+    "cap_cny": "100",
+    "stop_fraction": "0.8",
+    "list_price_cny_per_million_tokens": {
+      "input": 2,
+      "output": 8
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "bundle_id": "nista-project-review-deepseek-2026-12-v1",
+  "run": {
+    "arms": [
+      "cortrix",
+      "native"
+    ],
+    "passes": [
+      1,
+      2,
+      3
+    ],
+    "questions": 150,
+    "answers": 900
+  },
+  "judging": {
+    "primary_answers": 900,
+    "secondary_sample": 180,
+    "adjudicated": 9,
+    "human_review": false
+  }
+}
