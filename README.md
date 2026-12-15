@@ -26,6 +26,17 @@ python3 benchmarks/cuad-clause-finding/tools/validate_bundle.py \
 
 The scores are maintainer-reported measurements of one run per cell on an 840-question subset of the CUAD test split. The upstream CUAD data and its official scoring script are not distributed here; the benchmark README says how to obtain and verify them.
 
+## Agent project-review benchmark
+
+[NISTA project review](benchmarks/nista-project-review/README.md) measures an agent answering 150 questions about two years of official UK NISTA Major Projects data (402 project-year rows). The data is official public data; the questions, reference answers and judging criteria were written by the benchmark maintainers. It compares a web application in which the agent reads the data through Cortrix with an agent that reads the CSV files with native tools, using the same DeepSeek model and harness. The whole benchmark, including the application, runs from this repository.
+
+The [900-answer result bundle](results/published/nista-project-review-deepseek-2026-12-v1/README.md) records three passes of both arms. On the 132 questions the files can answer, the Cortrix application was correct on 129 to 131 per pass and native file tools on 112 to 118. On the 18 questions the files cannot answer, native file tools were correct on 17 or 18 per pass and the Cortrix application on 7 or 8. Grades come from model judges only. The bundle includes every answer, every judgment and per-answer metrics, so readers can recompute every number without running a model:
+
+```bash
+python3 benchmarks/nista-project-review/tools/validate_bundle.py \
+  results/published/nista-project-review-deepseek-2026-12-v1
+```
+
 ## Source access and historical provenance
 
 The Core snapshot used for these measurements, [`4a6299ca86c7bec21ed7b8989a729a198fe5a42a`](https://github.com/cortrix/cortrix/tree/4a6299ca86c7bec21ed7b8989a729a198fe5a42a), is now publicly inspectable. The immutable v1 bundle's reproduction guide and [`provenance/source-equivalence.json`](provenance/source-equivalence.json) retain the source-availability wording recorded before the Core repository became public. Read that wording as historical snapshot metadata, not as the current availability state.
@@ -75,6 +86,7 @@ Downloaded datasets, raw runs, logs, model files, and runtime databases are not 
 - [CUAD clause finding: overview](benchmarks/cuad-clause-finding/README.md)
 - [CUAD clause finding: methodology](benchmarks/cuad-clause-finding/docs/methodology.md)
 - [CUAD clause finding: result interpretation](benchmarks/cuad-clause-finding/docs/result-interpretation.md)
+- [NISTA project review: overview](benchmarks/nista-project-review/README.md), with [methodology](benchmarks/nista-project-review/docs/methodology.md), [result interpretation](benchmarks/nista-project-review/docs/result-interpretation.md) and [reproduction](benchmarks/nista-project-review/docs/reproduction.md)
 
 ## Project governance
 
@@ -85,7 +97,7 @@ Downloaded datasets, raw runs, logs, model files, and runtime databases are not 
 
 ## License
 
-- Code under `benchmarks/beir-retrieval-quality/runner/`, `tests/`, and `tools/` and under `benchmarks/cuad-clause-finding/runner/`, `tests/`, and `tools/` is licensed under `Apache-2.0`.
+- Code under `benchmarks/beir-retrieval-quality/runner/`, `tests/`, and `tools/`, under `benchmarks/cuad-clause-finding/runner/`, `tests/`, and `tools/`, and under `benchmarks/nista-project-review/app/`, `runner/`, `tests/`, and `tools/` is licensed under `Apache-2.0`.
 - Documentation, schemas, prompts, cell lists, curated results, and provenance are licensed under `CC-BY-4.0`.
 - Third-party datasets are not included, with one exception: the CUAD result bundle contains short contract excerpts from CUAD v1 (The Atticus Project, CC BY 4.0) in its prediction files, with attribution. Their original terms continue to apply.
 

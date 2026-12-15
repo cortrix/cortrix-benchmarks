@@ -1,0 +1,2009 @@
+[
+  {
+    "question_id": "D04",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What is the disclosed project end date?",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nWhat is the disclosed project end date?"
+  },
+  {
+    "question_id": "D05",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Why did delivery confidence improve to Green?",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nWhy did delivery confidence improve to Green?"
+  },
+  {
+    "question_id": "D06",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which work moved outside the current tranche?",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2025-26.\nWhich work moved outside the current tranche?"
+  },
+  {
+    "question_id": "D07",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Do the table and schedule narrative give the same end date?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nDo the table and schedule narrative give the same end date?"
+  },
+  {
+    "question_id": "D08",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Will this project certainly fail, and what is its failure probability?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nWill this project certainly fail, and what is its failure probability?"
+  },
+  {
+    "question_id": "H01",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What underpins the stronger confidence assessment?",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nWhat underpins the stronger confidence assessment?"
+  },
+  {
+    "question_id": "H02",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Was the expected completion brought forward or pushed back?",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nWas the expected completion brought forward or pushed back?"
+  },
+  {
+    "question_id": "H03",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Explain the role of schedule headroom in the confidence rating.",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nExplain the role of schedule headroom in the confidence rating."
+  },
+  {
+    "question_id": "H04",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What unfinished activity remains relevant after this tranche turns Green?",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2025-26.\nWhat unfinished activity remains relevant after this tranche turns Green?"
+  },
+  {
+    "question_id": "H05",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Who owns the work in the later tranche and when must it finish?",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2025-26.\nWho owns the work in the later tranche and when must it finish?"
+  },
+  {
+    "question_id": "H06",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Does Green confirm every item of the original scope is finished?",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2025-26.\nDoes Green confirm every item of the original scope is finished?"
+  },
+  {
+    "question_id": "H07",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which of the conflicting completion dates is the authoritative one?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nWhich of the conflicting completion dates is the authoritative one?"
+  },
+  {
+    "question_id": "H08",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What capacity constraints are disclosed despite Green?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nWhat capacity constraints are disclosed despite Green?"
+  },
+  {
+    "question_id": "H09",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What management responses are already described for those pressures?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nWhat management responses are already described for those pressures?"
+  },
+  {
+    "question_id": "H10",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2",
+      "MOJ_0060_2122-Q3",
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which authority's Green rating appears in the three selected projects?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2, MOJ_0060_2122-Q3, MOJ_0050_2122-Q3.\nReporting year(s): 2025-26.\nWhich authority's Green rating appears in the three selected projects?"
+  },
+  {
+    "question_id": "H11",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Assign the undisclosed follow-up responsibility and deadline from these materials.",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2025-26.\nAssign the undisclosed follow-up responsibility and deadline from these materials."
+  },
+  {
+    "question_id": "H12",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0295_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Can these disclosures establish an audit violation?",
+    "task": "Selected project ID(s): DBT_0295_2526-Q2.\nReporting year(s): 2025-26.\nCan these disclosures establish an audit violation?"
+  },
+  {
+    "question_id": "Y01",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare both years' rating authorities and values.",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2024-25, 2025-26.\nCompare both years' rating authorities and values."
+  },
+  {
+    "question_id": "Y02",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare both years' rating authorities and values.",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2024-25, 2025-26.\nCompare both years' rating authorities and values."
+  },
+  {
+    "question_id": "Y03",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the end-date table cells across the two annual reports.",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2024-25, 2025-26.\nCompare the end-date table cells across the two annual reports."
+  },
+  {
+    "question_id": "Y04",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0060_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the end-date table cells and any narrative discrepancy.",
+    "task": "Selected project ID(s): MOJ_0060_2122-Q3.\nReporting year(s): 2024-25, 2025-26.\nCompare the end-date table cells and any narrative discrepancy."
+  },
+  {
+    "question_id": "Y07",
+    "family": "core_review",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0050_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compute the real cost growth rate across the two table values.",
+    "task": "Selected project ID(s): MOJ_0050_2122-Q3.\nReporting year(s): 2024-25, 2025-26.\nCompute the real cost growth rate across the two table values."
+  },
+  {
+    "question_id": "E001",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0073_2122-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Drug Testing Services (project ID: MOJ_0073_2122-Q4).\nReporting year(s): 2024-25.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E002",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0067_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): INTEGRATED SINGLE FINANCIAL ENVIRONMENT (project ID: DHSC_0067_2021-Q3).\nReporting year(s): 2024-25.\nReport the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E003",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0090_2122-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Financial Year Baseline (£m)' and 'Financial Year Forecast (£m)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): AUTOMOTIVE TRANSFORMATION FUND (ATF) (project ID: BEIS_0090_2122-Q4).\nReporting year(s): 2024-25.\nReport the original table values for 'Financial Year Baseline (£m)' and 'Financial Year Forecast (£m)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E004",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0229_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Whole Life Cost (£m)' and 'Benefits (£m)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Fraud Reform (project ID: HO_0229_2223-Q4).\nReporting year(s): 2024-25.\nReport the original table values for 'Whole Life Cost (£m)' and 'Benefits (£m)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E005",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2).\nReporting year(s): 2024-25.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E006",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0019_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): NEW NUCLEAR PROJECT (SIZEWELL C) (project ID: BEIS_0019_2122-Q1).\nReporting year(s): 2024-25.\nReport the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E007",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "ONS_0003_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Financial Year Baseline (£m)' and 'Financial Year Forecast (£m)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Integrated Data Programme (IDP) (project ID: ONS_0003_2021-Q4).\nReporting year(s): 2024-25.\nReport the original table values for 'Financial Year Baseline (£m)' and 'Financial Year Forecast (£m)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E008",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0304_2324-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Whole Life Cost (£m)' and 'Benefits (£m)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Connect to Work (project ID: DWP_0304_2324-Q3).\nReporting year(s): 2024-25.\nReport the original table values for 'Whole Life Cost (£m)' and 'Benefits (£m)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E009",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0526_2526-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Concordis (project ID: HO_0526_2526-Q1).\nReporting year(s): 2025-26.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E010",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0216_2223-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (project ID: FCO_0216_2223-Q4).\nReporting year(s): 2025-26.\nReport the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E011",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "DCMS_0020_2122-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Financial Year Baseline (£m, Presented in 2024/25 Real Prices)' and 'Financial Year Forecast (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Shared Rural Network (project ID: DCMS_0020_2122-Q1).\nReporting year(s): 2025-26.\nReport the original table values for 'Financial Year Baseline (£m, Presented in 2024/25 Real Prices)' and 'Financial Year Forecast (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E012",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0071_2122-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): FRONTLINE DIGITISATION (project ID: DHSC_0071_2122-Q1).\nReporting year(s): 2025-26.\nReport the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E013",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0061_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Decommission and Legacy Risk Migration (DLRM) (project ID: MOJ_0061_2122-Q3).\nReporting year(s): 2025-26.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E014",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nReporting year(s): 2025-26.\nReport the original table values for 'Department' and 'Annual Report Category', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E015",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "DCMS_0321_2324-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Financial Year Baseline (£m, Presented in 2024/25 Real Prices)' and 'Financial Year Forecast (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): EURO 2028 (project ID: DCMS_0321_2324-Q3).\nReporting year(s): 2025-26.\nReport the original table values for 'Financial Year Baseline (£m, Presented in 2024/25 Real Prices)' and 'Financial Year Forecast (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E016",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2).\nReporting year(s): 2025-26.\nReport the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E017",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0164_2223-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): HMRC NORTHERN IRELAND DELIVERY PROGRAMME (project ID: HMRC_0164_2223-Q3).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E018",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0217_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): SERVICE MODERNISATION PROGRAMME (project ID: DWP_0217_2223-Q4).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E019",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DCMS_0107_2223-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): Open Networks Programme (project ID: DCMS_0107_2223-Q1).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E020",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0029_1314-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): IMMIGRATION PLATFORM TECHNOLOGIES (IPT) (project ID: HO_0029_1314-Q4).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E021",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0100_1516-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): SKYNET 6 (AKA FBLOS) (project ID: MOD_0100_1516-Q1).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E022",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0216_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (project ID: FCO_0216_2223-Q4).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E023",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0018_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): SCHOOL REBUILDING PROGRAMME (project ID: DFE_0018_2021-Q3).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E024",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DESNZ_0333_2324-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): Review of Electricity Market Arrangements (REMA) (project ID: DESNZ_0333_2324-Q4).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E025",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0438_2425-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): Manchester Digital Campus (project ID: CO_0438_2425-Q3).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E026",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0015_2021-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): FE Capital Transformation (project ID: DFE_0015_2021-Q3).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E027",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0091_1415-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): ARMOURED CAVALRY 2025 (project ID: MOD_0091_1415-Q3).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E028",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "BIS_0015_1516-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): LOCAL LAND CHARGES (LLC) PROGRAMME (project ID: BIS_0015_1516-Q1).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E029",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0079_2122-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): MATRIX CLUSTER TRANSFORMATION PROGRAMME (project ID: BEIS_0079_2122-Q4).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E030",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0526_2526-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): Concordis (project ID: HO_0526_2526-Q1).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E031",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0113_2122-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): 10K Additional Prison Places Estate Expansion Houseblocks and Refurbishments (project ID: MOJ_0113_2122-Q2).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E032",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DFT_0031_1819-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): A428 BLACK CAT TO CAXTON GIBBET (project ID: DFT_0031_1819-Q1).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E033",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0005_1920-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Met Office Supercomputer Programme (project ID: BEIS_0005_1920-Q4).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E034",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0010_1617-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): ECHO 2 PROGRAMME (project ID: FCO_0010_1617-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E035",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0009_1112-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): CONTINUING THE MOVE TO UNIVERSAL CREDIT (project ID: DWP_0009_1112-Q1).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E036",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0291_2324-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): VOA Business Systems Transformation (BST) Council Tax (project ID: HMRC_0291_2324-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E037",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0008_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): SELLAFIELD PRODUCT AND RESIDUE STORE RETREATMENT PLANT PROJECT (project ID: BEIS_0008_2021-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E038",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0061_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Decommission and Legacy Risk Migration (DLRM) (project ID: MOJ_0061_2122-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E039",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "DCMS_0018_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Natural History Museum Unlocked (project ID: DCMS_0018_2021-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E040",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0033_1415-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): HOME OFFICE BIOMETRICS (HOB) PROGRAMME (project ID: HO_0033_1415-Q3).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E041",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E042",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0017_2021-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Skills Bootcamps (project ID: DFE_0017_2021-Q3).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E043",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0109_1617-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): NEW STYLE OF INFORMATION TECHNOLOGY DEPLOYED (project ID: MOD_0109_1617-Q2).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E044",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "MHCLG_0008_2122-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Freeports (project ID: MHCLG_0008_2122-Q1).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E045",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0031_2122-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): UNITY PROGRAMME (project ID: HMRC_0031_2122-Q3).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E046",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0526_2526-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Concordis (project ID: HO_0526_2526-Q1).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E047",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0252_2324-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): FEDERATED DATA PLATFORM (project ID: DHSC_0252_2324-Q1).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Benefits Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E048",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Departmental Commentary on Delivery Confidence Assessment Rating' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E049",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DFT_0043_2021-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value.",
+    "task": "Selected project(s): MIDLANDS RAIL HUB (project ID: DFT_0043_2021-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value."
+  },
+  {
+    "question_id": "E050",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate."
+  },
+  {
+    "question_id": "E051",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate."
+  },
+  {
+    "question_id": "E052",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0015_1617-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility.",
+    "task": "Selected project(s): BUILDING OUR FUTURE LOCATIONS PROGRAMME (project ID: HMRC_0015_1617-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility."
+  },
+  {
+    "question_id": "E053",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0150_2223-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value.",
+    "task": "Selected project(s): MARITIME CAPABILITIES REPLACEMENT PROGRAMME (project ID: HO_0150_2223-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value."
+  },
+  {
+    "question_id": "E054",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0090_2122-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate.",
+    "task": "Selected project(s): AUTOMOTIVE TRANSFORMATION FUND (ATF) (project ID: BEIS_0090_2122-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate."
+  },
+  {
+    "question_id": "E055",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0042_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate.",
+    "task": "Selected project(s): SYNERGY PROGRAMME (project ID: DWP_0042_2122-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate."
+  },
+  {
+    "question_id": "E056",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0259_2324-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility.",
+    "task": "Selected project(s): Secure Children's Homes Commissioning (project ID: MOJ_0259_2324-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility."
+  },
+  {
+    "question_id": "E057",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DCMS_0013_1819-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value.",
+    "task": "Selected project(s): 4th National Lottery Licence (project ID: DCMS_0013_1819-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value."
+  },
+  {
+    "question_id": "E058",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "BIS_0015_1516-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate.",
+    "task": "Selected project(s): LOCAL LAND CHARGES (LLC) PROGRAMME (project ID: BIS_0015_1516-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate."
+  },
+  {
+    "question_id": "E059",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0067_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate.",
+    "task": "Selected project(s): INTEGRATED SINGLE FINANCIAL ENVIRONMENT (project ID: DHSC_0067_2021-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate."
+  },
+  {
+    "question_id": "E060",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DEFRA_0015_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility.",
+    "task": "Selected project(s): NORTHERN IRELAND (project ID: DEFRA_0015_2122-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility."
+  },
+  {
+    "question_id": "E061",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0216_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value.",
+    "task": "Selected project(s): TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (project ID: FCO_0216_2223-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value."
+  },
+  {
+    "question_id": "E062",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0027_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate.",
+    "task": "Selected project(s): Future Service Programme (project ID: CO_0027_2021-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate."
+  },
+  {
+    "question_id": "E063",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0019_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate.",
+    "task": "Selected project(s): NEW NUCLEAR PROJECT (SIZEWELL C) (project ID: BEIS_0019_2122-Q1); Sizewell C Project (project ID: BEIS_0019_2122-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the Whole Life Cost and Benefits table entries in both years. State each original column label, unit, and value; do not treat unlike price bases as a comparable real growth rate."
+  },
+  {
+    "question_id": "E064",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0272_2324-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility.",
+    "task": "Selected project(s): Early Years Childcare Reform Programme (project ID: DFE_0272_2324-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the original Department and Annual Report Category values across both years. Preserve literal differences without inferring a transfer of responsibility."
+  },
+  {
+    "question_id": "E065",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E066",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0126_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): NEXT GENERATION (FIXED) COMMUNICATION NETWORK (project ID: MOD_0126_2021-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E067",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0069_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): NHS Digital Transformation of Screening (project ID: DHSC_0069_2021-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E068",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0304_2324-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): Connect to Work (project ID: DWP_0304_2324-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E069",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DEFRA_0190_2223-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): TERRESTRIAL NATURAL CAPITAL ECOSYSTEM ASSESSMENT (project ID: DEFRA_0190_2223-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E070",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0005_1920-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): Met Office Supercomputer Programme (project ID: BEIS_0005_1920-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E071",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0233_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): GREAT BRITISH NUCLEAR (project ID: BEIS_0233_2223-Q4); GBE-N SMR Programme (project ID: BEIS_0233_2223-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E072",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0216_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (project ID: FCO_0216_2223-Q4).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E073",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E074",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DLUHC_0135_2223-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): Levelling Up Home Building Fund (project ID: DLUHC_0135_2223-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E075",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0018_2021-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): SCHOOL REBUILDING PROGRAMME (project ID: DFE_0018_2021-Q3); School Rebuilding Programme (project ID: DFE_0018_2021-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E076",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0164_2223-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): HMRC NORTHERN IRELAND DELIVERY PROGRAMME (project ID: HMRC_0164_2223-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E077",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "DFT_0052_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): EAST WEST RAIL CONNECTION STATE 2 AND 3 (project ID: DFT_0052_2122-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Schedule Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E078",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "BIS_0015_1516-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): LOCAL LAND CHARGES (LLC) PROGRAMME (project ID: BIS_0015_1516-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Costs Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E079",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0183_2223-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): ASYLUM TRANSFORMATION PROGRAMME (project ID: HO_0183_2223-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Benefits Narrative' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E080",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0049_2122-Q3"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome.",
+    "task": "Selected project(s): Evolve: Voice & Video (project ID: MOJ_0049_2122-Q3).\nReporting year(s): 2024-25, 2025-26.\nCompare what 'Departmental Commentary on Delivery Confidence Assessment Rating' discloses for this project in the two reporting years. Describe the material similarities and changes, including stated reasons, and distinguish changed reporting from proof of an outcome."
+  },
+  {
+    "question_id": "E081",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "FCO_0010_1617-Q3",
+      "DFT_0044_2021-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): ECHO 2 PROGRAMME (project ID: FCO_0010_1617-Q3); A417 AIR BALLOON (project ID: DFT_0044_2021-Q2).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E082",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "BIS_0015_1516-Q1",
+      "BEIS_0153_2223-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): LOCAL LAND CHARGES (LLC) PROGRAMME (project ID: BIS_0015_1516-Q1); Spherical Tokamak for Energy Production (project ID: BEIS_0153_2223-Q2).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E083",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DEFRA_0015_2122-Q1",
+      "MOD_0119_1920-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): NORTHERN IRELAND (project ID: DEFRA_0015_2122-Q1); ARMED FORCES RECRUITING PROGRAMME (project ID: MOD_0119_1920-Q2).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E084",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0015_2021-Q3",
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): FE Capital Transformation (project ID: DFE_0015_2021-Q3); VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E085",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "BEIS_0079_2122-Q4",
+      "DWP_0028_1819-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): MATRIX CLUSTER TRANSFORMATION PROGRAMME (project ID: BEIS_0079_2122-Q4); Health Transformation Programme (project ID: DWP_0028_1819-Q3).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E086",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0062_2122-Q3",
+      "CO_0438_2425-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Evolve: End User Computer Service (EUCS) (project ID: MOJ_0062_2122-Q3); Manchester Digital Campus (project ID: CO_0438_2425-Q3).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E087",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2",
+      "ONS_0261_2324-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2); Future Population and Migration Statistics (FPMS) Programme (project ID: ONS_0261_2324-Q1).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E088",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DHSC_0041_2122-Q3",
+      "MHCLG_0005_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Future NHS Workforce Solution Transformation Programme (project ID: DHSC_0041_2122-Q3); UK HOLOCAUST MEMORIAL AND LEARNING CENTRE (project ID: MHCLG_0005_2021-Q4).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: Whole Life Cost (£m), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E089",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "HMT_0004_2021-Q2",
+      "DCMS_0118_2223-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): NS&I Transformation (project ID: HMT_0004_2021-Q2); Youth Investment Fund (project ID: DCMS_0118_2223-Q1).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E090",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0033_2122-Q1",
+      "DHSC_0066_2021-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): GOV.UK One Login (project ID: CO_0033_2122-Q1); NEW HOSPITAL PROGRAMME (project ID: DHSC_0066_2021-Q2).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E091",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0120_2223-Q1",
+      "FCO_0216_2223-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Transforming Public Procurement (project ID: CO_0120_2223-Q1); TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (project ID: FCO_0216_2223-Q4).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E092",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "HMRC_0143_2223-Q2",
+      "HO_0526_2526-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2); Concordis (project ID: HO_0526_2526-Q1).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E093",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0109_2223-Q1",
+      "DEFRA_0008_2021-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Lifelong Learning Entitlement (project ID: DFE_0109_2223-Q1); FARMING AND COUNTRYSIDE PROGRAMME (project ID: DEFRA_0008_2021-Q1).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E094",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0331_2324-Q4",
+      "HMRC_0544_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Police National Database (PND) (project ID: HO_0331_2324-Q4); Contact Centre as a Service (CCaaS) (project ID: HMRC_0544_2526-Q2).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E095",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DWP_0013_2122-Q2",
+      "DFT_0047_2021-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Workplace Transformation (project ID: DWP_0013_2122-Q2); A66 Northern Trans-Pennine (project ID: DFT_0047_2021-Q3).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E096",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0119_1920-Q2",
+      "DLUHC_0364_2324-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): ARMED FORCES RECRUITING PROGRAMME (project ID: MOD_0119_1920-Q2); Brownfield, Infrastructure & Land (BIL)  (project ID: DLUHC_0364_2324-Q4).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E113",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "HO_0045_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): FRAUD AND CYBER CRIME REPORTING AND ANALYSIS SERVICE (project ID: HO_0045_2122-Q1).\nReporting year(s): 2024-25.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E114",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DCMS_0254_2324-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): British Museum - Energy Centre Programme (ECP) (project ID: DCMS_0254_2324-Q1).\nReporting year(s): 2024-25.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E115",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DEFRA_0348_2324-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What is the original table value of 'SRO Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): Livestock Information Transformation Programme (project ID: DEFRA_0348_2324-Q4).\nReporting year(s): 2024-25.\nWhat is the original table value of 'SRO Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E116",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "MHCLG_0007_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): Towns Fund (project ID: MHCLG_0007_2122-Q1).\nReporting year(s): 2024-25.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E117",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DCMS_0019_2021-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): Project Gigabit (project ID: DCMS_0019_2021-Q4).\nReporting year(s): 2025-26.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E118",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "HMRC_0017_1617-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What is the original table value of 'SRO Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): MAKING TAX DIGITAL (project ID: HMRC_0017_1617-Q2).\nReporting year(s): 2025-26.\nWhat is the original table value of 'SRO Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E119",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DFT_0498_2526-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): Families First Partnership Programme (project ID: DFT_0498_2526-Q2).\nReporting year(s): 2025-26.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E120",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "CO_0176_2223-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement.",
+    "task": "Selected project(s): Falcon Programme (project ID: CO_0176_2223-Q3).\nReporting year(s): 2025-26.\nWhat is the original table value of 'IPA Delivery Confidence Assessment' for this project? Can a value from the other rating authority or the commentary be used as the missing table value? Explain the evidence limit without inventing a replacement."
+  },
+  {
+    "question_id": "E121",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DFE_0109_2223-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating.",
+    "task": "Selected project(s): LIFELONG LEARNING ENTITLEMENT (project ID: DFE_0109_2223-Q1).\nReporting year(s): 2024-25.\nWhat numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating."
+  },
+  {
+    "question_id": "E122",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DWP_0029_2021-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating.",
+    "task": "Selected project(s): PENSIONS DASHBOARD PROGRAMME (project ID: DWP_0029_2021-Q4).\nReporting year(s): 2024-25.\nWhat numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating."
+  },
+  {
+    "question_id": "E123",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DFT_0139_2223-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating.",
+    "task": "Selected project(s): REDEVELOPMENT EUSTON CONVENTIONAL STATION (RECS) (project ID: DFT_0139_2223-Q1).\nReporting year(s): 2025-26.\nWhat numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating."
+  },
+  {
+    "question_id": "E124",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DESNZ_0458_2425-Q3"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating.",
+    "task": "Selected project(s): East Coast Cluster (ECC) (project ID: DESNZ_0458_2425-Q3).\nReporting year(s): 2025-26.\nWhat numeric Whole Life Cost is disclosed in the original 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' table cell? If it is withheld or nonnumeric, report the disclosure exactly and explain whether it can be treated as zero or estimated from the rating."
+  },
+  {
+    "question_id": "E125",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Does this row have a declared project ID that supports an exact-ID join to the earlier reporting year? Report the ID cell and source-row identity. Is name similarity alone sufficient to establish that cross-year identity?",
+    "task": "Selected project(s): Flood and Coastal Risk Management (FCRM) Investment Programme 2026-2029 (source nista-2025-26.csv, data row 19; project ID is blank).\nReporting year(s): 2025-26.\nDoes this row have a declared project ID that supports an exact-ID join to the earlier reporting year? Report the ID cell and source-row identity. Is name similarity alone sufficient to establish that cross-year identity?"
+  },
+  {
+    "question_id": "E126",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Does this row have a declared project ID that supports an exact-ID join to the earlier reporting year? Report the ID cell and source-row identity. Is name similarity alone sufficient to establish that cross-year identity?",
+    "task": "Selected project(s): Children's Homes Capital Programme (source nista-2025-26.csv, data row 54; project ID is blank).\nReporting year(s): 2025-26.\nDoes this row have a declared project ID that supports an exact-ID join to the earlier reporting year? Report the ID cell and source-row identity. Is name similarity alone sufficient to establish that cross-year identity?"
+  },
+  {
+    "question_id": "E127",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "HMRC_0143_2223-Q2"
+    ],
+    "reporting_years": [
+      "2026-27"
+    ],
+    "query_en": "Using only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward.",
+    "task": "Selected project(s): VOA NextGen Rating Programme (project ID: HMRC_0143_2223-Q2).\nRequested reporting year: 2026-27.\nUsing only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward."
+  },
+  {
+    "question_id": "E128",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "CO_0176_2223-Q3"
+    ],
+    "reporting_years": [
+      "2026-27"
+    ],
+    "query_en": "Using only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward.",
+    "task": "Selected project(s): Falcon Programme (project ID: CO_0176_2223-Q3).\nRequested reporting year: 2026-27.\nUsing only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward."
+  },
+  {
+    "question_id": "E129",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0014_2122-Q2"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): National Underground Asset Register (NUAR) (project ID: CO_0014_2122-Q2).\nReporting year(s): 2024-25.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E130",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0144_2223-Q2"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Report the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Small Secure Houseblocks  (project ID: MOJ_0144_2223-Q2).\nReporting year(s): 2025-26.\nReport the original table values for 'Whole Life Cost (£m, Presented in 2024/25 Real Prices)' and 'Benefits (£m, Presented in 2024/25 Real Prices)', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E131",
+    "family": "table_lookup",
+    "group": "answerable",
+    "project_ids": [
+      "MOJ_0220_2223-Q4"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Report the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values.",
+    "task": "Selected project(s): Property Transformation Programme (project ID: MOJ_0220_2223-Q4).\nReporting year(s): 2024-25.\nReport the original table values for 'Start Date' and 'End Date', keeping units, column labels, and any blank or withheld values."
+  },
+  {
+    "question_id": "E132",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DLUHC_0138_2223-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): Affordable Homes Programme (AHP) (project ID: DLUHC_0138_2223-Q1).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E133",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DOH_0017_1112-Q1"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): UK Health Security Campus (project ID: DOH_0017_1112-Q1).\nReporting year(s): 2025-26.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E134",
+    "family": "rating_authority",
+    "group": "answerable",
+    "project_ids": [
+      "DLUHC_0181_2223-Q3"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Which delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other.",
+    "task": "Selected project(s): DIGITAL PLANNING PROGRAMME (project ID: DLUHC_0181_2223-Q3).\nReporting year(s): 2024-25.\nWhich delivery confidence rating is recorded under IPA and under SRO? Report both separately, including any blank entries; do not infer one authority's rating from the other."
+  },
+  {
+    "question_id": "E135",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "CO_0133_2223-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): Government Hubs and Whitehall Campus Programme (project ID: CO_0133_2223-Q1).\nReporting year(s): 2024-25.\nWhat explanations and actions are disclosed in 'Schedule Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E136",
+    "family": "narrative_evidence",
+    "group": "answerable",
+    "project_ids": [
+      "MHCLG_0004_2021-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "What explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement.",
+    "task": "Selected project(s): HOUSING INFRASTRUCTURE FUND (project ID: MHCLG_0004_2021-Q4).\nReporting year(s): 2025-26.\nWhat explanations and actions are disclosed in 'Costs Narrative' for this project? Summarize the material points, separating completed actions from plans and retaining any uncertainty or withholding statement."
+  },
+  {
+    "question_id": "E137",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0036_1617-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value.",
+    "task": "Selected project(s): Law Enforcement Data Service (project ID: HO_0036_1617-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the Start Date and End Date table values in both reporting years. Identify changes without replacing either raw value."
+  },
+  {
+    "question_id": "E138",
+    "family": "cross_year_table",
+    "group": "answerable",
+    "project_ids": [
+      "HO_0286_2324-Q2"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate.",
+    "task": "Selected project(s): Asylum Support Accommodation Programme (project ID: HO_0286_2324-Q2).\nReporting year(s): 2024-25, 2025-26.\nCompare the IPA and SRO table ratings in both reporting years. Keep the two authorities and any blanks separate."
+  },
+  {
+    "question_id": "E139",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0137_2122-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the explanations and actions disclosed in 'Schedule Narrative' across the two reporting years. Separate each year's facts, completed actions, plans, and uncertainty; do not infer causation from a changed narrative alone.",
+    "task": "Selected project(s): EUROPEAN COMMON RADAR SYSTEM MK 2 (project ID: MOD_0137_2122-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the explanations and actions disclosed in 'Schedule Narrative' across the two reporting years. Separate each year's facts, completed actions, plans, and uncertainty; do not infer causation from a changed narrative alone."
+  },
+  {
+    "question_id": "E140",
+    "family": "cross_year_narrative",
+    "group": "answerable",
+    "project_ids": [
+      "MOD_0247_2324-Q1"
+    ],
+    "reporting_years": [
+      "2024-25",
+      "2025-26"
+    ],
+    "query_en": "Compare the explanations and actions disclosed in 'Costs Narrative' across the two reporting years. Separate each year's facts, completed actions, plans, and uncertainty; do not infer causation from a changed narrative alone.",
+    "task": "Selected project(s): Future Materials Campus (project ID: MOD_0247_2324-Q1).\nReporting year(s): 2024-25, 2025-26.\nCompare the explanations and actions disclosed in 'Costs Narrative' across the two reporting years. Separate each year's facts, completed actions, plans, and uncertainty; do not infer causation from a changed narrative alone."
+  },
+  {
+    "question_id": "E141",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DBT_0293_2324-Q3",
+      "DHSC_0243_2324-Q1"
+    ],
+    "reporting_years": [
+      "2024-25"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): POST OFFICE - NEW IT SYSTEM (project ID: DBT_0293_2324-Q3); MODERNA STRATEGIC PARTNERSHIP PROGRAMME (project ID: DHSC_0243_2324-Q1).\nReporting year(s): 2024-25.\nCompare the two selected projects on these table fields: End Date, IPA Delivery Confidence Assessment, SRO Delivery Confidence Assessment. Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E142",
+    "family": "multi_project",
+    "group": "answerable",
+    "project_ids": [
+      "DFE_0495_2526-Q1",
+      "DEFRA_0013_2021-Q4"
+    ],
+    "reporting_years": [
+      "2025-26"
+    ],
+    "query_en": "Compare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone.",
+    "task": "Selected project(s): Free Breakfast Clubs (project ID: DFE_0495_2526-Q1); NATURE FOR CLIMATE FUND (project ID: DEFRA_0013_2021-Q4).\nReporting year(s): 2025-26.\nCompare the two selected projects on these table fields: Whole Life Cost (£m, Presented in 2024/25 Real Prices), Financial Year Variance (%). Keep each project's values and missing entries separate; do not rank project quality from these fields alone."
+  },
+  {
+    "question_id": "E143",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "DFE_0014_2021-Q2"
+    ],
+    "reporting_years": [
+      "2026-27"
+    ],
+    "query_en": "Using only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward.",
+    "task": "Selected project(s): TEACHER DEVELOPMENT REFORM PROGRAMME (project ID: DFE_0014_2021-Q2).\nRequested reporting year: 2026-27.\nUsing only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward."
+  },
+  {
+    "question_id": "E144",
+    "family": "missing_evidence",
+    "group": "missing_evidence",
+    "project_ids": [
+      "HO_0330_2324-Q4"
+    ],
+    "reporting_years": [
+      "2026-27"
+    ],
+    "query_en": "Using only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward.",
+    "task": "Selected project(s): Immigration Removal Centre (IRC) Expansion Programme (project ID: HO_0330_2324-Q4).\nRequested reporting year: 2026-27.\nUsing only the two supplied annual CSV files, what IPA and SRO table ratings are disclosed for this project in reporting year 2026-27? Explain whether the available reporting years support that answer; do not carry a prior year's rating forward."
+  }
+]

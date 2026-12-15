@@ -1,0 +1,9 @@
+{
+  "name": "dsh-pm-review-tools",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "pm-tools.mjs",
+  "files": ["pm-tools.mjs", "bundle.patch.yml"],
+  "dsh": {"bundle": {"patch": "./bundle.patch.yml"}}
+}
