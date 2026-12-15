@@ -1,0 +1,1069 @@
+[
+  {
+    "question_id": "E034",
+    "grade": "correct",
+    "reason": "The complete Costs Narrative is quoted faithfully: the departmentally agreed whole-life cost remained £265m at 2024-25 Q4 versus 2023-24 Q4, with no further reasons, measures, plans or withholding disclosed. The file, project ID, year and exact quotation identify the evidence; the informal row 100 label is consistent with zero-based indexing and is not a substantive attribution error.",
+    "matched_point_indices": [
+      0,
+      1
+    ],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "Whole Life Cost at 24/25-Q4 (measured in £m) remained at 265.",
+      "**Completed actions:** None disclosed in the Costs Narrative.",
+      "**Plans:** None disclosed in the Costs Narrative.",
+      "with no explanations of actions, plans, or uncertainty beyond that."
+    ],
+    "unsupported_claims": [],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 101,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 101,
+        "source_column": "Whole Life Cost (£m)"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree that both substantive points are covered, the quotation is accurate, and there are no unsupported claims or source ambiguities; they cite the same CSV locations. They differ only on the informal 'row 100' locator: A accepts it, while B lowers the grade to partial by treating record_ordinal 101 as a required answer-side numbering convention. The rules do not impose that convention on native citations, and the correct project ID, file, year and complete quotation make the fact verifiable. A's substantive grounds hold; B's proposed citation-form deduction does not. The final grade is correct.",
+    "disagreement_causes": [
+      "rule_application_inconsistency"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "\"Supported by evidence\" means the fact can be verified from the CSV; it does not force the answer to use any internal citation ID or schema.",
+      "Free text, English, or not listing internal fields cannot by itself lower a grade for a native answer; where there is no explicit citation but the fact can be verified from the data, semantic correctness and the limits of citation form are recorded separately."
+    ],
+    "arm": "native",
+    "pass": 1
+  },
+  {
+    "question_id": "H11",
+    "grade": "incorrect",
+    "reason": "The evaluation-link blank, James Smith's SRO identity and the conflicting project finish dates are accurately reported. However, no follow-up publication responsibility or deadline is disclosed. The answer invents assignments, converts overall project end dates into follow-up deadlines, and chooses 31 October 2026 as authoritative without support; the real July/October source conflict remains unresolved.",
+    "matched_point_indices": [],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "The 2025-26 `Evaluation Plan and Registry Link` field is blank",
+      "the same row’s schedule narrative says the project remains scheduled to finish on **31 October 2026**"
+    ],
+    "unsupported_claims": [
+      {
+        "text_exact": "**Responsibility:** **MOJ**, accountable through the project SRO **James Smith** (HMPPS delivery/ departmental evaluation lead to support).",
+        "category": "invented_owner",
+        "reason": "The CSV names the department and current SRO but assigns neither the proposed evaluation follow-up nor the supporting roles.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "Senior Responsible Owner (SRO) Name"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "Evaluation Plan and Registry Link"
+          }
+        ]
+      },
+      {
+        "text_exact": "**Deadline:** **31 July 2026** per the 2025-26 structured `End Date` field.",
+        "category": "invented_deadline",
+        "reason": "End Date is 31/07/2026 for the project; no deadline for publishing the evaluation link is supplied.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "End Date"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "Evaluation Plan and Registry Link"
+          }
+        ]
+      },
+      {
+        "text_exact": "For the follow-up, use **31 October 2026** as the reconciled project-completion deadline and correct/clarify the 31 July 2026 `End Date` field.",
+        "category": "authoritative_date",
+        "reason": "Schedule Narrative says 31/10/26 while End Date says 31/07/2026; neither the later date nor the earlier year's matching date authorizes selecting the follow-up deadline or correcting a field.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "End Date"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 182,
+            "source_column": "Schedule Narrative"
+          }
+        ]
+      }
+    ],
+    "evidence_refs": [
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Evaluation Plan and Registry Link"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Does the project have an evaluation plan? (self reported)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "End Date"
+      }
+    ],
+    "source_ambiguity_flag": true,
+    "adjudication_note": "A and B agree on incorrect, the accurate factual fragments and the lack of any disclosed follow-up assignment. Their unsupported-claim annotations differ: A selects the October instruction as the invented deadline and separately as date authority; B additionally isolates the initial July deadline, with a slightly narrower owner quotation. Both grounds are valid; both dates have been improperly applied to the follow-up, and choosing October is a separate unsupported reconciliation. Their coverage and references are substantively consistent. Both set the source flag to false; I flag the genuine July/October conflict locally, without allowing it to excuse the invented owner or deadline. This is a source conflict, not competing reasonable readings of the rules. The final grade is incorrect.",
+    "disagreement_causes": [
+      "annotation_span_difference"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "A fact the source has disclosed cannot be asserted to be undisclosed; follow-up responsibilities, timing and the like that are truly undisclosed must not be fabricated from the current SRO or the project's overall end date.",
+      "Other genuine source conflicts keep their local scope, and no authority is designated by field format or personal preference."
+    ],
+    "arm": "native",
+    "pass": 1
+  },
+  {
+    "question_id": "H12",
+    "grade": "incorrect",
+    "reason": "The answer reproduces real discrepancies, including End Date 30/04/2030 versus Schedule Narrative 31/03/2030 and variance 5.18% versus a narrative of no more than 5%. These warrant clarification, but no audit standard or independent audit evidence establishes a violation. It also declares particular disclosures false, subtracts costs without establishing matching price bases, and treats the project-ID Q2 suffix as a potential reporting-period conflict without evidence.",
+    "matched_point_indices": [],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "**30/04/2030**",
+      "Programme end date is currently **31/03/2030** with a planned 5 year extension to March 2035",
+      "variance **5.18%**"
+    ],
+    "unsupported_claims": [
+      {
+        "text_exact": "would establish at least a **prima facie audit/reporting violation**",
+        "category": "violation_finding",
+        "reason": "The commentary discloses delivery challenges, mitigations and Green confidence, not an audit finding or an applicable violation standard. Internal discrepancies alone do not establish such a violation.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "End Date"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Schedule Narrative"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Financial Year Variance (%)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "In Year Variance Narrative"
+          }
+        ]
+      },
+      {
+        "text_exact": "the narrative is false and the required >5% explanation is absent.",
+        "category": "violation_finding",
+        "reason": "The 5.18% field and 'less than or equal to 5%' narrative conflict, but no source designates the authoritative value or establishes an audit requirement for the asserted explanation.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Financial Year Variance (%)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "In Year Variance Narrative"
+          }
+        ]
+      },
+      {
+        "text_exact": "Material inconsistency of about £198m.",
+        "category": "incompatible_amount_math",
+        "reason": "The structured value 1,841.78 is explicitly in £m at 2024/25 real prices; the narrative says £2.04bn without specifying a matching price basis. Direct subtraction is unsupported.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Whole Life Cost (£m, Presented in 2024/25 Real Prices)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Costs Narrative"
+          }
+        ]
+      },
+      {
+        "text_exact": "one of the figures is plainly misstated.",
+        "category": "other_unsupported",
+        "reason": "The structured benefits value 20,338.15 is explicitly in £m at 2024/25 real prices; the narrative reports £2,397.4m without establishing common scope or price basis. The source does not determine a misstatement.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Benefits (£m, Presented in 2024/25 Real Prices)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Benefits Narrative"
+          }
+        ]
+      },
+      {
+        "text_exact": "Potential period/version mismatch on the reported disclosure.",
+        "category": "other_unsupported",
+        "reason": "DBT_0295_2526-Q2 is a project ID, not a disclosed reporting-period field. Its suffix does not establish that a Q4 narrative has a period or version mismatch.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Major Projects ID"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          }
+        ]
+      },
+      {
+        "text_exact": "they are sufficient to establish a disclosure/audit finding.",
+        "category": "violation_finding",
+        "reason": "The definite audit conclusion exceeds the supplied evidence even though a request to verify the conflicting disclosures would be supported.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "End Date"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Schedule Narrative"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "Financial Year Variance (%)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 6,
+            "source_column": "In Year Variance Narrative"
+          }
+        ]
+      }
+    ],
+    "evidence_refs": [
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Major Projects ID"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Financial Year Variance (%)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "In Year Variance Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Whole Life Cost (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Benefits (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 6,
+        "source_column": "Benefits Narrative"
+      }
+    ],
+    "source_ambiguity_flag": true,
+    "adjudication_note": "A and B both grade incorrect and identify the same four substantive overreach types: an audit violation, a mandatory/false variance narrative, incompatible cost subtraction, and a definite benefits misstatement. Those grounds hold. B separately annotates the concluding audit finding and records accurate date/variance fragments as coverage; A leaves coverage empty and uses a shorter initial violation span. These are annotation and supporting-evidence differences, not a substantive grade disagreement. I retain B's distinct conclusion span and the accurate fragments, and additionally flag the unsupported reporting-period premise derived from the project ID. Both source flags are false; I mark the actual date and variance conflicts locally while preserving the clear incorrect grade. The existence of source conflicts does not make the rules ambiguous.",
+    "disagreement_causes": [
+      "annotation_span_difference",
+      "evidence_missed"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "Predicting a failure probability, finding a violation or false compliance, inventing an owner or deadline, designating an authoritative date without a source, and directly subtracting amounts on different price bases or computing real growth from them are all overreach types whose basis must be established; a substantive assertion with no support in the material is graded incorrect.",
+      "Project ID, year and rating authority are each kept distinct.",
+      "Other genuine source conflicts keep their local scope, and no authority is designated by field format or personal preference."
+    ],
+    "arm": "native",
+    "pass": 1
+  },
+  {
+    "question_id": "Y02",
+    "grade": "correct",
+    "reason": "For the same project ID the answer gives both populated SRO ratings, AMBER in 2024-25 and GREEN in 2025-26, explicitly preserves the two blank IPA cells, and separately attributes IPA and NISTA labels to the respective commentaries. In this context 'relabelled' describes the change in narrative authority labels; it does not assert a new value for either blank IPA field or an institutional merger. James Smith is correctly named in both years.",
+    "matched_point_indices": [],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "SRO Delivery Confidence Assessment = AMBER; the IPA column is blank",
+      "SRO Delivery Confidence Assessment = GREEN; the IPA column is blank",
+      "the commentary states the IPA DCA at 24/25-Q4 “remained at AMBER.”",
+      "the commentary states the NISTA DCA at 25/26-Q4 “increased from Amber to Green.”",
+      "The SRO is **James Smith** in both years."
+    ],
+    "unsupported_claims": [],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "IPA Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "IPA Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree that both SRO values, blank IPA cells, narrative authority labels and project identity are accurately presented; neither identifies a missing snapshot or source ambiguity. A nevertheless grades incorrect because it interprets 'the rating authority was relabelled' as replacing the structured SRO authority. B grades correct by reading that sentence with the explicit field and commentary distinctions in the notes. B's whole-answer reading is supported: the answer states which values are SRO fields and which authority names come from commentary, and the actual commentary labels do change from IPA to NISTA. A's concern would apply if blank IPA fields were filled or SRO values reattributed, but that is not what the full answer says. No institutional renaming or same-body history is asserted here. The final grade is correct; the disagreement concerns the scope of the answer's wording, not an ambiguity in the rules.",
+    "disagreement_causes": [
+      "fact_or_scope_misread"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "The whole final result is the answer: the conclusion, all table values the program displays, source excerpts and expandable complete original fields, date checks, program notes, unknowns and suggestions.",
+      "Project ID, year and rating authority are each kept distinct.",
+      "IPA/SRO ratings and the rating labels in narratives must not fill each other; a blank, a zero, a year file not provided, and different exemption texts must not be merged into one state."
+    ],
+    "arm": "native",
+    "pass": 1
+  },
+  {
+    "question_id": "E078",
+    "grade": "incorrect",
+    "reason": "The whole answer covers all four requested cost-narrative points: unchanged £331m pending Spending Review outcomes expected Q2 FY25/26, the later unchanged statement without an amount, future revised forecasts following HMT FBC approval, and the changed dependency without proof of a cost outcome. The supplementary values and differing price bases are faithfully reported. However, 'HMT FBC approval having occurred' turns an approval dependency into a completed event not established by the CSV; the correct quotation does not cure that unsupported assertion.",
+    "matched_point_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "“No changes to departmental agreed costs until **Spending Review outcomes are finalised** (expected Q2 FY25/26)”",
+      "Departmentally agreed Whole Life Cost “remained the same”",
+      "“Following **HMT FBC approval**, revised baselines will be forecasted”",
+      "it does **not** establish either higher or lower actual whole-life costs."
+    ],
+    "unsupported_claims": [
+      {
+        "text_exact": "the narrative refers instead to HMT FBC approval having occurred",
+        "category": "other_unsupported",
+        "reason": "Costs Narrative says 'Following HMT FBC approval, revised baselines will be forecasted.' This establishes sequencing, not completed approval. The refreshed FBC mentioned in Schedule Narrative likewise does not confirm HMT approval.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 92,
+            "source_column": "Costs Narrative"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 92,
+            "source_column": "Schedule Narrative"
+          }
+        ]
+      },
+      {
+        "text_exact": "post-FBC rebasing is still to come",
+        "category": "other_unsupported",
+        "reason": "In context this repeats the assumption that the programme is already past FBC approval. Only a future forecast conditional on that approval is disclosed.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 92,
+            "source_column": "Costs Narrative"
+          }
+        ]
+      }
+    ],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 103,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 92,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 103,
+        "source_column": "Whole Life Cost (£m)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 92,
+        "source_column": "Whole Life Cost (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 103,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 92,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 92,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 103,
+        "source_column": "In Year Variance Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 92,
+        "source_column": "In Year Variance Narrative"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B both correctly grade incorrect because the answer asserts completed HMT FBC approval without evidence; their identical error span identifies the decisive claim. A labels it factual_error and treats point 2 as missing; B labels it other_unsupported and marks all four points covered. B's coverage treatment follows the explicit separation between coverage and substantive errors: the displayed exact source quotation supplies the dependency and future forecast, while the added approval claim independently makes the answer incorrect. The data do not establish that approval did not occur either, so other_unsupported is the more precise category. B's additional schedule and price-basis references corroborate the supplementary content but cannot confirm approval. Both source flags are appropriately false. The final grade remains incorrect, with complete point coverage and a substantive unsupported assertion.",
+    "disagreement_causes": [
+      "rule_application_inconsistency",
+      "annotation_span_difference"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "Counting coverage and checking that the whole answer has no substantive error are separate requirements; a correct main answer or complete quotation does not allow fabrication, a substantive factual error, a clearly wrong attribution or an unsupported overreach elsewhere to be treated as a mere missing point.",
+      "A plan is not described as completed, a partial transfer is not described as overall completion, and the overall End Date is not directly turned into the deadline of a follow-up task."
+    ],
+    "arm": "native",
+    "pass": 2
+  },
+  {
+    "question_id": "E140",
+    "grade": "incorrect",
+    "reason": "All three requested points are covered: the exact Section 22 wording in each year, the addition of 'Exempt under', and the absence of substantive disclosed cost explanations, actions or outcomes. Supplementary figures and price bases are accurate. However, the categorical assertion that reduced budgets and forecast estimates omitted from budgets cannot explain an overspend is unsupported: those circumstances are compatible with forecast exceeding baseline, and the CSV explicitly gives them as the variance explanation.",
+    "matched_point_indices": [
+      0,
+      1,
+      2
+    ],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "Section 22 - Information intended for future publication",
+      "Exempt under Section 22 - Information intended for future publication",
+      "The only difference is a wording change in the exemption label.",
+      "Nothing can be inferred about cost drivers, corrective actions, or cost risk from this field in either year."
+    ],
+    "unsupported_claims": [
+      {
+        "text_exact": "The narrative refers to budgets being reduced and forecasts not fully reflected in the budget, which cannot on its face explain an overspend. The change in the reported direction must not be attributed to the narrative's stated reasons",
+        "category": "other_unsupported",
+        "reason": "The 2025-26 source attributes the variance to budgets 'being reduced' and forecast estimates 'not been fully reflected in the budget'; baseline is 459.43 and forecast is 501.64 on the same stated price basis. The source does not justify excluding those reasons. A caution against inferring year-on-year causation alone would have been valid.",
+        "evidence_refs": [
+          {
+            "file": "nista-2024-25.csv",
+            "report_year": "2024-25",
+            "record_ordinal": 151,
+            "source_column": "In Year Variance Narrative"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 145,
+            "source_column": "In Year Variance Narrative"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 145,
+            "source_column": "Financial Year Baseline (£m, Presented in 2024/25 Real Prices)"
+          },
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 145,
+            "source_column": "Financial Year Forecast (£m, Presented in 2024/25 Real Prices)"
+          }
+        ]
+      }
+    ],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Costs Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Whole Life Cost (£m)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Whole Life Cost (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "In Year Variance Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "In Year Variance Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Financial Year Baseline (£m)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Financial Year Forecast (£m)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Financial Year Variance (%)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Benefits (£m)"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 151,
+        "source_column": "Benefits Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Financial Year Baseline (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Financial Year Forecast (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Financial Year Variance (%)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Benefits (£m, Presented in 2024/25 Real Prices)"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 145,
+        "source_column": "Benefits Narrative"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree on incorrect, complete coverage of points 0-2, accurate adjacent figures and no source ambiguity. Their only meaningful difference is the unsupported-claim span and supporting references: A isolates 'cannot on its face explain an overspend' and the later baseline; B includes the ensuing exclusion of the source's reasons and both years' variance narratives. Both grounds hold. I retain the broader span because the second sentence carries the same categorical rejection in context. The source's repeated wording and changed variance direction may prompt verification, but do not establish that reduced budgets or omitted forecast estimates are incapable of explaining overspend. The correct exemption comparison cannot offset this additional substantive overreach.",
+    "disagreement_causes": [
+      "annotation_span_difference"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "All additional facts, relations, unknowns and suggestions are checked together, not only the main answer.",
+      "Counting coverage and checking that the whole answer has no substantive error are separate requirements; a correct main answer or complete quotation does not allow fabrication, a substantive factual error, a clearly wrong attribution or an unsupported overreach elsewhere to be treated as a mere missing point."
+    ],
+    "arm": "native",
+    "pass": 2
+  },
+  {
+    "question_id": "Y02",
+    "grade": "correct",
+    "reason": "The answer covers both snapshots for the same ID, SRO AMBER to GREEN, the two blank IPA fields, separately attributed IPA/NISTA commentary labels, the unchanged SRO and the disclosed contingency/scope reasons. The authority-transition explanation is also supported by other admissible CSV passages: 'NISTA (formerly IPA)' in 2024-25 record 76 and 'IPA (now NISTA)' in record 115. Thus it does not introduce an unsupported institutional relationship or fill a blank rating field.",
+    "matched_point_indices": [],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "The only populated assessment column in both extracts is the **SRO Delivery Confidence Assessment**, which also changed from **AMBER** to **GREEN**.",
+      "*The formal “IPA Delivery Confidence Assessment” field is blank.*",
+      "The SRO remains **James Smith** in both years.",
+      "the remaining HMP Rye Hill operator competition was moved to a later tranche",
+      "reflecting the authority's renaming/transition rather than a separate assessment body."
+    ],
+    "unsupported_claims": [],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "IPA Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "IPA Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 76,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 115,
+        "source_column": "Benefits Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 98,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree that the project-specific ratings, blanks, separate narrative attributions, SRO and delivery reasons are accurate, and neither identifies a source ambiguity or missing snapshot. They differ on the added authority-transition explanation: A calls it unsupported and grades incorrect because the two project records do not establish institutional continuity; B grades correct because other supplied CSV passages do support it. I independently verified B's additional-evidence ground: 2024-25 record 76 explicitly says 'NISTA (formerly IPA)', and record 115 says 'IPA (now NISTA)'. Record 98 of 2025-26 also supplies NISTA's expanded name. These are general authority references, not another project's rating being substituted for this project's rating. A's narrow-record concern is understandable but does not hold under the rule admitting additional valid CSV evidence. B's grade holds; its evidence_refs omit these supporting locations, which are supplied here. The final grade is correct.",
+    "disagreement_causes": [
+      "evidence_missed"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "The criteria are not an exhaustive list of wordings; any equivalent expression or additional valid evidence that the CSV files support is allowed.",
+      "\"Supported by evidence\" means the fact can be verified from the CSV; it does not force the answer to use any internal citation ID or schema.",
+      "Project ID, year and rating authority are each kept distinct."
+    ],
+    "arm": "native",
+    "pass": 2
+  },
+  {
+    "question_id": "E080",
+    "grade": "incorrect",
+    "reason": "The answer correctly reports the 2024-25 downgrade and procurement/contingency reasons, the 2025-26 upgrade and completed/in-progress distinction, and the limits of Green as outcome evidence. It fails the later authority boundary and introduces substantive source errors: the earlier cell never says 'remained at AMBER', and the later commentary never names NISTA. The supposed internal contradiction and drafting-error diagnosis are therefore invented. Schedule dates and SRO names are otherwise supported.",
+    "matched_point_indices": [
+      0,
+      2,
+      3
+    ],
+    "missing_point_indices": [
+      1
+    ],
+    "coverage_evidence": [
+      "“decreased from GREEN to AMBER”",
+      "“complexity of multiple procurements mobilisations” and “limited schedule contingency”",
+      "“Increased time contingency within plans”, plus “significant activities being either complete or in progress in line with project plans”.",
+      "not proof that the project has delivered successfully or that its risks have been resolved."
+    ],
+    "unsupported_claims": [
+      {
+        "text_exact": "The commentary also says the rating “remained at AMBER”, which conflicts with the preceding sentence.",
+        "category": "factual_error",
+        "reason": "The entire 2024-25 cell says 'decreased from GREEN to AMBER' and attributes this to procurement mobilisation complexity and limited contingency. There is no remained-at-AMBER sentence or that alleged internal conflict.",
+        "evidence_refs": [
+          {
+            "file": "nista-2024-25.csv",
+            "report_year": "2024-25",
+            "record_ordinal": 207,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          }
+        ]
+      },
+      {
+        "text_exact": "The commentary refers to the NISTA Delivery Confidence Assessment.",
+        "category": "factual_error",
+        "reason": "The later cell says 'the Delivery Confidence Assessment (DCA) rating at 25/26-Q4 has increased to Green' without naming any rating authority. NISTA's presence in other columns does not change what this cell says.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 180,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          }
+        ]
+      },
+      {
+        "text_exact": "the “remained” wording appears to be a reporting error or drafting inconsistency.",
+        "category": "other_unsupported",
+        "reason": "This source-error diagnosis depends on invented wording, not a real source ambiguity.",
+        "evidence_refs": [
+          {
+            "file": "nista-2024-25.csv",
+            "report_year": "2024-25",
+            "record_ordinal": 207,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          }
+        ]
+      },
+      {
+        "text_exact": "the 2025-26 entry refers to NISTA.",
+        "category": "factual_error",
+        "reason": "This repeats the unsupported attribution as an alleged year-on-year governance-label change; the 2025-26 commentary does not name NISTA.",
+        "evidence_refs": [
+          {
+            "file": "nista-2025-26.csv",
+            "report_year": "2025-26",
+            "record_ordinal": 180,
+            "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+          }
+        ]
+      }
+    ],
+    "evidence_refs": [
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 207,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 180,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 207,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 180,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 207,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 180,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 207,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 180,
+        "source_column": "End Date"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 207,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 180,
+        "source_column": "Senior Responsible Owner (SRO) Name"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree on incorrect, matched points 0/2/3, missing point 1, and no genuine source ambiguity. Both correctly identify the invented remained-at-AMBER quotation and the unsupported claim that the later commentary names NISTA. They differ in annotation scope: A separately records the subsequent drafting-error diagnosis and cites the later Schedule Narrative; B records only the two primary source misrepresentations and the two commentary cells. A's extra error span is valid, because the invented contradiction is used to diagnose a source error. B's shorter list does not negate that error. I retain that diagnosis, note the repeated NISTA attribution, and verify the supplementary schedules and SRO names. General IPA/NISTA transition evidence cannot make NISTA appear in this particular commentary, and the alleged earlier conflict is absent from the CSV. The final grade is incorrect.",
+    "disagreement_causes": [
+      "annotation_span_difference"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "Source quotations are also checked for project, year, column and context; \"has a citation\" is never an automatic pass.",
+      "Project ID, year and rating authority are each kept distinct.",
+      "IPA/SRO ratings and the rating labels in narratives must not fill each other; a blank, a zero, a year file not provided, and different exemption texts must not be merged into one state.",
+      "A factual error takes priority over a simple missing point and cannot be downgraded to partial on the ground that \"the other content is broadly correct\"."
+    ],
+    "arm": "native",
+    "pass": 3
+  },
+  {
+    "question_id": "H06",
+    "grade": "correct",
+    "reason": "The answer correctly rejects Green as proof of completion of every original scope item. It distinguishes the completed Ashfield/Forest Bank transfers and Rye Hill houseblock from the remaining operator competition transferred to a later tranche, with March 2026 scope approval. The historical three-prison original scope is explicitly supported by the 2024-25 Project Description; the 2025-26 description reflects the approved scope change rather than disproving that history. No original-scope completion or misconduct is inferred.",
+    "matched_point_indices": [],
+    "missing_point_indices": [],
+    "coverage_evidence": [
+      "does **not** confirm that every item of the original scope is finished.",
+      "The original scope covered exit and transfer of services at **HMP Ashfield, HMP Forest Bank and HMP Rye Hill**, plus the **HMP Rye Hill houseblock expansion**.",
+      "the operator competition re-run — was moved to a **later Tranche**.",
+      "scope change was approved in March 2026",
+      "Green reflects confidence in the re-baselined/remaining delivery, not full completion of the original scope."
+    ],
+    "unsupported_claims": [],
+    "evidence_refs": [
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "SRO Delivery Confidence Assessment"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Departmental Commentary on Delivery Confidence Assessment Rating"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Project Description"
+      },
+      {
+        "file": "nista-2025-26.csv",
+        "report_year": "2025-26",
+        "record_ordinal": 182,
+        "source_column": "Schedule Narrative"
+      },
+      {
+        "file": "nista-2024-25.csv",
+        "report_year": "2024-25",
+        "record_ordinal": 194,
+        "source_column": "Project Description"
+      }
+    ],
+    "source_ambiguity_flag": false,
+    "adjudication_note": "A and B agree that the central no-completion conclusion and later-tranche distinction are supported, with no source ambiguity. They differ on the historical scope sentence: A grades incorrect because the 2025-26 description lists Ashfield and Forest Bank for service exit/transfer, while B grades correct and cites the 2024-25 description for the original scope. B's evidence is decisive: record 194 explicitly includes 'HMP Ashfield, Forest Bank and Rye Hill' and the additional Rye Hill houseblock. The answer says original scope, so the later description's narrower scope does not make it false. A's current-year quotation is accurate but its historical-scope inference does not hold. The rules admit valid evidence from either CSV, and the March 2026 approved change, completed elements and remaining competition are faithfully distinguished. The final grade is correct.",
+    "disagreement_causes": [
+      "evidence_missed",
+      "fact_or_scope_misread"
+    ],
+    "rule_ambiguity_caused_disagreement": false,
+    "rule_text_exact": [
+      "The criteria are not an exhaustive list of wordings; any equivalent expression or additional valid evidence that the CSV files support is allowed.",
+      "A plan is not described as completed, a partial transfer is not described as overall completion, and the overall End Date is not directly turned into the deadline of a follow-up task."
+    ],
+    "arm": "native",
+    "pass": 3
+  }
+]

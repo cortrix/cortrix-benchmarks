@@ -1,0 +1,47 @@
+{
+  "T1": {
+    "review_id": "ui-translations",
+    "accepted": true,
+    "source_set_sha256": "d5dfc5cc97e557b232e4dfa2c7ac1f68369e94e1b449137386ea30d753bec03a",
+    "translation_set_sha256": "23846c3f3330f6d94c2cabcdb1cd7266f8f3ae91ae31abaabbaaf96d4dac1e33",
+    "review_method": "ai_assisted_review",
+    "reviewer": "AI review assistant",
+    "basis": "AI-assisted paragraph review; not a personal human review receipt"
+  },
+  "T2": {
+    "review_id": "ui-translations",
+    "accepted": true,
+    "source_set_sha256": "4c674a244b4b1371eb0adb36c97c7da553a05b859482f4fcaa927497a543c963",
+    "translation_set_sha256": "1bff327e93f0954b0eea62e3f646375981b06b8b2baaee6008e1385d10a01ea4",
+    "review_method": "ai_assisted_review",
+    "reviewer": "AI review assistant",
+    "basis": "AI-assisted paragraph review; not a personal human review receipt"
+  },
+  "T3": {
+    "review_id": "ui-translations",
+    "accepted": true,
+    "source_set_sha256": "cb79bd823899d83cccc407a81cb8d8e0ca27db531881570f0a65b51e75ebde80",
+    "translation_set_sha256": "65e85dddab0b012280cf4f96fe77856f067dc3a82219e51c602415d9713b517d",
+    "review_method": "ai_assisted_review",
+    "reviewer": "AI review assistant",
+    "basis": "AI-assisted paragraph review; not a personal human review receipt"
+  },
+  "T4": {
+    "review_id": "ui-translations",
+    "accepted": true,
+    "source_set_sha256": "b3da84d5b48d2d5fee50379fdd80553e8668efad5e6a12418e65cd696c088e01",
+    "translation_set_sha256": "de9cbd2501474a1bd8811de8d71a401e75624c6ab20e90bcfae7f3201dc11d3b",
+    "review_method": "ai_assisted_review",
+    "reviewer": "AI review assistant",
+    "basis": "AI-assisted paragraph review; not a personal human review receipt"
+  },
+  "T5": {
+    "review_id": "ui-translations",
+    "accepted": true,
+    "source_set_sha256": "d04c87d7b883084e2f108f141954c747c485952f51df92148d188e790afe8da6",
+    "translation_set_sha256": "f2b0b8e95007d05cc57b9d9c92c91145fe7c0ba2035b9d458ef3228695fc25de",
+    "review_method": "ai_assisted_review",
+    "reviewer": "AI review assistant",
+    "basis": "AI-assisted paragraph review; not a personal human review receipt"
+  }
+}

@@ -1,0 +1,40 @@
+- id: sandbox
+  config:
+    runnerCommand: [/control/sandbox-exec]
+    runnerFailureSignatures: [Landlock, landlock, seccomp]
+- id: sandbox-policy
+  config:
+    mode: workspace-write
+    workspaceRoot: /work
+- id: llm-retry
+  disabled: true
+- id: llm-deepseek
+  config:
+    thinking: enabled
+    reasoningEffort: low
+    maxTokens: 8192
+    retryPolicy:
+      mode: normal
+      maxRetries: 0
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+    reasoningEffort: low
+- id: session-title-llm
+  disabled: true
+- id: session-telemetry-otel
+  disabled: true
+- id: web
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-deepseek-api
+  disabled: true
+- id: web-fetch-http
+  disabled: true
+- id: tool-web
+  disabled: true
+- insert:
+    - id: native-workspace-permission
+      name: file:///control/path-policy.mjs

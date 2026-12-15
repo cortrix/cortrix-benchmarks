@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基于 AI Agent 的工程管理全链路智能复检</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header class="topbar"><a href="#/" class="brand"><span class="brand-mark" aria-hidden="true">AI</span><span>基于 AI Agent 的工程管理全链路智能复检</span></a><nav aria-label="主导航"><a href="#/">项目资料</a><a href="#/drafts">复检草稿</a></nav><span class="runtime-label">DeepSeek Harness · DeepSeek Flash</span></header>
+<aside class="prototype-notice" role="note"><strong>可操作原型 · 尚未通过正式验收</strong><span>公开资料复检，关联判断需核对；不代表独立审计。</span></aside>
+<main id="main"><section class="loading"><h1>正在连接管理平台</h1><p>核验数据与服务状态，请稍候。</p></section></main>
+<div id="notice" role="status" aria-live="polite"></div>
+<dialog id="evidence-dialog"><div class="dialog-header"><h2>核对原文依据</h2><button data-close="evidence-dialog" aria-label="关闭原文依据">关闭</button></div><div id="evidence-body"></div></dialog>
+<dialog id="save-dialog"><form id="save-form"><div class="dialog-header"><h2>保存复检草稿</h2><button type="button" data-close="save-dialog">关闭</button></div><p class="hint">保存只创建本平台草稿，不会派单或通知外部人员。</p><label>草稿标题<input name="title" maxlength="120" required></label><label>待确认问题（每行一项）<textarea name="questions" rows="5"></textarea></label><div class="form-row"><label>负责人（可空）<input name="owner" maxlength="100" placeholder="未指定"></label><label>计划日期（可空）<input name="due_date" type="date"></label></div><p id="save-error" class="error" role="alert"></p><button class="primary" type="submit">确认保存草稿</button></form></dialog>
+<footer>公开年度资料复检 · 事实、待确认事项与材料不足分别呈现 · 不替代独立审计</footer>
+<script src="/static/app.js" defer></script></body></html>

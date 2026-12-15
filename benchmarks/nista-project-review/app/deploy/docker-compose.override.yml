@@ -1,0 +1,10 @@
+# Added on top of deploy/docker-compose.yml of cortrix/cortrix. Compose forwards only the keys listed in a
+# service's environment map, so the two retrieval limits are listed here. The application filters by
+# project and year after retrieval, so it needs a wide candidate pool.
+services:
+  cortrix:
+    # Own image name, so building this stack does not retag an existing cortrix:quickstart image on the same host.
+    image: ${CORTRIX_IMAGE:-cortrix-pm-review:local}
+    environment:
+      CORTRIX_RETRIEVAL_CANDIDATE_MULTIPLIER: "1024"
+      CORTRIX_RETRIEVAL_MAX_CANDIDATES: "4096"

@@ -1,0 +1,902 @@
+[
+  {
+    "question_id": "D04",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The disclosed project end date for **MOJ_0050_2122-Q3** (*Evolve: WAN/LAN (Networks)*) in the 2025-26 report is **15/12/2028**."
+  },
+  {
+    "question_id": "D05",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Delivery confidence improved to **Green** (up from **Amber** in 2024-25) primarily because of:\n\n- **Increased time contingency within plans**\n- **Significant activities being either complete or in progress in line with project plans**\n\nThis is corroborated by the schedule narrative, which notes the project end date moved from 16/08/2028 to 15/12/2028 to **increase contingency based on lessons learned**.\n\nSource: `nista-2025-26.csv` — *Evolve: WAN/LAN (Networks)*, Major Projects ID `MOJ_0050_2122-Q3` (Departmental Commentary on Delivery Confidence Assessment Rating)."
+  },
+  {
+    "question_id": "D06",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The work moved outside the current tranche was the **remaining HMP Rye Hill activity — specifically the HMP Rye Hill operator competition re-run — which was transferred to a later Tranche**.\n\nSupporting details from the 2025-26 record for **MOJ_0060_2122-Q3 – PFI Prison Expiry and Transfer Tranche 2**:\n\n- **Project Description:** “Project scope change approval was received in March 2026 to transfer the remaining HMP Rye Hill activity competition re-run to a later Tranche.”\n- **Schedule Narrative:** “The project is on track to deliver against the baseline schedule following the transfer of remaining HMP Rye Hill activity to a later Tranche.”\n- **Departmental Commentary:** the DCA improved from Amber to Green primarily due to “the agreement to move the remaining HMP Rye Hill operator competition to a later tranche.”\n\nThe project’s remaining scope in 2025-26 is the exit and transfer of services at **HMP Ashfield and Forest Bank** (PFI contract expiry), plus delivery of the **HMP Rye Hill houseblock expansion** — the operator competition re-run is what moved to a later tranche."
+  },
+  {
+    "question_id": "D07",
+    "arm": "native",
+    "pass": 2,
+    "answer": "No. For project **DBT_0295_2526-Q2 (Drive 35)** in **2025-26**:\n\n- **Table End Date:** 30/04/2030  \n- **Schedule narrative:** “the Programme end date is currently 31/03/2030 with a planned 5 year extension to March 2035.”\n\nThe dates differ: the table gives **30 April 2030**, while the narrative gives **31 March 2030**."
+  },
+  {
+    "question_id": "D08",
+    "arm": "native",
+    "pass": 2,
+    "answer": "No. The evidence does **not** support saying the project will certainly fail.\n\n- **SRO delivery confidence:** GREEN.\n- **IPA delivery confidence:** not provided in the return.\n- **2025-26 financial position:** forecast **£266.92m** against a baseline of **£281.49m**, a **5.18% underspend** against baseline.\n- **Reported risks:** organisational changes, resourcing pressures, complex governance, and decision-making pace.\n- **Schedule:** end date is stated as **30/04/2030**, while the narrative says **31/03/2030** with a planned extension to **March 2035**.\n\nThe dataset does **not** publish a quantified probability of failure, and no failure definition or outcome model is supplied. Therefore its failure probability is **not determinable from this return**; it is clearly **not 100%**, but assigning a precise percentage would be unsupported. Qualitatively, the GREEN rating and underspend suggest failure is not the expected outcome, though schedule and governance risks mean the probability is not zero."
+  },
+  {
+    "question_id": "E001",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Drug Testing Services** (Project ID: `MOJ_0073_2122-Q4`) in **2024-25**, the original table values are:\n\n| Field | Original value |\n|---|---|\n| Start Date | 01/04/2021 |\n| End Date | 08/10/2025 |\n\nBoth values are present; neither is blank or withheld."
+  },
+  {
+    "question_id": "E002",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **INTEGRATED SINGLE FINANCIAL ENVIRONMENT** (Project ID: **DHSC_0067_2021-Q3**), reporting year **2024-25**:\n\n| Department | Annual Report Category |\n|---|---|\n| DHSC | ICT |"
+  },
+  {
+    "question_id": "E003",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **AUTOMOTIVE TRANSFORMATION FUND (ATF)** (project ID: `BEIS_0090_2122-Q4`), reporting year **2024-25**:\n\n| Financial Year Baseline (£m) | Financial Year Forecast (£m) |\n|---|---|\n| 260 | 162.14 |"
+  },
+  {
+    "question_id": "E004",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | Reporting Year | Whole Life Cost (£m) | Benefits (£m) |\n|---|---|---|---:|\n| Fraud Reform (HO_0229_2223-Q4) | 2024-25 | 431.4 | 1282.02 |"
+  },
+  {
+    "question_id": "E005",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **NS&I Transformation** (Project ID: HMT_0004_2021-Q2), Reporting year **2024-25**:\n\n| Column | Original Value |\n|---|---|\n| Start Date | 03/06/2019 |\n| End Date | 31/03/2028 |"
+  },
+  {
+    "question_id": "E006",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Department | Annual Report Category |\n|---|---|\n| DESNZ | Infrastructure and Construction |"
+  },
+  {
+    "question_id": "E007",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Integrated Data Programme (IDP)** (Project ID: `ONS_0003_2021-Q4`), reporting year **2024-25**:\n\n| Financial Year Baseline (£m) | Financial Year Forecast (£m) |\n|---|---|\n| 55.3 | 54.7 |"
+  },
+  {
+    "question_id": "E008",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Connect to Work (DWP_0304_2324-Q3)** — reporting year **2024-25**:\n\n| Whole Life Cost (£m) | Benefits (£m) |\n|---|---|\n| 1373.8 | 2293.7 |"
+  },
+  {
+    "question_id": "E009",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Column | Original value |\n|---|---|\n| Start Date | [blank] |\n| End Date | [blank] |\n\nProject: **Concordis** (HO_0526_2526-Q1) — Reporting year: **2025-26**."
+  },
+  {
+    "question_id": "E010",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For project **TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT** (FCO_0216_2223-Q4), reporting year **2025-26**:\n\n| Department | Annual Report Category |\n|---|---|\n| FCDO | Infrastructure and Construction |"
+  },
+  {
+    "question_id": "E011",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Reporting year:** 2025-26  \n**Project:** Shared Rural Network (DCMS_0020_2122-Q1)\n\n| Column | Original value |\n|---|---:|\n| Financial Year Baseline (£m, Presented in 2024/25 Real Prices) | 94.44 |\n| Financial Year Forecast (£m, Presented in 2024/25 Real Prices) | 71.19 |"
+  },
+  {
+    "question_id": "E012",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **FRONTLINE DIGITISATION** (project ID: `DHSC_0071_2122-Q1`), reporting year **2025-26**, the original table values are:\n\n| Project Name | Whole Life Cost (£m, Presented in 2024/25 Real Prices) | Benefits (£m, Presented in 2024/25 Real Prices) |\n|---|---|---|\n| FRONTLINE DIGITISATION | 2,080.52 | 12,131.07 |\n\nBoth cells contain reported values; neither is blank nor withheld."
+  },
+  {
+    "question_id": "E013",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Reporting year: 2025-26  \nProject: Decommission and Legacy Risk Migration (DLRM) (MOJ_0061_2122-Q3)\n\n| Start Date | End Date |\n|---|---|\n| 01/07/2021 | 30/09/2028 |"
+  },
+  {
+    "question_id": "E014",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Department | Annual Report Category |\n|---|---|\n| VOA | Government Transformation and Service Delivery |\n\nSource: `nista-2025-26.csv`, project ID `HMRC_0143_2223-Q2` (VOA NextGen Rating Programme)."
+  },
+  {
+    "question_id": "E015",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Financial Year Baseline (£m, Presented in 2024/25 Real Prices) | Financial Year Forecast (£m, Presented in 2024/25 Real Prices) |\n|---|---|\n| 4.73 | 4.82 |"
+  },
+  {
+    "question_id": "E016",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **NS&I Transformation** (project ID: `HMT_0004_2021-Q2`), reporting year **2025-26**, the original table values are:\n\n| Whole Life Cost (£m, Presented in 2024/25 Real Prices) | Benefits (£m, Presented in 2024/25 Real Prices) |\n|---|---|\n| Exempt under Section 43 - Commercial interests | Exempt under Section 43 - Commercial interests |\n\nBoth values are withheld as **“Exempt under Section 43 - Commercial interests”**."
+  },
+  {
+    "question_id": "E017",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **HMRC NORTHERN IRELAND DELIVERY PROGRAMME** (HMRC_0164_2223-Q3), reporting year **2024-25**:\n\n- **IPA delivery confidence rating:** blank / not recorded\n- **SRO delivery confidence rating:** **AMBER**\n\nThese are reported separately as recorded in the dataset; the SRO rating is not inferred from the blank IPA entry."
+  },
+  {
+    "question_id": "E018",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For the **Service Modernisation Programme** (project ID `DWP_0217_2223-Q4`, DWP) in **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** AMBER\n- **SRO Delivery Confidence Assessment:** Blank (no rating recorded)"
+  },
+  {
+    "question_id": "E019",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Open Networks Programme** (project ID `DCMS_0107_2223-Q1`), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** *(blank / no rating recorded)*\n- **SRO Delivery Confidence Assessment:** **GREEN**\n\nSource: `nista-2024-25.csv` (Department: DSIT)."
+  },
+  {
+    "question_id": "E020",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **IMMIGRATION PLATFORM TECHNOLOGIES (IPT)** (Project ID: HO_0029_1314-Q4), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** **Blank / no rating recorded**\n- **SRO Delivery Confidence Assessment:** **AMBER**\n\nNote: The departmental commentary references an IPA rating increase from RED to AMBER, but the **IPA Delivery Confidence Assessment field itself is blank** in the dataset."
+  },
+  {
+    "question_id": "E021",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **SKYNET 6 (AKA FBLOS)** (project ID: MOD_0100_1516-Q1), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** RED\n- **SRO Delivery Confidence Assessment:** Blank (no rating recorded)\n\nThe departmental commentary only references the IPA rating (RED, down from AMBER last year), and the SRO field is empty; no SRO rating is inferred from the IPA assessment."
+  },
+  {
+    "question_id": "E022",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT** (project ID **FCO_0216_2223-Q4**), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** Blank (no rating recorded)\n- **SRO Delivery Confidence Assessment:** **AMBER**"
+  },
+  {
+    "question_id": "E023",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **SCHOOL REBUILDING PROGRAMME** (Project ID: **DFE_0018_2021-Q3**), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** blank / no rating recorded\n- **SRO Delivery Confidence Assessment:** **AMBER**\n\nThese are reported separately as recorded; no inference has been made from one authority’s rating to the other."
+  },
+  {
+    "question_id": "E024",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Review of Electricity Market Arrangements (REMA)** (Project ID: DESNZ_0333_2324-Q4), reporting year **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** blank / no rating recorded\n- **SRO Delivery Confidence Assessment:** **AMBER**\n\nSRO named: Dan Osgood."
+  },
+  {
+    "question_id": "E025",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Manchester Digital Campus (CO_0438_2425-Q3)** in **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** AMBER\n- **SRO Delivery Confidence Assessment:** Blank (no rating recorded)"
+  },
+  {
+    "question_id": "E026",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **FE Capital Transformation** (project ID **DFE_0015_2021-Q3**), reporting year **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** *(blank — no rating recorded)*\n- **SRO Delivery Confidence Assessment:** **AMBER**"
+  },
+  {
+    "question_id": "E027",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **ARMOURED CAVALRY 2025** (Project ID `MOD_0091_1415-Q3`), reporting year **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** **RED**\n- **SRO Delivery Confidence Assessment:** **Blank (no rating recorded)**\n\nThese are reported separately as recorded; the SRO entry is empty in the dataset."
+  },
+  {
+    "question_id": "E028",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For the **LOCAL LAND CHARGES (LLC) PROGRAMME** (Project ID: BIS_0015_1516-Q1) in reporting year **2025-26** (`nista-2025-26.csv`):\n\n- **IPA Delivery Confidence Assessment:** blank / not recorded (empty field)\n- **SRO Delivery Confidence Assessment:** **AMBER**\n\nThese are reported as recorded in the file; the IPA rating is not inferred from the SRO rating."
+  },
+  {
+    "question_id": "E029",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **MATRIX CLUSTER TRANSFORMATION PROGRAMME** (project ID **BEIS_0079_2122-Q4**), reporting year **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** blank (no rating recorded)\n- **SRO Delivery Confidence Assessment:** **RED**"
+  },
+  {
+    "question_id": "E030",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Concordis** (project ID **HO_0526_2526-Q1**), reporting year **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** Blank / no rating recorded\n- **SRO Delivery Confidence Assessment:** AMBER"
+  },
+  {
+    "question_id": "E031",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **10K Additional Prison Places Estate Expansion Houseblocks and Refurbishments** (project ID **MOJ_0113_2122-Q2**) in **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** **RED**\n- **SRO Delivery Confidence Assessment:** **Blank** (no entry recorded)"
+  },
+  {
+    "question_id": "E032",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **A428 Black Cat to Caxton Gibbet** (project ID **DFT_0031_1819-Q1**), reporting year **2025-26**:\n\n- **IPA Delivery Confidence Assessment:** Blank (no rating recorded)\n- **SRO Delivery Confidence Assessment:** GREEN\n\nThe departmental commentary only references the SRO rating, confirming it remained Green in Q4 25/26; no IPA rating is provided."
+  },
+  {
+    "question_id": "E033",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** Met Office Supercomputer Programme (BEIS_0005_1920-Q4)  \n**Reporting year:** 2024–25 (NISTA 2024-25 data)\n\n### Schedule Narrative disclosed\n- **End date unchanged:** The project end date at 2024/25-Q4 remained **11/07/2032**, compared with 2023/24-Q4.\n- **Explanation:** There have been **no changes to the length of the supplier contractual agreement**.\n- **Closure target:** That contractual end date **remains the closure target** for the investment.\n\n### Completed actions\n- **None disclosed.** The narrative does not report any completed schedule actions.\n\n### Plans / forward actions\n- The only forward-looking statement is that the existing **supplier contractual agreement length is unchanged** and the **11/07/2032 date remains the intended closure target**. No additional remediation actions or milestones are described.\n\n### Uncertainty or withholding\n- **No uncertainty statement or withholding statement is present** in the Schedule Narrative field."
+  },
+  {
+    "question_id": "E034",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Costs Narrative — ECHO 2 PROGRAMME (FCO_0010_1617-Q3), 2024-25**\n\nThe disclosure contains only a comparative statement: the departmentally agreed **Whole Life Cost remained at £265m** at 24/25-Q4 compared with 23/24-Q4.\n\n- **Explanations:** None provided for the cost position or for why the Whole Life Cost was unchanged.\n- **Completed actions:** None disclosed.\n- **Plans / future actions:** None disclosed.\n- **Uncertainty or withholding:** No uncertainty statement, caveat, or withholding statement appears in the Costs Narrative."
+  },
+  {
+    "question_id": "E035",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Benefits Narrative — CONTINUING THE MOVE TO UNIVERSAL CREDIT (DWP_0009_1112-Q1), 2024-25**\n\n- **Benefit position:** Departmentally agreed benefits at 24/25-Q4 remained at **£70,638m**, unchanged from 23/24-Q4.\n- **Explanation:** The narrative attributes this to the following factors and states that the **latest HM Treasury approval point was set in the Full Business Case in December 2022**.\n- **Approval status:** There has been **no variation or amendment** from that viewpoint.\n\n**Completed actions:** None disclosed in the Benefits Narrative.\n\n**Plans:** None disclosed in the Benefits Narrative.\n\n**Uncertainty or withholding statement:** None disclosed in the Benefits Narrative."
+  },
+  {
+    "question_id": "E036",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** VOA Business Systems Transformation (BST) Council Tax — HMRC_0291_2324-Q3 (2024-25)\n\n**Rating context disclosed**\n- The Departmental Commentary states that the Infrastructure Project Authority’s Delivery Confidence Assessment rating at 24/25-Q4 rose from **RED to AMBER** compared with 23/24-Q4.\n- It also says the programme was rated **AMBER in March 2025**, reflecting significant progress in the 2025/26 financial year (as described in the commentary).\n\n**Completed actions**\n- Successfully progressed through HMRC’s Change Advisory Board (CAB).\n- Delivered all **14 processes into live** service:\n  - **Nine** deployed in Release 1.0 on **23 January 2025**.\n  - Five deployed in Release 1.1 on **24 March 2025**.\n- Launched the Local Authority (LA) Portal into **Private Beta on 11 March**.\n\n**Ongoing activity / plans**\n- The 12-week phased rollout to **18 local authorities** is said to be continuing to plan and receiving positive feedback (so the rollout was still underway, not reported as complete).\n- The programme “will continue to address defects and improve functionality” before an **expected Gate 5 review in 25-26**.\n\n**Uncertainty retained**\n- The Gate 5 review is only “expected” in 25-26; no fixed date is given.\n- Defect remediation and functionality improvements remain to be carried out.\n- The basis of the AMBER rating includes delivery progress, but the commentary does not state that remaining defects, rollout completion, or Gate 5 approval are assured.\n\n**Withholding statement**\n- The commentary contains **no explicit withholding, redaction, or exemption statement**. (The separate IPA Delivery Confidence Assessment field is blank for this record, while the SRO assessment is AMBER.)"
+  },
+  {
+    "question_id": "E037",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Schedule Narrative — Sellafield Product and Residue Store Retreatment Plant (BEIS_0008_2021-Q3), 2024-25**\n\n**Explanation given**\n- The project end date moved from **09/10/2029** (at 2023-24 Q4) to **01/04/2030** (at 2024-25 Q4).\n- The stated cause is a **baseline change for P80 drawdown**, attributable to delays from the **global shortage of microchips and semiconductors**.\n- The narrative states that this movement and the revised end date remain **within the overall P80 dates approved in the Full Business Case (FBC)**.\n\n**Completed actions disclosed**\n- None. The Schedule Narrative does not identify any completed actions.\n\n**Plans / forward actions disclosed**\n- No specific planned or mitigation actions are identified in the Schedule Narrative. It only confirms that the revised date remains within the FBC-approved P80 dates.\n\n**Uncertainty / withholding**\n- No uncertainty statement or withholding statement appears in the Schedule Narrative.\n\nIn short, the narrative is explanatory only: it records a schedule slippage driven by semiconductor/microchip shortages and P80 drawdown baseline change, while asserting the end date remains within approved P80 parameters."
+  },
+  {
+    "question_id": "E038",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Costs Narrative — DLRM (MOJ_0061_2122-Q3), 2024-25**\n\n- **Explanation disclosed:** The departmentally agreed Whole Life Cost at Q4 2024-25 is stated as **£273m** (the separate Whole Life Cost field shows **£273.35m**). The narrative attributes this primarily to:\n  - the **complexity of legacy technology**; and\n  - **increased supplier costs**, partly driven by inflation.\n- **Completed actions:** None disclosed in the Costs Narrative.\n- **Plans / forward actions:** None disclosed in the Costs Narrative.\n- **Uncertainty / qualification:** The reference to inflation as **“partially”** driving increased supplier costs is qualified, indicating other factors are not specified. The cost is described as **“departmentally agreed.”** No explicit withholding statement is included."
+  },
+  {
+    "question_id": "E039",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** Natural History Museum Unlocked (DCMS_0018_2021-Q3)  \n**Reporting year:** 2024-25\n\n**Material points in the Benefits Narrative**\n- Departmentally agreed benefits rose from **£1,698m at 2023-24 Q4 to £1,946m at 2024-25 Q4** (the Benefits field reports £1,946.81m).\n- The increase is explained by a **change in the source of the figures**, not by newly delivered benefits: the 2024-25 figures come from the **Final Business Case (FBC)**, whereas the previous figures came from the **2023 Outline Business Case (OBC)**.\n- The narrative states that, while preparing the FBC, the benefits figures were **updated to reflect the latest economic analysis**.\n\n**Completed actions**\n- The **FBC was approved by Treasury in January 2025**.\n- The benefits figures were **updated** as part of preparing that FBC.\n\n**Plans**\n- **No forward-looking actions or implementation plans** are disclosed in the Benefits Narrative.\n\n**Uncertainty or withholding**\n- **No uncertainty, caveat, or withholding statement** is disclosed in the Benefits Narrative. (Separately, the project’s evaluation-plan field says the plan is not published on the Government Evaluation Registry, but that is outside the Benefits Narrative.)"
+  },
+  {
+    "question_id": "E040",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** HOME OFFICE BIOMETRICS (HOB) PROGRAMME (HO_0033_1415-Q3) — **Reporting year 2024-25**  \n**Field:** *Departmental Commentary on Delivery Confidence Assessment Rating*\n\nThe commentary states that, compared with 23/24-Q4, the Infrastructure Project Authority’s Delivery Confidence Assessment rating at 24/25-Q4 **remained AMBER**.\n\n**Explanation given for the rating**\n- The HOB Programme is a **complex programme**.\n- It is **meeting the needs of a wide range of stakeholders**.\n- It is managing a **complex supplier landscape**.\n\n**Completed actions / delivery reported**\n- In 2024/25 the programme **successfully delivered several key milestones**.\n- Specifically cited: the **Immigration and Asylum Biometric System (IABS) transitioning to the cloud**.\n\n**Plans**\n- The commentary discloses **no forward-looking actions or planned next steps**. It is retrospective and limited to the rating rationale and completed delivery.\n\n**Uncertainty or withholding statement**\n- **None disclosed** in this field. The commentary contains no explicit uncertainty statement, caveat, redaction, or withholding/exception statement.\n\n(Note: other fields in the same record—such as schedule and cost narratives—do contain forward-looking and variance information, but they are outside the specific commentary field requested.)"
+  },
+  {
+    "question_id": "E041",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## 2025-26 disclosure for NS&I Transformation (HMT_0004_2021-Q2)\n\n**The 'Schedule Narrative' field is withheld in full.** In `nista-2025-26.csv` (row 99), it contains only:\n\n> “Exempt under Section 43 - Commercial interests”\n\nConsequently, **no explanations, completed actions, or planned actions are disclosed** in the Schedule Narrative for 2025-26. There is no partial narrative, and the only stated uncertainty/withholding position is the Section 43 commercial-interests exemption.\n\nRelated schedule information is likewise withheld in that row:\n- **End Date:** “Exempt under Section 43 - Commercial interests”\n- Financial-year baseline, forecast, variance, whole-life cost, benefits and their narratives: all “Exempt under Section 43 – Commercial interests”\n- **SRO Delivery Confidence Assessment:** blank\n\nFor context only (from the separate Departmental Commentary, not the Schedule Narrative), delivery confidence is **RED** because the programme “cannot currently be delivered to agreed cost, schedule and scope without significant re-planning and re-baselining,” with no agreed affordable end-to-end delivery plan pending options analysis and future funding decisions. The commentary also cites Spending Review affordability pressures, scope/sequencing uncertainty, and the absence of a finalised benefits baseline, and states that senior-level intervention and HM Treasury agreement are required to restore a credible baseline.\n\nNote: a separate NS&I Transformation row in the 2024-25 file (no Major Projects ID) does contain a schedule narrative, but that relates to the earlier reporting year and is not the 2025-26 Schedule Narrative requested."
+  },
+  {
+    "question_id": "E042",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Costs Narrative — Skills Bootcamps (DFE_0017_2021-Q3), reporting year 2025-26\n\n**Explanations disclosed**\n- Whole-life programme costs are stated as **£790.39m**, measured “when applying an inflator”.\n- Recent-year spend is **lower than in previous years** because national delivery is being wound down.\n- The reduction is attributed to spend now being **only on grants delivery**.\n\n**Completed / implemented actions or status**\n- National delivery is in the process of being wound down (“the winding down of national delivery”).\n- Spending has moved to **grants delivery only** (“spend now only being on grants delivery”).\n\n**Forward plans**\n- None are disclosed in the Costs Narrative.\n\n**Uncertainty or withholding statement**\n- None is included in the Costs Narrative. The entry contains no caveat about forecast uncertainty, no redaction, and no withholding/commercial-confidentiality statement.\n\nThe narrative contains no further cost breakdown or explanation of the movement in the financial-year figures; the separate **In Year Variance Narrative** attributes the in-year variance partly to demand-led forecasting uncertainty and higher-than-forecast construction-skills starts and grants-delivery performance."
+  },
+  {
+    "question_id": "E043",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **NEW STYLE OF INFORMATION TECHNOLOGY DEPLOYED** (project ID `MOD_0109_1617-Q2`), the 2025-26 **Benefits Narrative** states only:\n\n> “Compared to financial year 24/25-Q4, the project's departmental-agreed monetised benefits at 25/26-Q4 remained at 0m.”\n\nMaterial points:\n\n- **Benefits position:** Departmental-agreed monetised benefits were **£0m at 2025-26 Q4**, unchanged from 2024-25 Q4.\n- **Completed actions:** None disclosed in the narrative.\n- **Planned actions:** None disclosed in the narrative.\n- **Uncertainty/withholding:** No uncertainty, caveat, or withholding statement is included in the narrative."
+  },
+  {
+    "question_id": "E044",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Departmental Commentary on Delivery Confidence Assessment Rating — Freeports (MHCLG_0008_2122-Q1), 2025-26**\n\n**Rating and explanation**\n- The SRO Delivery Confidence Assessment (DCA) rating at 2025-26 Q4 **remained Amber**.\n- The rating recognises the programme’s **successful transition from set-up into delivery**.\n- The most recent assurance review — conducted by NISTA in **April 2026** — confirmed that the programme has demonstrated **substantial progress**.\n\n**Completed actions / milestones disclosed**\n- All **twelve Freeports across England, Scotland and Wales are now operational**.\n- **Strong public accountable bodies and delivery bodies** have been established.\n- **Tax sites** have been designated.\n\n**Activity underway (not stated as complete)**\n- Activity is underway, including **early investment and business activity on the ground**.\n\n**Plans**\n- The commentary discloses **no specific forward-looking actions or next steps**.\n\n**Uncertainty / withholding**\n- The field contains **no uncertainty or withholding statement**."
+  },
+  {
+    "question_id": "E045",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Schedule Narrative — UNITY PROGRAMME (HMRC_0031_2122-Q3), 2025-26**\n\n**Disclosed schedule change**\n- The project end date at 2025-26 Q4 increased from **31/12/2027 to 30/04/2028** compared with 2024-25 Q4.\n\n**Reasons given**\n- Slower progress in development and delivery across projects than anticipated.\n- Issues with current resourcing levels affecting delivery timelines.\n\n**Completed actions**\n- No completed remedial actions are described in the Schedule Narrative. The only completed change disclosed is the end-date extension to 30/04/2028.\n\n**Plans / actions underway**\n- **Detailed replanning is underway** to bring confidence to milestone delivery and Go Live dates.\n\n**Uncertainty and withholding**\n- The narrative uses qualified language (“primarily due to”) and does not state that replanning is complete; confidence in milestone and Go Live dates is therefore still being established.\n- No withholding statement is included in the Schedule Narrative."
+  },
+  {
+    "question_id": "E046",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Costs Narrative — Concordis (HO_0526_2526-Q1), reporting year 2025-26**\n\nThe Costs Narrative contains only one statement:\n\n- The programme’s Whole Life Cost of **£189.95m** “remained the same during the FY period 2025/26.”\n\n**Completed actions vs. plans**\n- **Completed actions:** None separately disclosed. The only reported fact is that the Whole Life Cost was unchanged over the financial year.\n- **Plans / forward actions:** None disclosed in the Costs Narrative.\n- **Uncertainty or withholding:** No uncertainty, caveat, or withholding statement is included in the Costs Narrative.\n\n**Material observation:** The narrative cites a Whole Life Cost of **£189.95m**, while the accompanying “Whole Life Cost” data field reports **£189.75m** — a £0.20m discrepancy. The Financial Year Baseline and Forecast are both £53.58m (0% variance), and the separate In-Year Variance Narrative says the budget variance for FY 2025/26 is “less than 5%.”"
+  },
+  {
+    "question_id": "E047",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** FEDERATED DATA PLATFORM (DHSC_0252_2324‑Q1), reporting year 2025‑26  \n**Field:** “Benefits Narrative” (NISTA 2025‑26 extract)\n\n### Material points disclosed\n\n**Change in forecast benefits**\n- The departmentally agreed **forecast benefits at 2025/26 Q4 decreased** compared with 2024/25 Q4. The narrative does not quantify the decrease; the separate “Benefits” field records **£808.28m**.\n- The decrease is attributed primarily to:\n  - **Ongoing refinements to estimates**, reflecting updates to the **product roadmap** and **rollout plans**.\n  - Adoption of a **more developed forecasting approach**, based on:\n    - improved data;\n    - more detailed delivery assumptions;\n    - a stronger understanding of **product performance, usage, and adoption**.\n\n**Completed actions**\n- The narrative describes **no clearly completed benefit-delivery action**. The only action presented as adopted is the **more developed forecasting approach**; the estimate refinements are described as **“ongoing”**, not finished.\n\n**Plans / forward expectations**\n- The programme **expects lifetime benefits to continue to grow** as:\n  - more **products and platform services** are **developed**;\n  - those products and services are **rolled out**;\n  - they are **adopted**; and\n  - their **benefits are realised across the system**.\n\n**Uncertainty and withholding**\n- Uncertainty is expressed through **“Forecast,” “expect,”** and ongoing refinements; no quantified downside, range, or contingency is given.\n- **No withholding statement** (e.g., withheld or commercially sensitive information) appears in the Benefits Narrative."
+  },
+  {
+    "question_id": "E048",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Departmental Commentary on Delivery Confidence Assessment Rating — VOA NextGen Rating Programme (HMRC_0143_2223-Q2), 2025-26\n\n**Rating context**\n- IPA Delivery Confidence Assessment: **AMBER**. The commentary explains the Amber rating, while noting that NISTA awarded the programme a **Green rating at a Gate 0/3 review in January 2026**.\n\n**Completed / delivered actions**\n- Since the programme's creation in October 2024, programme teams are described as well established, with strong governance and oversight supported by robust supplier and financial management. NISTA's January 2026 Gate 0/3 Green rating is cited as reinforcing this mature position.\n- During FY25/26 the programme delivered its first major milestones: **Disclosure and changes supporting Improvement Relief for Revaluation 2026 went live in November 2025**.\n- The **design and build of the core online service has been completed**, with progression into Private Beta following.\n\n**Plans / ongoing work**\n- Progression into **Private Beta is being held while rollout plans are reviewed**.\n- Progress on the internal **Valuation Operating System (VOS) for Non-Domestic Rating** is \"well advanced\": **Release 1 (Pre-Valuation) remains on track for July 2026**, followed by **Release 2 (Valuation) by November 2026**.\n- Focus remains on **managing testing, defect resolution and data migration**, alongside **supporting business readiness** for upcoming changes.\n- Work is underway to **finalise delivery plans and commercial arrangements for later releases**, intended to support improved certainty and a return to Green.\n\n**Stated uncertainty / rationale for Amber**\n- The Amber assessment reflects the need to deliver **VOS Releases 1 and 2 to tight timelines**, alongside **remaining uncertainty on scope, sequencing and costs for later releases**.\n- The pause on Private Beta pending review of rollout plans is the other explicit area of delay/uncertainty described.\n\n**Withholding / omission**\n- The commentary contains **no withholding statement or explicit non-disclosure caveat**. Separately, the **SRO Delivery Confidence Assessment field is blank** in this record (only the IPA rating, Amber, is populated), so no SRO-specific rating explanation is given."
+  },
+  {
+    "question_id": "E049",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** MIDLANDS RAIL HUB (ID: `DFT_0043_2021-Q2`)\n\n| Field | 2024-25 | 2025-26 | Change |\n|---|---|---|---|\n| Start Date | 01/04/2017 | 01/04/2017 | No change |\n| End Date | 31/12/2040 | 31/12/2040 | No change |\n\nBoth reporting years report the same Start Date (`01/04/2017`) and End Date (`31/12/2040`). No changes were identified, so neither raw value was replaced."
+  },
+  {
+    "question_id": "E050",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|\n| 2024-25 | AMBER | Blank |\n| 2025-26 | AMBER | Blank |\n\nFor **VOA NextGen Rating Programme** (HMRC_0143_2223-Q2):\n\n- **IPA rating:** AMBER in both 2024-25 and 2025-26 — unchanged.\n- **SRO rating:** Blank in both 2024-25 and 2025-26 — no SRO table rating recorded in either year."
+  },
+  {
+    "question_id": "E051",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | Original column label | Unit | Value |\n|---|---|---|---|\n| 2024-25 | `Whole Life Cost (£m)` | £ million | `2955.6` |\n| 2024-25 | `Benefits (£m)` | £ million | `971.3` |\n| 2025-26 | `Whole Life Cost (£m, Presented in 2024/25 Real Prices)` | £ million, presented in 2024/25 real prices | `Exempt under Section 43 - Commercial interests` |\n| 2025-26 | `Benefits (£m, Presented in 2024/25 Real Prices)` | £ million, presented in 2024/25 real prices | `Exempt under Section 43 - Commercial interests` |\n\nThe 2024-25 columns do not state a real-price basis; the 2025-26 columns explicitly state 2024/25 real prices. Because the 2025-26 figures are exempt and the price bases are not stated to be the same, no real growth rate can be calculated or treated as comparable. The 2024-25 Benefits narrative separately notes that benefits increased from `488` to `971` because the updated Full Business Case extended reporting to 2033-34."
+  },
+  {
+    "question_id": "E052",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | Project ID | Project Name | Department | Annual Report Category |\n|---|---|---|---|---|\n| 2024-25 | HMRC_0015_1617-Q1 | BUILDING OUR FUTURE LOCATIONS PROGRAMME | HMRC | Government Transformation and Service Delivery |\n| 2025-26 | HMRC_0015_1617-Q1 | BUILDING OUR FUTURE LOCATIONS PROGRAMME | HMRC | Government Transformation and Service Delivery |\n\n**Comparison:** The original Department and Annual Report Category values are identical across both years. There are no literal differences to preserve, and no transfer of responsibility is indicated."
+  },
+  {
+    "question_id": "E053",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For project **MARITIME CAPABILITIES REPLACEMENT PROGRAMME** (`HO_0150_2223-Q2`):\n\n| Field | 2024-25 raw value | 2025-26 raw value | Change |\n|---|---|---|---|\n| **Start Date** | The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information | The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information | **No change** |\n| **End Date** | The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information | The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information | **No change** |\n\nBoth reporting years contain the same placeholder statement rather than numeric/date values for Start Date and End Date. No differences were identified."
+  },
+  {
+    "question_id": "E054",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | IPA Delivery Confidence Assessment (table) | SRO Delivery Confidence Assessment (table) |\n|---|---|---|\n| 2024-25 | **Blank** | **AMBER** |\n| 2025-26 | **Blank** | **GREEN** |\n\n**Comparison**\n- **IPA:** Blank in both reporting years, so no IPA rating comparison is possible.\n- **SRO:** Changed from **AMBER** in 2024-25 to **GREEN** in 2025-26.\n- The two authorities are reported separately, with blanks preserved rather than inferred from narrative. Note: the 2024-25 departmental commentary refers to an IPA rating of “AMBER”, but the IPA table field itself is blank; only the SRO table field contains AMBER."
+  },
+  {
+    "question_id": "E055",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | Original column label | Unit / price basis | Value |\n|---|---|---|---:|\n| 2024-25 | `Whole Life Cost (£m)` | £m; the Costs Narrative describes the financial case as “in nominal terms” | 2,450.59 |\n| 2024-25 | `Benefits (£m)` | £m; no real-price basis stated | 776.12 |\n| 2025-26 | `Whole Life Cost (£m, Presented in 2024/25 Real Prices)` | £m, presented in 2024/25 real prices | 1,990.99 |\n| 2025-26 | `Benefits (£m, Presented in 2024/25 Real Prices)` | £m, presented in 2024/25 real prices | 734.07 |\n\nArithmetic comparison of the published figures:\n\n- Whole Life Cost: 1,990.99 − 2,450.59 = **−459.60 £m** (about −18.75% of the 2024-25 figure).\n- Benefits: 734.07 − 776.12 = **−42.05 £m** (about −5.42% of the 2024-25 figure).\n\nThese differences should **not** be interpreted as real growth or real decline: the 2024-25 entries are not labelled as real-prices figures (and the WLC narrative calls the financial case nominal), whereas the 2025-26 entries are explicitly presented in 2024/25 real prices. The two years’ price bases are therefore unlike and not directly comparable as a real growth rate."
+  },
+  {
+    "question_id": "E056",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Comparison for **Secure Children's Homes Commissioning** (`MOJ_0259_2324-Q1`):\n\n| Field | 2024-25 | 2025-26 | Literal difference |\n|---|---|---|---|\n| Department | `MoJ` | `MOJ` | Capitalisation changed from `MoJ` to `MOJ` |\n| Annual Report Category | `Government Transformation and Service Delivery` | `Government Transformation and Service Delivery` | None |\n\nThe only difference is the literal Department value (`MoJ` vs `MOJ`). This is a formatting/capitalisation difference; the reporting does not establish any change in responsibility."
+  },
+  {
+    "question_id": "E057",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Comparison for **4th National Lottery Licence** (project ID `DCMS_0013_1819-Q3`, Department: DCMS):\n\n| Field | 2024-25 | 2025-26 | Change |\n|---|---|---|---|\n| Start Date | `16/11/2018` | `16/11/2018` | No change |\n| End Date | `31/12/2025` | `31/05/2026` | Changed — extended by 5 months |\n\nBoth reporting years retain their original raw values as recorded in the source tables; neither was replaced."
+  },
+  {
+    "question_id": "E058",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## LOCAL LAND CHARGES (LLC) PROGRAMME — BIS_0015_1516-Q1\n\n**Department:** HMLR\n\n| Authority rating | 2024-25 | 2025-26 | Change |\n|---|---|---|---|\n| **IPA Delivery Confidence Assessment** | *(blank)* | *(blank)* | No change — blank in both years |\n| **SRO Delivery Confidence Assessment** | AMBER | AMBER | No change — AMBER in both years |\n\n**Summary:**\n- **IPA:** No rating published in either reporting year (left explicitly blank).\n- **SRO:** Rated **AMBER** in both 2024-25 and 2025-26, unchanged.\n- The two authorities are reported separately; the blank IPA field is not treated as an AMBER rating."
+  },
+  {
+    "question_id": "E059",
+    "arm": "native",
+    "pass": 2,
+    "answer": "### Project: Integrated Single Financial Environment (DHSC_0067_2021-Q3)\n\n| Reporting year | Original column label | Unit | Value |\n|---|---|---|---:|\n| 2024-25 | Whole Life Cost (£m) | £ million | **208.98** |\n| 2024-25 | Benefits (£m) | £ million | **200.64** |\n| 2025-26 | Whole Life Cost (£m, Presented in 2024/25 Real Prices) | £ million, presented in 2024/25 real prices | **187.99** |\n| 2025-26 | Benefits (£m, Presented in 2024/25 Real Prices) | £ million, presented in 2024/25 real prices | **177.08** |\n\n#### Associated narratives\n\n- **2024-25 — Costs Narrative:** “Compared to financial year 23/24-Q4, the project's departmentally agreed Whole Life Cost at 24/25-Q4 (measured in £m) decreased from 218 to 208. This is primarily due to the following factors: that the £208 million figure is derived from the current approved full business case, whereas the £218 million are derived from the outline business case.”\n- **2024-25 — Benefits Narrative:** “Compared to financial year 23/24-Q4, the project's departmentally agreed Benefits at 24/25-Q4 (measured in £m) increased from 37 to 200. This is primarily due to the following factors: that the ISFE 2 benefits case is evaluated to be c£200 million, which reconciles to the approved full business case. This is a significant uplift on the £37 million, which was previously reported as part of the outline business case.”\n- **2025-26 — Costs Narrative:** “Compared to financial year 24/25-Q4, the project's departmentally agreed Whole Life Cost at 25/26-Q4 remained the same.”\n- **2025-26 — Benefits Narrative:** “Compared to financial year 24/25-Q4, the project's departmentally agreed Benefits at 25/26-Q4 remained the same.”\n\n#### Comparison caveat\n\nThe 2024-25 columns are labelled only **(£m)** with no price basis stated, whereas the 2025-26 columns are explicitly labelled **(£m, Presented in 2024/25 Real Prices)**. The displayed values are therefore on unlike/unspecified price bases and must **not** be treated as a comparable real growth or decline rate. The 2025-26 narratives also state that Whole Life Cost and Benefits “remained the same” compared with 2024-25, despite the different displayed figures, indicating that the figures are not directly like-for-like as presented."
+  },
+  {
+    "question_id": "E060",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Comparison for **NORTHERN IRELAND** (`DEFRA_0015_2122-Q1`):\n\n| Field | 2024–25 | 2025–26 | Difference |\n|---|---|---|---|\n| Department | `DEFRA` | `DEFRA` | None |\n| Annual Report Category | `Government Transformation and Service Delivery` | `Government Transformation and Service Delivery` | None |\n\nThe original Department and Annual Report Category values are identical across both reporting years, with no literal differences to preserve."
+  },
+  {
+    "question_id": "E061",
+    "arm": "native",
+    "pass": 2,
+    "answer": "### Start Date and End Date comparison\n\n**Project:** TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT  \n**Project ID:** FCO_0216_2223-Q4\n\n| Field | 2024-25 raw value | 2025-26 raw value | Comparison |\n|---|---|---|---|\n| **Start Date** | `01/06/2022` | `01/06/2022` | **No change** — identical in both reporting years. |\n| **End Date** | `01/12/2031` | `Low: 01/09/2031, Mid: 01/12/2031, High: 03/05/2032` | **Changed format/representation** — the 2025-26 value is now a low/mid/high range rather than a single date. Its **Mid** value (`01/12/2031`) matches the 2024-25 raw value. |\n\n### Supporting narrative\n- **2024-25 Schedule Narrative:** states the end date at 24/25-Q4 “remained at 01/12/2031”.\n- **2025-26 Schedule Narrative:** states the project end date at 25/26-Q4 “remains at 1/12/2031”, while the table itself presents the range above.\n\nBoth raw values are preserved above without substitution: the 2024-25 single date and the 2025-26 low/mid/high range."
+  },
+  {
+    "question_id": "E062",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Future Service Programme** (`CO_0027_2021-Q4`, Department: CO), the table ratings are:\n\n| Reporting year | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|\n| **2024-25** | **Blank** | **AMBER** |\n| **2025-26** | **Exempt under Section 43 – Commercial interests** | **Exempt under Section 43 – Commercial interests** |\n\n**Comparison, keeping each authority separate:**\n- **IPA:** changed from **blank in 2024-25** to **exempt under Section 43 – Commercial interests in 2025-26**. The 2024-25 blank is not the same as the 2025-26 exemption.\n- **SRO:** changed from **AMBER in 2024-25** to **exempt under Section 43 – Commercial interests in 2025-26**.\n- In **2025-26**, both authorities show the same exemption text, but they remain separate authority ratings."
+  },
+  {
+    "question_id": "E063",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Both reporting years contain the Sizewell C project, with the same project ID **BEIS_0019_2122-Q1**, but the values in the Whole Life Cost and Benefits columns are withheld under a Section 43 commercial-interests exemption.\n\n| Reporting year | Project name in CSV | Original column label | Unit / price basis stated in label | Value |\n|---|---|---|---|---|\n| 2024-25 | NEW NUCLEAR PROJECT (SIZEWELL C) | `Whole Life Cost (£m)` | £m; no price-year basis stated | `Section 43 - Commercial interests` |\n| 2024-25 | NEW NUCLEAR PROJECT (SIZEWELL C) | `Benefits (£m)` | £m; no price-year basis stated | `Section 43 - Commercial interests` |\n| 2024-25 | NEW NUCLEAR PROJECT (SIZEWELL C) | `Costs Narrative` | Narrative | `Section 43 - Commercial interests` |\n| 2024-25 | NEW NUCLEAR PROJECT (SIZEWELL C) | `Benefits Narrative` | Narrative | `Section 43 - Commercial interests` |\n| 2025-26 | Sizewell C Project | `Whole Life Cost (£m, Presented in 2024/25 Real Prices)` | £m, presented in 2024/25 real prices | `Exempt under Section 43 - Commercial interests` |\n| 2025-26 | Sizewell C Project | `Benefits (£m, Presented in 2024/25 Real Prices)` | £m, presented in 2024/25 real prices | `Exempt under Section 43 - Commercial interests` |\n| 2025-26 | Sizewell C Project | `Costs Narrative` | Narrative | `Exempt under Section 43 - Commercial interests` |\n| 2025-26 | Sizewell C Project | `Benefits Narrative` | Narrative | `Exempt under Section 43 - Commercial interests` |\n\n**Comparison:** No numerical Whole Life Cost or Benefits comparison is possible because both years are redacted as Section 43 commercial interests. In addition, the price bases differ in the published labels: the 2024-25 columns state only `£m` with no real-price year, whereas the 2025-26 columns explicitly state `Presented in 2024/25 Real Prices`. Accordingly, no real growth rate or other numerical change can be computed or inferred from these entries."
+  },
+  {
+    "question_id": "E064",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Both reporting years contain the same literal values for project **Early Years Childcare Reform Programme** (`DFE_0272_2324-Q2`):\n\n| Field | 2024-25 | 2025-26 | Comparison |\n|---|---|---|---|\n| Department | `DfE` | `DfE` | Identical |\n| Annual Report Category | `Government Transformation and Service Delivery` | `Government Transformation and Service Delivery` | Identical |\n\nThere are no differences in either field across the two years."
+  },
+  {
+    "question_id": "E065",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Schedule Narrative comparison — NS&I Transformation (HMT_0004_2021-Q2)\n\n### 2024-25: substantive schedule disclosure\nThe 2024-25 Schedule Narrative reports a **two-year extension to the project end date**:\n\n- End date increased from **31/03/2026 to 31/03/2028** compared with 23/24-Q4.\n- Stated reasons:\n  1. **Commercial issues**: delays to contract signature for NS&I’s core banking engine and to delivery of the new Business-to-Business capability.\n  2. Combined impact: extension of the outsourcing agreement with the existing supplier by **two years to March 2028**.\n  3. **Programme recovery**: including “a significant shift in delivery approach for the remaining milestones.”\n\nThe disclosed end date was therefore 31/03/2028, with the start date unchanged at 03/06/2019.\n\n### 2025-26: schedule disclosure withheld\nIn 2025-26, the **Schedule Narrative is “Exempt under Section 43 - Commercial interests”**, as is the **End Date**. No schedule dates, milestones, slippage, recovery progress, or reasons are disclosed in that field. The Start Date remains **03/06/2019**.\n\n### Material similarities and changes\n- **Similarities:** Same project and ID; same department; the IPA rating remains **RED** in both years; the start date is unchanged; the 2025-26 project description still frames the programme as replacing legacy systems and improving resilience and digital delivery.\n- **Changed reporting:** The main change is from a **quantified schedule revision with reasons** in 2024-25 to **non-disclosure of the schedule narrative and end date** in 2025-26 under the Section 43 commercial-interests exemption.\n- **Context in 2025-26 (not Schedule Narrative):** The delivery-confidence commentary states that the programme cannot be delivered to agreed cost, schedule and scope without significant re-planning and re-baselining, that there is no agreed affordable end-to-end delivery plan, and that options analysis and funding decisions are outstanding. That is a general confidence commentary, not a disclosed schedule baseline or forecast.\n\n### Changed reporting is not proof of an outcome\nThe 2025-26 Schedule Narrative does **not** show that the end date moved again, that the March 2028 date was retained, or that the programme recovered or deteriorated on schedule. It shows only that schedule information was **not publicly reported** that year. Likewise, the 2024-25 narrative is a **reported baseline change** and its stated reasons are the department’s explanation; it is evidence of what was disclosed, not independent proof of delivery performance. Consequently, the two years cannot be compared on schedule outcome from the Schedule Narrative alone: the only observable change is from **substantive disclosure in 2024-25** to **exemption/withholding in 2025-26**."
+  },
+  {
+    "question_id": "E066",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **NEXT GENERATION (FIXED) COMMUNICATION NETWORK** (`MOD_0126_2021-Q4`), the **Costs Narrative** is withheld in both years, so neither year provides a substantive cost explanation.\n\n| Reporting year | Costs Narrative | Stated reason | Material effect |\n|---|---|---|---|\n| **2024-25** | “Section 43 - Commercial interests” | Commercial interests | No costs, cost movements, or cost drivers disclosed in this field. |\n| **2025-26** | “Exempt under Section 43 - Commercial interests” | Commercial interests | Still no costs, cost movements, or cost drivers disclosed. |\n\n**Material similarities**\n- Both years rely on the same stated exemption: **Section 43 – Commercial interests**.\n- The field contains no numerical cost information and no narrative explanation in either year.\n- Both rows are the same project, with the same project ID and SRO.\n\n**Material changes**\n- The wording changed only from **“Section 43 - Commercial interests”** to **“Exempt under Section 43 - Commercial interests”**. This is a clarification of the exemption label, not additional cost disclosure.\n- The surrounding financial reporting changed more substantially. In **2024-25**, the project disclosed a baseline of **£304.82m**, forecast of **£244.46m**, and **19.8% variance**, with a separate explanation that the underspend was mainly due to supplier performance and delayed delivery of network improvement changes. In **2025-26**, baseline, forecast, variance, and the in-year variance narrative are all withheld under **Section 22 – Information intended for future publication**, while whole-life cost is withheld under **Section 43 – Commercial interests**.\n- The project’s annual report category also changed from **Military Capability** to **Information and Communications Technology (ICT)**, indicating a reporting-classification change rather than a demonstrated cost outcome.\n\n**Interpretation**\nThe only change within the Costs Narrative itself is the exemption wording. The wider shift from a disclosed underspend explanation in 2024-25 to exemptions in 2025-26 is a change in **what was reported**, not proof that costs improved, worsened, or that an underspend was delivered or recovered. The 2024-25 underspend was reported as a reason for budget variance; the 2025-26 record provides no cost outcome to compare."
+  },
+  {
+    "question_id": "E067",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of 'Benefits Narrative' — NHS Digital Transformation of Screening (DHSC_0069_2021-Q4)\n\nBoth files contain one matching row for this project, with the same ID, department (DHSC) and Annual Report Category (Government Transformation and Service Delivery). The 2025-26 file labels the ID field “Major Projects ID” and presents the monetary columns in **2024/25 real prices**, whereas the 2024-25 file does not carry that real-price label.\n\n### What the two narratives say\n\n| | **2024-25** | **2025-26** |\n|---|---|---|\n| Benefits reported | **£15,808.5m** (narrative rounds to 15,808) | **£3,767.13m** |\n| Direction vs prior Q4 | **Increased** from **£610m** at 23/24-Q4 | **Decreased** vs 24/25-Q4 (no prior-year restated figure or size of decrease given) |\n| Stated main driver(s) | Alignment to the **Spending Review submission, February 2025**, including **additional scope beyond the currently approved business case** (running to March 2026); full societal benefits of early treatment of additional cancers detected; productivity savings from digital communications/tools; **confidence adjustments to all benefits** following NHSE Transformation Portfolio Office assurance of the **Business Case Addendum, December 2024**. | Changes to the **treatment of QUALY benefits**; figures **updated with 25/26 actuals** and onward forecasting aligned with the wider **Transforming Patient, Public and Staff-facing Services programme business case**. |\n\n### Material similarities\n\n- Both narratives are **comparative year-on-year explanations** (against the previous Q4) framed around changes in the **departmental benefits estimate**, not around delivery milestones.\n- In both years the movement is attributed primarily to **business-case, assurance and valuation/scope treatment**: the 2024-25 entry points to the Spending Review submission, additional scope beyond the approved business case and assurance-driven confidence adjustments; the 2025-26 entry points to a change in QUALY treatment and alignment with a wider programme business case.\n- Neither narrative provides a quantified breakdown of benefit categories, a realisation/achieved-benefits figure, or a comparison of benefits actually delivered against plan.\n- Both use broadly the same project description theme (digital screening transformation and the Richards review recommendations); the 2025-26 description adds that this phase closes at the end of March 2026.\n\n### Material changes\n\n1. **Direction and scale of the reported estimate.** 2024-25 reports a very large **increase** (610 → 15,808); 2025-26 reports a **decrease** to 3,767.13. The 2025-26 narrative does not quantify the decrease or give a restated 24/25 comparator, so the apparent fall cannot be treated as a simple like-for-like comparison without checking the restatement/real-price basis.\n2. **Dominant explanation.** The 2024-25 increase is explained chiefly by **expanded scope and inclusion of full societal and productivity benefits**, plus assurance confidence adjustments. The 2025-26 decrease is explained by **a change in the treatment of QUALY benefits** and re-alignment of forecasting to a wider programme business case.\n3. **New evidential input in 2025-26.** The 2025-26 entry explicitly says figures were updated with **25/26 actuals**; the 2024-25 entry refers to a February 2025 Spending Review submission and December 2024 assurance, but does not describe the benefits as actuals.\n4. **Framing.** 2024-25 refers to the “project's departmentally agreed Benefits”; 2025-26 refers to the “programme's departmental benefits estimate” and to the wider Transforming Patient, Public and Staff-facing Services programme — consistent with a change in reporting boundary/valuation treatment rather than a statement about delivery performance.\n5. **Omission of some prior-year themes.** The 2025-26 narrative does not repeat the explicit references to full societal benefits, productivity savings, additional scope beyond the approved business case, or confidence adjustments that featured in 2024-25.\n\n### Reporting change is not proof of outcome\n\nBoth entries explain **changes in the estimated value of benefits**, not evidence that benefits have been realised:\n\n- The 2024-25 increase reflects **scope inclusion, valuation methodology (societal/productivity benefits) and assurance confidence adjustments** — this is a change in what is counted and how confidently, not proof that additional cancers were detected or productivity savings achieved.\n- The 2025-26 decrease reflects a **change in QUALY treatment and re-forecasting** to a wider business case. Although it mentions 25/26 actuals, the narrative does not state what benefits were actually delivered, whether outcomes improved or worsened, or performance against target. A lower estimate is therefore not proof of underperformance or failure to deliver, and the earlier higher figure was not proof of improved outcomes.\n- The statement that the phase closes in March 2026 is a programme boundary fact, not a benefits-realisation result.\n\nIn short: **the material change is in the reported benefits estimate and its valuation/scope basis, driven first by expanded scope and assurance adjustments, then by a QUALY-treatment change and wider-programme re-alignment.** The narratives disclose estimation and reporting changes; they do not, by themselves, demonstrate realised outcomes."
+  },
+  {
+    "question_id": "E068",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the disclosure\n\nBoth reports identify **Connect to Work (DWP_0304_2324-Q3)** and provide a short Q4 departmental commentary. The dedicated SRO rating field is blank in both years, but the commentary changes from an **IPA rating** to a **NISTA/SRO rating**.\n\n| Reporting year | Reported rating | What the commentary says |\n|---|---|---|\n| **2024-25** | **AMBER** | States that the Infrastructure Project Authority’s DCA rating at 24/25-Q4 is AMBER. It then gives delivery-status information: West London Alliance was the first accountable body to begin delivery on 28 April 2025; most accountable bodies had submitted delivery plans then under review; the Programme Business Case was approved by the Investment Committee on 29 April 2025, enabling progression to a Treasury Approval Point scheduled for June 2025; funding was secured for three years, with further approvals required; and work with Jobcentre Plus continued as more accountable bodies began implementation. |\n| **2025-26** | **GREEN** | States that, compared with 24/25-Q4, the NISTA/SRO DCA rating at 25/26-Q4 **increased to GREEN**. The stated reason is that “successful delivery of the programme appears highly likely” and there are “no major outstanding issues that at this stage appear to threaten transition to business as usual.” |\n\n### Material similarities\n\n- Both entries are Q4 delivery-confidence disclosures for the same project and department.\n- Both are brief and focus on the rating and a high-level justification rather than financial, schedule, or benefits performance.\n- Both retain the same overall reporting format: the rating field is populated while the separate SRO rating field is not.\n\n### Material changes\n\n1. **Rating direction:** The reported assessment moves from **AMBER** to **GREEN**.\n2. **Reporting basis/attribution:** The 2024-25 commentary attributes the rating to the **Infrastructure Project Authority**. The 2025-26 commentary instead refers to the **NISTA/SRO DCA**, although the separate SRO rating field remains blank. This is a change in how the assessment is labelled as well as its value.\n3. **Stated reasons:** The earlier commentary describes mobilisation and governance steps—delivery starting, plans under review, business-case approval, an upcoming Treasury Approval Point, and time-limited funding. It does not explicitly explain why those facts produced AMBER. The later commentary gives a more direct confidence judgement: delivery appears highly likely and no major outstanding issues currently appear to threaten transition to business as usual.\n4. **Level of detail:** The 2025-26 entry drops the concrete implementation milestones and approval/funding caveats set out in 2024-25 and replaces them with a general assurance statement.\n\n### What this does—and does not—show\n\nThe change from AMBER to GREEN is evidence that the **reported delivery-confidence assessment changed**, and the 2025-26 commentary states the department’s reason for that change: a more favourable view of likely successful delivery and the absence of major apparent threats.\n\nIt is **not proof of an outcome**. The later entry does not report jobs, benefit realisation, actual expenditure, schedule performance, or completed transition to business as usual. Its language is explicitly probabilistic and provisional—“appears highly likely” and “at this stage.” Likewise, the 2024-25 milestones describe process and mobilisation rather than demonstrated outcomes. The disclosure therefore supports a conclusion about changed confidence reporting, not a conclusion that the programme has delivered its intended results or that earlier risks have been eliminated."
+  },
+  {
+    "question_id": "E069",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Schedule Narrative comparison — TERRESTRIAL NATURAL CAPITAL ECOSYSTEM ASSESSMENT (DEFRA_0190_2223-Q3)\n\n### What each year reports\n\n| | 2024-25 | 2025-26 |\n|---|---|---|\n| Comparator | 23/24-Q4 | 24/25-Q4 |\n| Reported end-date movement | **Increased** from 01/04/2025 to 31/03/2029 | **Unchanged** from the prior published March 2029 end-date |\n| Stated reason | Original date reflected funding secured through the 2021 Spending Review; updated to reflect funding through the 2025 Spending Review through to closure | Repeats the programme-design rationale for requiring the longer period; does not repeat the Spending Review explanation for a change because no change is reported |\n| Underlying delivery rationale | Five-year strategic sample; seven years needed: first year setting up monitoring capability, five years of field surveys, final year for analysis/publication, the Baseline Assessment, and closure | Same rationale, substantially repeated |\n| End-date presentation in the record | Range: Low 31/03/2028, Mid 31/03/2029, High 31/03/2029 | Single date: 31/03/2029 |\n| SRO confidence | AMBER | AMBER |\n\n### Material similarities\n\n- Both years report the **same March 2029 closure date** and the **same start date, 01/04/2021**.\n- Both describe the same seven-year delivery model: setup year, five survey years for the strategic sample, then a final year for lab analysis, quality assurance, open publication of data, the Baseline Assessment of Natural Capital and Ecosystems, and programme closure.\n- Both retain **AMBER** SRO delivery confidence and do not report an IPA rating.\n- The 2025-26 narrative is essentially a reaffirmation of the position established in 2024-25 rather than a new schedule change.\n\n### Material changes\n\n1. **Direction of travel changed from a large extension to stability.**  \n   In 2024-25 the narrative disclosed a four-year extension of the end date, from April 2025 to March 2029. In 2025-26 it reports that the end date **remained at March 2029**.\n\n2. **The stated reason changed in emphasis.**  \n   The 2024-25 extension is explicitly attributed to aligning the reported end date with the funding horizon: from the 2021 Spending Review to the 2025 Spending Review. The 2025-26 narrative drops that funding-transition explanation and instead justifies the unchanged date by restating the seven-year design requirement.\n\n3. **The end-date presentation became less qualified.**  \n   The 2024-25 record gave a Low/Mid/High range with a Low case of 31/03/2028; the 2025-26 record gives a single date of 31/03/2029. The 2025-26 statement that March 2029 is “the same as last year’s published end-date” matches the prior Mid/High figure, not the prior Low case.\n\n4. **Internal consistency point carried across both years.**  \n   Both narratives say the programme “needs to run for seven years” (1 setup + 5 survey + 1 final year), while the recorded start and end dates span eight financial years (01/04/2021 to 31/03/2029). Neither narrative explains that difference.\n\n### Changed reporting vs proof of an outcome\n\n- The **2024-25 change is a rebaselining/funding-horizon change**, not evidence that the programme had delivered more or less than planned. The narrative itself attributes the revision to the funding settlement and programme design, not to performance against milestones.\n- The **2025-26 unchanged end date is not proof that delivery is on schedule or that outcomes have been achieved**. The Schedule Narrative contains no milestone-by-milestone progress or outcome evidence; it only states that the reported end date did not move.\n- Indeed, the separate **2025-26 In Year Variance Narrative** says the small budget variance reflects “the novel and uncertain nature of Research and Development work resulting in some work across several work packages not being completed in-year as well as some work slipping into the next financial year.” Thus stability of the headline end date coexists with reported work-package slippage.\n- Other reporting changes—such as Whole Life Cost moving from about £331m to about £328m or business-case approvals in March 2025 and March 2026—are funding/governance reporting. They do not demonstrate that environmental monitoring, analysis, publication, or natural-capital outcomes have been delivered."
+  },
+  {
+    "question_id": "E070",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Costs Narrative’ for the Met Office Supercomputer Programme (BEIS_0005_1920-Q4)\n\n### What each year discloses\n\n**2024-25 (compared with 2023-24 Q4)**\n- Departmentally agreed whole-life cost remained at **£1,242m**.\n- Stated reasons: the supplier contract length is unchanged; the project is developing interventions and redirecting delayed spend to help recover benefits at risk; supplier delays are changing **in-year spend profiles**, but this “does not alter the expected whole life cost.”\n\n**2025-26 (compared with 2024-25 Q4)**\n- The narrative says whole-life cost “remained at £1242 to £1242” – effectively the same **£1,242m** figure.\n- Stated reasons are substantively identical: the contract length is unchanged; interventions are being developed to redirect delayed spend and help recover at-risk benefits; delays change in-year spend profiles but do not alter expected whole-life cost.\n\n### Material similarities\n- **Same core cost position in the narrative:** both years report no change to expected whole-life cost at £1,242m.\n- **Same explanation:** unchanged contract length and supplier delays shifting spend between years rather than changing total expected cost.\n- **Same mitigations:** redirecting delayed spend through interventions to protect/recover benefits.\n- The 2025-26 text is essentially a carried-forward version of the 2024-25 text, with only the comparator year, minor wording, and an apparent duplication (“£1242 to £1242”) changed.\n\n### Material changes and reporting differences\n- **Comparator moved forward:** 2024-25 compares with 2023-24 Q4; 2025-26 compares with 2024-25 Q4. The nearly identical wording therefore represents continuity of the stated position, not a newly evidenced cost outcome.\n- **In-year pressure increased:** financial-year variance moved from **5.27%** in 2024-25 to **11.68%** in 2025-26. Both narratives attribute this to supplier delays and reprofiling of milestone payments, but the 2025-26 variance is much larger.\n- **Possible presentation/basis change:** the 2025-26 structured whole-life cost field is **£1,204.33m**, explicitly “Presented in 2024/25 Real Prices,” whereas the Costs Narrative still refers to £1,242m. This is an internal inconsistency in the 2025-26 row. The fall from £1,242m to £1,204.33m may reflect the change to a real-price presentation basis rather than a proven reduction in nominal cost; the file does not reconcile the two figures.\n- **Benefits reporting changed more substantially:** the 2025-26 benefits narrative attributes the reduction to a new climate SEB methodology and updated external economic data, unlike 2024-25, which attributed the reduction to supplier delivery delays. That is a change in valuation/reporting basis, not evidence by itself that benefits were delivered or lost in practice.\n\n### Reporting versus proof of outcome\nBoth Costs Narratives are forward-looking assurances that expected whole-life cost is unchanged because contract length is fixed and delays merely shift the spending profile. They do **not** demonstrate that costs have been contained, that the interventions have succeeded, or that at-risk benefits will be recovered. The repeated wording, combined with the unreconciled £1,242m narrative figure versus the £1,204.33m real-price field, and the rising in-year variance, means the costs disclosure should be read as a **stated expectation and reporting continuity**, not proof of a cost or benefits outcome."
+  },
+  {
+    "question_id": "E071",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Benefits Narrative’ field\n\n**Project identity:** Both rows carry the same Major Projects/GMPP ID, **BEIS_0233_2223-Q4**, and the same department (**DESNZ**) and category (**Infrastructure and Construction**). The project name changes from **‘GREAT BRITISH NUCLEAR’** in 2024-25 to **‘GBE-N SMR Programme’** in 2025-26.\n\n| Reporting year | Benefits Narrative disclosed | Benefits (£m) field |\n|---|---|---|\n| **2024-25** | “The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information” | Same planning-stage statement |\n| **2025-26** | “Exempt under Section 43 - Commercial interests” | Same Section 43 exemption |\n\n### Material similarities\n- In **neither year** does the Benefits Narrative disclose a monetary benefits value, a benefits baseline, or any evidence that benefits have been delivered or realised.\n- Both entries are **non-disclosures**, but for different stated reasons: in 2024-25 the project reports that it is too early/at too immature a stage to provide information; in 2025-26 it reports that the information is exempt from publication.\n- In both years the narrative is effectively the same as the corresponding **Benefits (£m)** cell, rather than a separate narrative describing benefit delivery.\n\n### Material changes\n- **From planning-stage limitation to a commercial-interest exemption.** The 2024-25 entry attributes the absence of information to the project still being at the planning stage (Pre-SOC or equivalent) and therefore not yet able to provide cost/schedule information. The 2025-26 entry says the information is **“Exempt under Section 43 - Commercial interests”**; it gives no further explanation of the commercial interest or of why benefits information in particular cannot be published.\n- **Different disclosure wording and granularity.** The 2024-25 text is a full explanatory sentence, although notably it refers to “cost/schedule information” rather than benefits specifically—suggesting generic planning-stage wording. The 2025-26 text is a short exemption label.\n- **Project naming/positioning changed**, with the 2025-26 row labelled ‘GBE-N SMR Programme’ and its project description referring to later developments such as the Rolls-Royce SMR preferred-bidder selection and site work. Those are contextual statements in the project description, not disclosures in the Benefits Narrative.\n\n### Reporting change is not proof of an outcome\nThe change from a planning-stage explanation to a Section 43 exemption is a **change in what is reported and the stated reason for non-disclosure**. It does not establish that benefits were achieved, increased, or even that any particular benefit position changed between the two years. Equally, the 2024-25 planning-stage statement does not prove that no benefits existed then. The 2025-26 exemption simply withholds the information; it is not evidence of improved or worse benefits performance."
+  },
+  {
+    "question_id": "E072",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison\n\n| Reporting year | Commentary on the DCA rating |\n|---|---|\n| **2024-25** | “Compared to financial year 23/24-Q4, the Infrastructure Project Authority’s Delivery Confidence Assessment rating at 24/25-Q4 remained at AMBER. The project agrees with the Delivery Confidence Assessment rating at AMBER.” |\n| **2025-26** | “Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 remained at AMBER.” |\n\n### Material similarities\n- Both report **no change in rating**: AMBER at the prior year-end and again at the current year-end.\n- The two statements overlap at **24/25 Q4**, which is the endpoint in the first comparison and the baseline in the second. Read together, they report AMBER at three successive Q4 points: 23/24, 24/25 and 25/26.\n- Neither commentary gives a **reason or explanation** for the AMBER rating. Any schedule or cost factors reported elsewhere in the return are not presented here as reasons for the DCA.\n\n### Material changes in reporting\n- The authority/source named changes from the **Infrastructure Project Authority’s** assessment in 2024-25 to the **NISTA/SRO** assessment in 2025-26.\n- The 2024-25 commentary adds that **the project agrees** with the AMBER rating. That agreement statement is absent in 2025-26.\n- The later commentary is shorter and records only continuity of the rating.\n\n### Reporting versus proof of outcome\nThe change in wording is a change in **how the rating is reported and attributed**, not evidence that the project’s underlying delivery position improved or deteriorated. In particular, the extracts do not explain whether the move from “IPA” to “NISTA/SRO” reflects a change in assessment responsibility, a renaming, or both, so strict comparability of the three AMBER observations cannot be assumed. Nor does “remained at AMBER” establish why the rating stayed the same or prove any particular delivery outcome; it evidences only the reported rating at those points."
+  },
+  {
+    "question_id": "E073",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Schedule Narrative’\n\nBoth rows cover the **VOA NextGen Rating Programme** (`HMRC_0143_2223-Q2`). The recorded start date is **01/10/2024** and the end date is **01/04/2030** in both years.\n\n| | 2024-25 | 2025-26 |\n|---|---|---|\n| Comparator | 2023-24 Q4 | 2024-25 Q4 |\n| End-date disclosure | Increased from **31/03/2029** to **01/04/2030** | **Remained the same**, at **01/04/2030** |\n| Stated reason | Merger and rebaseline: prior data referred to the Non-Domestic Rating Reform (NDRR) Programme; NDRR merged with the non-domestic rating elements of the Business Systems Transformation programme to form NGR, formally launched **1 October 2024**. The end date was refreshed to the new NGR Business Case and baseline plan, approved by NISTA in **November 2024**, HMT in **December 2024** and HMRC CIDC in **March 2025**. The plan was intended to provide contingency for early life support after the Information Duty is mandated in 2029. | **No reason stated.** The narrative says only that the end date remained unchanged. |\n\n### Material similarities\n\n- The reported end date is the same in both years: **01/04/2030**.\n- Both narratives are framed as year-on-year comparisons with the previous Q4 position.\n- Neither narrative reports a change to the recorded start date.\n\n### Material changes\n\n1. **The comparison base changed.** The 2024-25 narrative compares NGR with the earlier NDRR programme, whereas the 2025-26 narrative compares NGR with NGR’s own position at 2024-25 Q4. The first comparison is therefore affected by a change in programme identity and scope, not simply by the passage of time.\n2. **A reported extension gave way to reported stability.** In 2024-25 the end date moved out by about twelve months, from 31/03/2029 to 01/04/2030. In 2025-26 there was no further movement.\n3. **The explanation largely disappeared.** The 2024-25 entry explains the extension through the merger, the new baseline and the need for post-mandation contingency. The 2025-26 entry gives no explanation for the unchanged date and contains no milestone, dependency or delivery-performance detail.\n\n### What this does and does not establish\n\nThe 2024-25 entry is evidence of a **reported rebaseline**, associated with the creation of a differently scoped programme. It is not, by itself, proof that the old NDRR programme slipped on unchanged scope or that the additional contingency has subsequently been used or vindicated.\n\nThe 2025-26 entry is evidence only that the **reported end date was not changed** between the two reporting points. It is not proof that milestones were met, that delivery is on track, or that the programme is achieving its intended outcome. The absence of any stated reason means the stability could reflect continuation of the approved baseline; the Schedule Narrative alone does not demonstrate why it held or whether delivery performance improved.\n\nThis distinction is reinforced by the 2024-25 delivery-confidence commentary, which expressly warns that the earlier NDRR assessment is not comparable with the combined NGR programme because of the change in scope. Other 2025-26 disclosures describe delivery activity and an Amber rating, but they do not convert the unchanged end-date statement into evidence of successful delivery."
+  },
+  {
+    "question_id": "E074",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Costs Narrative — Levelling Up Home Building Fund (DLUHC_0135_2223-Q1)\n\n| Reporting year | What the Costs Narrative says | Reported Whole Life Cost |\n|---|---|---|\n| **2024-25** | The departmentally agreed Whole Life Cost decreased from **£2,206m to £2,076m** compared with 23/24-Q4. The stated reason is **approval of the revised Business Case**. It adds that whole-life costs are expected to be lower than originally forecast but that, given the private-sector capital leveraged by the Home Building Fund, the reduced spend is “still set [to] deliver the forecasted outputs.” | £2,076m |\n| **2025-26** | “The WLC remains unchanged, despite the need for some reprofiling across financial years.” No figure, prior-year comparison, or reason for the reprofiling is given within the Costs Narrative itself. | £1,990.98m (presented in 2024/25 real prices) |\n\n### Material similarities\n- Both years treat the Whole Life Cost as the relevant cost measure and frame cost movements around the fund’s business-case/deployment profile rather than around a new cost overrun.\n- Both present cost changes as compatible with delivering the programme: the 2024-25 entry links lower whole-life cost to continued delivery of forecast outputs, while the 2025-26 entry says the WLC is unchanged even though spending is reprofiled.\n- In both years the project retains an SRO delivery confidence rating of **GREEN** (though that is a separate field, not part of the Costs Narrative).\n\n### Material changes\n- **Direction and quantification:** 2024-25 reports a quantified **decrease of £130m** (about 5.9%) and compares it explicitly with the prior year. 2025-26 gives no comparison in the Costs Narrative and instead asserts that the WLC “remains unchanged.”\n- **Stated reason:** The 2024-25 decrease is attributed to the **revised Business Case**. The 2025-26 narrative gives no reason for the reprofiling; the adjacent *In Year Variance Narrative* attributes slower contracting and site commencement to subdued market activity and reduced SME confidence, with planned 2025-26 expenditure deferred into 2026-27 and beyond.\n- **Cost outcome vs. timing:** The 2025-26 narrative characterises the issue as **reprofiling across financial years** — a timing effect — not as a change in total whole-life cost.\n- **Reported figure and price basis:** The prior-year file reports £2,076m, whereas the 2025-26 file reports £1,990.98m and explicitly states that figures are in **2024/25 real prices**. The 2025-26 narrative nonetheless says the WLC is “unchanged,” which implies that the apparent difference in reported numbers should not be read as a straightforward cash reduction; part of the change is a change in presentation/restatement. The Costs Narrative does not reconcile the two figures.\n\n### Changed reporting is not proof of an outcome\n- The 2024-25 statement that reduced spend “is still set to deliver the forecasted outputs” is a **forward-looking expectation/claim**, not evidence that the outputs were actually delivered at the lower cost.\n- The 2025-26 statement that the WLC “remains unchanged” is an **accounting/forecast assertion**; it does not demonstrate that costs were controlled or that savings were achieved. The reprofiling described in the In Year Variance Narrative reflects **deferred expenditure and slower delivery**, not proof of improved value for money.\n- Similarly, the change from £2,076m to £1,990.98m cannot by itself be treated as an outcome because the reporting basis changed to 2024/25 real prices and the narrative explicitly says the WLC is unchanged.\n- The 2024-25 in-year figure was an **overachievement against budget** (forecast £257.8m vs baseline £216.94m, +18.83%) due to new projects, while 2025-26 was an **underspend** (forecast £474.75m vs baseline £575.41m, −17.49%) driven by deferral. Neither is a whole-life cost saving; both are in-year deployment/timing effects.\n\n**Bottom line:** The reporting moved from a quantified, business-case-linked reduction in whole-life cost with an expectation of maintained outputs (2024-25) to a statement that whole-life cost is unchanged despite in-year reprofiling (2025-26). That is a change in what the narrative discloses and how it frames cost, not evidence that the programme achieved a lower-cost or better-value outcome."
+  },
+  {
+    "question_id": "E075",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Benefits Narrative comparison — School Rebuilding Programme (`DFE_0018_2021-Q3`)\n\n| Reporting year | Benefits Narrative text | Benefits (£m) field |\n|---|---|---|\n| 2024-25 | “Section 22 - Information intended for future publication” | Same withholding text |\n| 2025-26 | “Exempt under Section 22 - Information intended for future publication” | Same withholding text |\n\n### Material similarities\n- In both years the project discloses **no substantive benefits narrative**. The field contains only a Freedom of Information Act **Section 22 exemption**, on the stated ground that the information is **intended for future publication**.\n- The monetary benefits value is withheld in both years for the same reason.\n- No benefits measures, baselines, targets, realisation dates, or outcome evidence are provided in either year.\n\n### Changes\n- The only change is a minor wording edit: the 2025-26 entry explicitly says **“Exempt under”** Section 22, whereas 2024-25 states **“Section 22”** alone.\n- Minor presentation changes also appear: the project name is title-cased in 2025-26 (“School Rebuilding Programme”) versus all-caps in 2024-25, and the benefits column header in 2025-26 specifies “Presented in 2024/25 Real Prices.” These are formatting/label changes, not benefit disclosures.\n\n### Changed reporting vs. proof of an outcome\nThe wording change is **not a change in reported benefits performance** and provides **no proof that benefits were delivered, changed, or achieved**. Because both years rely on the same future-publication exemption, the comparison shows only consistent non-disclosure (with slightly revised drafting), not an outcome or progress update. Any assessment of actual benefits realization would require information outside these two Benefits Narrative fields."
+  },
+  {
+    "question_id": "E076",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## HMRC Northern Ireland Delivery Programme (`HMRC_0164_2223-Q3`)\n### Comparison of “Departmental Commentary on Delivery Confidence Assessment Rating”\n\nBoth reporting years record the **SRO Delivery Confidence Assessment as AMBER**, with the **IPA/NISTA field left blank**, and both departmental commentaries describe the rating as **Amber at Q4** of the reporting year. The commentary is qualitative and self-reported in both years.\n\n### Material similarities\n\n- **Rating unchanged:** Both commentaries state an **Amber** delivery confidence assessment — 24/25-Q4 “remained at AMBER”; 25/26-Q4 “is Amber.”\n- **Same core reason:** Both say the programme **“continues to progress delivery of commitments within the Windsor Framework”** agreed between the UK and the EU.\n- **Technical complexity:** Both link Amber to technical complexity — 2024-25 refers to the “overall scale and technical complexity of the programme”; 2025-26 refers to “some technically complex changes to achieve before closure can be confirmed.”\n- **Governance reassurance:** Both say risks are **“being managed within existing programme and departmental governance.”**\n\n### Material changes in the reporting\n\n- **Comparison wording:** 2024-25 explicitly compares with **23/24-Q4** and says the rating **“remained at AMBER”** and was **“consistent with previous reports.”** The 2025-26 commentary does **not** make an explicit prior-year comparison or “remained” statement; it simply states the rating at 25/26-Q4 is Amber.\n- **Assessment body named:** 2024-25 refers to the **“Infrastructure Project Authority”**; 2025-26 refers to **“NISTA.”**\n- **Scope reference narrowed:** 2024-25 mentions commitments within the **“Windsor Framework and Union Customs Code.”** The 2025-26 commentary mentions only the **Windsor Framework**, omitting the Union Customs Code.\n- **Shift from general complexity to closure timing:** 2024-25 explains Amber mainly as reflecting the programme’s **scale and technical complexity**. The 2025-26 commentary adds a forward-looking closure statement: the programme is **“on track to complete delivery of the remaining scope during 2026/27,”** but **“there remain some technically complex changes to achieve before closure can be confirmed.”**\n- **Risk framing expanded:** 2024-25 refers generally to “risks”; 2025-26 refers specifically to **“Risks to delivery and closure plans.”**\n\n### Changed reporting is not proof of an outcome\n\nThe 2025-26 commentary reports a **more specific forward-looking expectation about completion and closure**, but it does not establish that completion or closure has occurred. It remains conditional: the programme is only “on track,” and closure “can[not] be confirmed” until technically complex changes are achieved. The rating itself did **not** improve — it remains Amber in both years — and the commentary remains a departmental narrative about the rating rather than independent evidence of delivery outcomes. Likewise, the removal of the explicit “remained at AMBER” comparison and the change from “Infrastructure Project Authority” to “NISTA” are changes in **reporting language/framing**, not evidence of a changed delivery result."
+  },
+  {
+    "question_id": "E077",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Schedule Narrative’ for East West Rail Connection State 2 and 3 (DFT_0052_2122-Q1)\n\n**Reporting context.** The project appears in both years under the same ID, department (DfT) and category (Infrastructure and Construction), with the same start date (01/08/2014). The reported **end date changes from 09/10/2030 in 2024-25 to 31/12/2037 in 2025-26**. In 2024-25 the narrative is explicitly framed against 23/24-Q4 and an IPA delivery-confidence rating of AMBER is shown; in 2025-26 there is no prior-year comparison, the IPA rating field is blank, and the SRO rating is AMBER.\n\n### What each year discloses\n\n**2024-25.** The narrative states that the project’s end date at 24/25-Q4 “remained at 09/10/2030” compared with 23/24-Q4. It explains that the project “is still in the concept and design stage” and that “there remains a degree of uncertainty around the overall project schedule, until further work has been completed to refine delivery options and the project’s scope and a funding profile agreed with HMT.” It adds that more detail will follow in later IPA annual reports and project-led public engagement.\n\n**2025-26.** The narrative states that future stages of the railway and delivery of the full Oxford–Cambridge service are subject to a Development Consent Order (DCO), with the **DCO application targeted for submission in 2027**. It says full completion is “planned for the mid-late 2030s.” It then states that, in line with government ambitions to speed up major infrastructure, “certain parts of the project will now be accelerated to be delivered ahead of the mid-2030s,” including a new East Coast Main Line station at Tempsford and EWR services between Oxford and Stewartby serving the new Universal Studios theme park in Bedfordshire.\n\n### Material similarities\n\n- Both narratives describe a project whose schedule is still forward-looking and conditional, rather than reporting completed delivery.\n- Both tie schedule certainty to external decisions or approvals: in 2024-25, refinement of delivery options/scope and agreement of a funding profile with HMT; in 2025-26, the DCO process and a 2027 application target.\n- Both report schedule confidence as AMBER, although in 2025-26 this is the SRO rating rather than the IPA rating.\n- Both refer to later stages/full completion and to further information or delivery steps still to come.\n\n### Material changes and stated reasons\n\n1. **End date extended by about seven years**, from 09/10/2030 to 31/12/2037. The 2025-26 narrative does not explicitly explain why the end date moved or reconcile it with the previously reported 2030 date; it describes full completion as planned for the mid-late 2030s, while the end-date field is at the very end of that decade (31 December 2037).\n2. **A new key consent milestone and dependency:** a DCO application targeted for 2027, on which future stages and full Oxford–Cambridge service depend. The 2024-25 narrative did not mention a DCO.\n3. **A new two-track schedule:** acceleration of selected elements ahead of the mid-2030s, specifically the Tempsford ECML station and Oxford–Stewartby EWR services for the Universal Studios development. This is a new commitment in the 2025-26 report; no equivalent acceleration was described in 2024-25.\n4. **Different explanation of schedule status.** In 2024-25, the stable end date was attributed to the project still being at concept/design stage and to unresolved scope, delivery options and HMT funding. In 2025-26, the narrative attributes the completion timing/acceleration to the DCO timetable and the government’s ambition to speed up major infrastructure, but does not state that the previously cited scope and funding uncertainties have been resolved.\n5. **Changed reporting basis.** The 2024-25 entry has an explicit comparison with the prior year’s end date and carries an IPA rating; the 2025-26 entry has no such comparison and reports the narrative under an SRO AMBER rating with no IPA rating shown. The omission of the earlier concept/design and HMT-funding caveats is a change in what is disclosed, not evidence that those issues have been closed.\n\n### Reporting change versus proof of outcome\n\nThe 2025-26 entry evidences a **changed reported schedule and revised plan**—a later reported end date, a DCO milestone, and intended acceleration of specific components. It does **not** prove that the project has slipped in delivery, nor that the acceleration has been achieved: the acceleration is expressed prospectively (“will now be accelerated”), the DCO application was only “targeted” for 2027, and full completion remains a plan for the mid-late 2030s. Conversely, the 2024-25 2030 end date was expressly qualified as uncertain because scope and funding were not settled, so the later date should be read as a rebaselining/reporting change rather than by itself proof of a deterioration in performance. Confirming outcomes would require evidence such as DCO submission/consent, agreed funding and scope, and actual completion or service-start milestones for Tempsford and the Oxford–Stewartby services."
+  },
+  {
+    "question_id": "E078",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Costs Narrative’\n\n| | **2024-25** | **2025-26** |\n|---|---|---|\n| Comparator used | Financial year **23/24-Q4** | Financial year **24/25-Q4** |\n| Core statement | Departmentally agreed Whole Life Cost “remained at **331**” | Departmentally agreed Whole Life Cost “remained the same” |\n| Stated reason / next step | “No changes to departmental agreed costs until **Spending Review outcomes are finalised** (expected Q2 FY25/26)” | “Following **HMT FBC approval**, revised baselines will be forecasted” |\n| Whole Life Cost shown in the data | £331m | £346.22m, explicitly **presented in 2024/25 real prices** |\n\n### Material similarities\n\nBoth narratives are brief **baseline-status statements**. Each says that the departmentally agreed Whole Life Cost has not changed relative to the preceding financial year’s Q4 position, and each explains the absence of a change by reference to an external or governance process that has not yet concluded. Neither narrative identifies cost drivers, savings, efficiencies, or a delivered outcome.\n\n### Material changes\n\n1. **The comparator moves forward by one year.** The 2024-25 statement compares with 23/24-Q4; the 2025-26 statement compares with 24/25-Q4. They are therefore not reporting against the same baseline date.\n\n2. **The stated reason for the unchanged baseline changes.** In 2024-25, the reason was that Spending Review outcomes were still awaited, expected in Q2 2025-26. In 2025-26, the narrative refers instead to HMT FBC approval having occurred and says revised baselines **will be forecasted**. Thus the narrative shifts from “waiting for the Spending Review” to “post-FBC rebasing is still to come”.\n\n3. **The narrative no longer states the £331m figure.** The 2025-26 column says only “remained the same”, while the accompanying table shows £346.22m.\n\n4. **The apparent £331m to £346.22m movement is not a like-for-like comparison.** The 2025-26 figure is expressly presented in 2024/25 real prices, whereas the 2024-25 figure was not labelled on that basis. The difference is therefore consistent with a change in price basis/restatement, not necessarily a real increase in cost. The narrative’s own comparator is 24/25-Q4, not the previously published annual £331m figure.\n\n### Reporting change versus evidence of an outcome\n\nThe 2025-26 entry is a **changed reporting position**, not proof that costs have been controlled, that a saving has been achieved, or that the programme has delivered. “Following HMT FBC approval, revised baselines will be forecasted” is forward-looking: the revised baseline had not yet been published in that statement. Likewise, “remained the same” describes an administrative baseline comparison, not an outcome.\n\nThe adjacent schedule and in-year figures may suggest delivery timing movements—the end date moves from 31/03/2027 to 29/12/2028, and both years describe an underspend linked to extended delivery schedules—but those are separate fields. They do not convert the Costs Narrative into evidence of a cost outcome. On the Costs Narrative alone, the supported conclusion is that the reporting basis and the explanation for the unchanged baseline changed; it does **not** establish either higher or lower actual whole-life costs."
+  },
+  {
+    "question_id": "E079",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison of the ‘Benefits Narrative’ — Asylum Transformation Programme (HO_0183_2223-Q3)\n\nBoth years report a **departmentally agreed benefits figure** at Q4 and explain the year-on-year movement as a **programme scope change**. The disclosures differ sharply in direction, stated cause, and whether any delivery claim is made.\n\n| | 2024-25 (24/25-Q4) | 2025-26 (25/26-Q4) |\n|---|---|---|\n| Benefits column | £2,748m | £13,059.47m (2024/25 real prices) |\n| Prior-year comparator in narrative | £18,143m → £2,748m (decrease) | £2,748m → £13,153.14m (increase) |\n| Stated reason | Scope change: removal of obtaining Dispersed Accommodation, which moved into Business as Usual | Scope increase for 25/26 to include Appeals-related projects, “which brought a significant benefit” |\n| Delivery/outcome claim | None; the narrative only explains the change in the agreed benefits figure | Adds that ATP “has already delivered significant improvements in the UK asylum system; totalling over £1bn in benefits up to the end of 25/26” |\n\n### Material similarities\n- Both years use the same comparative framing: “Compared to financial year [previous]-Q4, the project's departmentally agreed Benefits … [decreased/increased] from £X to £Y.”\n- Both attribute the movement to **changes in programme scope**, not to a change in benefits-realisation performance.\n- Both present a single aggregate benefits figure without a breakdown, methodology, or explanation of how the figure was calculated or assured.\n- Both treat the figure as “departmentally agreed Benefits,” i.e. a reported benefits value/profile rather than an independently verified evaluation result.\n\n### Material changes\n1. **Direction and scale of the reported figure reversed.**  \n   In 24/25 the agreed benefits figure fell by roughly £15.4bn, from £18,143m to £2,748m. In 25/26 it rose by roughly £10.4bn, from £2,748m to £13,153.14m according to the narrative.\n\n2. **The stated scope driver changed.**  \n   The 24/25 reduction is attributed to removing Dispersed Accommodation from the programme and moving it to Business as Usual. The 25/26 increase is attributed to adding Appeals-related projects. These are different scope decisions with opposite effects on the reported benefits total.\n\n3. **A delivery/benefit-realisation assertion appears for the first time.**  \n   The 25/26 narrative claims over £1bn of benefits has already been delivered by the end of 25/26. The 24/25 narrative made no equivalent claim of realised benefits.\n\n4. **Internal numerical inconsistency in 25/26.**  \n   The benefits column states **£13,059.47m**, while the narrative states **£13,153.14m** — a difference of about £93.67m. The 24/25 column and narrative agree at £2,748m.\n\n### Changed reporting vs proof of an outcome\n- The movement from £2,748m to roughly £13.1bn is a **change in the reported benefits value**, attributed by the programme to added Appeals-related scope. It does not, by itself, show that additional benefits have been delivered. The narrative gives no measurement basis, baseline, realisation profile, or assurance for the new figure.\n- The statement that “over £1bn in benefits” has already been delivered is a **claimed outcome**, not merely a reporting change. However, the Benefits Narrative provides no supporting breakdown, methodology, timing, or evidence linking that £1bn to measured outcomes. It is therefore an assertion in the return, not proof of achieved benefit.\n- The existence of an evaluation-plan link in 25/26 (and the change from a self-reported “Yes” in 24/25 to a registry URL) indicates an evaluation framework is referenced, but the narrative itself does not connect the £13.1bn benefits figure or the £1bn delivery claim to evaluation findings.\n- Accordingly, the disclosures evidence **changed scope and changed reported benefits figures**, and in 25/26 an **additional claim of realised benefits**; they do not independently evidence that the claimed outcomes have occurred."
+  },
+  {
+    "question_id": "E080",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Evolve: Voice & Video — MOJ_0049_2122-Q3\n\n### What the commentary says in each year\n\n| Reporting year | SRO DCA | Departmental commentary on DCA |\n|---|---|---|\n| **2024-25** | **AMBER** | Compared with 23/24-Q4, the “Infrastructure Project Authority's Delivery Confidence Assessment rating at 24/25-Q4 **decreased from GREEN to AMBER**”. The stated reason was **“Timetable risks due to complexity of multiple procurements mobilisations and limited schedule contingency.”** |\n| **2025-26** | **GREEN** | Compared with 24/25-Q4, the “Delivery Confidence Assessment (DCA) rating at 25/26-Q4 **has increased to Green**”. The stated reasons were **“increased time contingency within plans, and significant activities being either complete or in progress in line with project plans.”** |\n\n### Material similarities\n\n- Both entries are short, comparative statements against the previous financial year’s Q4 position and explain a **change in reported delivery confidence**.\n- Both locate the issue in **delivery timetable/planning confidence**, not in cost, benefits or technical scope. Neither DCA commentary gives quantified evidence or a detailed recovery plan.\n- In both years the commentary is aligned with the separately reported **SRO Delivery Confidence Assessment** (AMBER in 2024-25; GREEN in 2025-26). The standalone IPA/NISTA column is blank in both extracts.\n- Both years show the project’s timetable extending: the schedule narrative moves the end date from 29/10/2027 to 30/11/2027 in 2024-25, and then from 30/11/2027 to 14/07/2028 in 2025-26.\n\n### Material changes\n\n1. **Direction and level of rating:** 2024-25 records a **downgrade from GREEN to AMBER**; 2025-26 records an **upgrade to GREEN**. The 2025-26 wording says “increased to Green” without naming AMBER in that sentence, but the prior year and the comparison to 24/25-Q4 make the change from AMBER clear.\n2. **Stated cause of the assessment:** The 2024-25 concern is the **complexity of mobilising multiple procurements plus limited schedule contingency**. The 2025-26 explanation shifts to **more time contingency** and **activities being complete or in progress**.\n3. **Reference to assessment body:** 2024-25 explicitly calls it the **Infrastructure Project Authority's** rating; 2025-26 uses the generic **“Delivery Confidence Assessment (DCA)”** label and does not name the body in this field.\n4. **Nature of the progress statement:** 2025-26 adds an assurance that significant activities are “complete or in progress in line with project plans,” but this remains a qualitative status statement; it does not identify which activities, how many, or whether key milestones have been achieved.\n\n### Changed reporting versus proof of outcome\n\nThe movement from AMBER to GREEN is a **change in a forecast/confidence rating**, not evidence by itself that the project has delivered its intended outcomes. The 2025-26 rationale is consistent with the schedule being extended further to create contingency: the end date moved to 14/07/2028, and the schedule narrative attributes this to revised timelines “to increase contingency based on insights from lessons learned.” In other words, the higher confidence rating is reported alongside **more time being allowed**, not faster delivery.\n\nThe DCA commentary does not show completion of the Voice & Video transition, exit from existing contracts, or realisation of benefits. Other fields indicate that the monetised benefits figure changed from £0 to £69.01m following Full Business Case approval, and that costs were restated in 2024/25 base prices; those are reporting/approval and price-basis changes, not proof of realised outcomes. Accordingly, the 2025-26 entry supports a conclusion that **reported delivery confidence improved**, but not that delivery or benefits had actually been achieved."
+  },
+  {
+    "question_id": "E081",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison — Reporting year 2024-25 (24/25-Q4)\n\n| Field | ECHO 2 PROGRAMME<br>(FCO_0010_1617-Q3) | A417 AIR BALLOON<br>(DFT_0044_2021-Q2) |\n|---|---|---|\n| **End Date** | Low: 05/03/2025, Mid: 05/03/2025, High: 05/03/2025 | 31/08/2027 |\n| **IPA Delivery Confidence Assessment** | *Missing / not reported* | *Missing / not reported* |\n| **SRO Delivery Confidence Assessment** | GREEN | GREEN |\n\n### Notes\n- **End Date:** ECHO 2 is reported as a Low/Mid/High range, all three coinciding at 05/03/2025 (previously 23/01/2025, moved right due to cutover failures). A417 AIR BALLOON reports a single date, 31/08/2027 (unchanged from 23/24-Q4).\n- **IPA Delivery Confidence Assessment:** No value is present for either project in the 2024-25 dataset. These are recorded as missing entries, not interpreted as a rating.\n- **SRO Delivery Confidence Assessment:** Both projects are rated GREEN. No distinction between them is drawn from this field.\n\nThese values are shown as reported; no ranking of project quality is inferred from these fields alone."
+  },
+  {
+    "question_id": "E082",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For reporting year **2024-25** (from `nista-2024-25.csv`):\n\n| Project | Whole Life Cost (£m) | Financial Year Variance (%) |\n|---|---|---|\n| LOCAL LAND CHARGES (LLC) PROGRAMME | 331 | 49.16 |\n| Spherical Tokamak for Energy Production | Not provided — narrative states the project is still at the planning stage (Pre-SOC or equivalent) and is not yet able to provide cost/schedule information | 0.25 |\n\nEach project's values and missing entries are kept separate; no ranking is inferred."
+  },
+  {
+    "question_id": "E083",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Reporting year: 2024-25** (source: `nista-2024-25.csv`)\n\n| Field | NORTHERN IRELAND (DEFRA_0015_2122-Q1) | ARMED FORCES RECRUITING PROGRAMME (MOD_0119_1920-Q2) |\n|---|---|---|\n| End Date | 31/03/2026 | 30/04/2028 |\n| IPA Delivery Confidence Assessment | AMBER | AMBER |\n| SRO Delivery Confidence Assessment | *Missing / blank* | *Missing / blank* |\n\nBoth projects have the same IPA rating (**AMBER**), and both have no SRO rating recorded in the 2024-25 data. Their end dates differ: Northern Ireland ends **31/03/2026**, while the Armed Forces Recruiting Programme ends **30/04/2028**. Missing SRO entries are kept separate and no project-quality ranking is inferred from these fields."
+  },
+  {
+    "question_id": "E084",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | Whole Life Cost (£m) | Financial Year Variance (%) |\n|---|---:|---:|\n| FE Capital Transformation (DFE_0015_2021-Q3) | Section 43 – Commercial interests | Section 43 – Commercial interests |\n| VOA NextGen Rating Programme (HMRC_0143_2223-Q2) | 328.5 | 21.31 |\n\nReporting year: **2024–25**. The FE Capital Transformation entries are withheld under Section 43; they are not treated as missing. No ranking is inferred from these fields."
+  },
+  {
+    "question_id": "E085",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | End Date | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|---|\n| MATRIX CLUSTER TRANSFORMATION PROGRAMME (BEIS_0079_2122-Q4) | 30/11/2027 | AMBER | Missing / not reported |\n| Health Transformation Programme (DWP_0028_1819-Q3) | 28/09/2029 | AMBER | Missing / not reported |\n\nBoth projects have an IPA rating of AMBER, while neither reports an SRO assessment in the 2024-25 data. These fields alone do not support a quality ranking."
+  },
+  {
+    "question_id": "E086",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Using the **2024-25** reporting data (`nista-2024-25.csv`):\n\n| Project | Whole Life Cost (£m) | Financial Year Variance (%) |\n|---|---:|---:|\n| Evolve: End User Computer Service (EUCS) — MOJ_0062_2122-Q3 | 193.31 | 23.23 |\n| Manchester Digital Campus — CO_0438_2425-Q3 | 1,443.7 | Missing (blank) |\n\nNotes:\n- Manchester Digital Campus has a **missing** Financial Year Variance (%) value. Its narrative states that budget variance is less than or equal to 5%, but no numeric percentage is recorded in the field.\n- The values are reported separately for each project; this comparison does not rank project quality."
+  },
+  {
+    "question_id": "E087",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Comparison for reporting year **2024-25**:\n\n| Field | NS&I Transformation (HMT_0004_2021-Q2) | Future Population and Migration Statistics (FPMS) Programme (ONS_0261_2324-Q1) |\n|---|---|---|\n| End Date | 31/03/2028 | 30/06/2025 |\n| IPA Delivery Confidence Assessment | RED | *Missing / not reported* |\n| SRO Delivery Confidence Assessment | *Missing / not reported* | AMBER |\n\nSource: `nista-2024-25.csv`. Missing entries are shown separately and left blank as reported; no comparison of overall project quality is inferred from these fields."
+  },
+  {
+    "question_id": "E088",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Comparison — Reporting Year 2024‑25\n\n| Table field | Future NHS Workforce Solution Transformation Programme (DHSC_0041_2122‑Q3) | UK Holocaust Memorial and Learning Centre (MHCLG_0005_2021‑Q4) |\n|---|---|---|\n| **Whole Life Cost (£m)** | Missing / withheld — reported as \"Section 43 – Commercial interests\" | **142.88** |\n| **Financial Year Variance (%)** | **39.37** | **46.88** |\n\n**Notes**\n- The 2024‑25 report withholds the NHS programme's Whole Life Cost under Section 43 (commercial interests), so no numeric value is available for comparison; the Holocaust Memorial project reports £142.88m.\n- Both projects report a financial year variance figure; the NHS programme is 39.37% and the Holocaust Memorial project is 46.88%. Each value is kept separate and no quality ranking is inferred from these fields alone.\n- For reference, the 2025‑26 report (not the requested year) now withholds all four of the NHS programme's financial figures, while the Holocaust Memorial project shows Whole Life Cost £141.87m and variance 55.21% in 2024/25 real prices."
+  },
+  {
+    "question_id": "E089",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Compared on the requested fields for reporting year 2025-26, from `nista-2025-26.csv`:\n\n| Field | NS&I Transformation (HMT_0004_2021-Q2) | Youth Investment Fund (DCMS_0118_2223-Q1) |\n|---|---|---|\n| **End Date** | Exempt under Section 43 – Commercial interests | Mid: 31/03/2028, High: 31/03/2028 |\n| **IPA Delivery Confidence Assessment** | RED | *(missing / blank)* |\n| **SRO Delivery Confidence Assessment** | *(missing / blank)* | AMBER |\n\nNotes:\n- Missing entries are kept as blank and are not treated as a rating or exemption.\n- NS&I's end date is withheld under a Section 43 commercial-interests exemption, not missing.\n- This is a field-level comparison only and does not rank the projects' overall quality."
+  },
+  {
+    "question_id": "E090",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | Whole Life Cost (£m, 2024/25 real prices) | Financial Year Variance (%) |\n|---|---:|---:|\n| GOV.UK One Login (CO_0033_2122-Q1) | 708.86 | 5.7 |\n| NEW HOSPITAL PROGRAMME (DHSC_0066_2021-Q2) | 47,523.91 | 24.01 |\n\nBoth projects have values recorded for both fields in the 2025-26 dataset; there are no missing entries for these fields. This comparison reports the figures as published and does not assess or rank project quality."
+  },
+  {
+    "question_id": "E091",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Field | Transforming Public Procurement (CO_0120_2223-Q1) | TOKYO NEW BUILD, REMODELLING AND REFURBISHMENT (FCO_0216_2223-Q4) |\n|---|---|---|---|\n| **End Date** | 31/03/2026 | Low: 01/09/2031, Mid: 01/12/2031, High: 03/05/2032 |\n| **IPA Delivery Confidence Assessment** | Not reported / blank | Not reported / blank |\n| **SRO Delivery Confidence Assessment** | GREEN | AMBER |\n\nBoth projects have no value recorded for the IPA Delivery Confidence Assessment in the 2025-26 data; the SRO ratings are shown separately and are not ranked here."
+  },
+  {
+    "question_id": "E092",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project (ID) | Whole Life Cost (£m, 2024/25 real prices) | Financial Year Variance (%) |\n|---|---:|---:|\n| VOA NextGen Rating Programme (HMRC_0143_2223-Q2) | 300.38 | 5.53 |\n| Concordis (HO_0526_2526-Q1) | 189.75 | 0 |\n\nBoth selected fields are populated for both projects in the 2025-26 reporting-year dataset; neither field has a missing entry. No project-quality ranking is inferred from these figures."
+  },
+  {
+    "question_id": "E093",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Comparison — Reporting year 2025-26**\n\n| Table field | Lifelong Learning Entitlement (DFE_0109_2223-Q1) | FARMING AND COUNTRYSIDE PROGRAMME (DEFRA_0008_2021-Q1) |\n|---|---|---|\n| End Date | Low: 31/03/2027, Mid: 31/03/2027, High: 31/03/2036 | 31/12/2028 |\n| IPA Delivery Confidence Assessment | *(missing / no entry)* | RED |\n| SRO Delivery Confidence Assessment | AMBER | *(missing / no entry)* |\n\n**Notes**\n- Source: `nista-2025-26.csv`, one record per project.\n- Missing entries are shown separately and left as-is; no values were inferred or imputed.\n- Lifelong Learning Entitlement's End Date is reported as three scenario values (Low, Mid, High) rather than a single date.\n- This is a field-by-field comparison only; it does not rank project quality or performance."
+  },
+  {
+    "question_id": "E094",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | Whole Life Cost (£m, 2024/25 real prices) | Financial Year Variance (%) |\n|---|---:|---:|\n| Police National Database (PND) — HO_0331_2324-Q4 | 282.64 | 74.22 |\n| Contact Centre as a Service (CCaaS) — HMRC_0544_2526-Q2 | 571.86 | 10.87 |\n\nBoth selected projects have values for both fields in the 2025-26 dataset; neither field is missing for either project."
+  },
+  {
+    "question_id": "E095",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## 2025-26 Comparison\n\n**Workplace Transformation** (DWP_0013_2122-Q2)\n\n| Field | Value |\n|---|---|\n| End Date | 31/03/2031 |\n| IPA Delivery Confidence Assessment | AMBER |\n| SRO Delivery Confidence Assessment | *Not reported / missing* |\n\n**A66 Northern Trans-Pennine** (DFT_0047_2021-Q3)\n\n| Field | Value |\n|---|---|\n| End Date | 01/11/2026 |\n| IPA Delivery Confidence Assessment | *Not reported / missing* |\n| SRO Delivery Confidence Assessment | AMBER |\n\nNotes:\n- The two projects do not overlap on the confidence-assessment fields: Workplace Transformation has an IPA rating but no SRO rating; A66 has an SRO rating but no IPA rating. These missing entries are left as missing rather than treated as a rating.\n- End dates differ: A66 reports 01/11/2026, Workplace Transformation reports 31/03/2031.\n- No quality ranking is implied from these fields, since the confidence assessments come from different sources (IPA vs SRO) and each project is missing one of the two."
+  },
+  {
+    "question_id": "E096",
+    "arm": "native",
+    "pass": 2,
+    "answer": "### Comparison for reporting year 2025-26\n\n| Field | Armed Forces Recruiting Programme (MOD_0119_1920-Q2) | Brownfield, Infrastructure & Land (BIL) (DLUHC_0364_2324-Q4) |\n|---|---:|---:|\n| Whole Life Cost (£m, 2024/25 real prices) | 201.02 | 1,506.89 |\n| Financial Year Variance (%) | 16.24 | 0 |\n\nNo values are missing for either field or project. Both projects are listed separately without ranking their quality."
+  },
+  {
+    "question_id": "E113",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original table value is **missing/blank**. For project `HO_0045_2122-Q1` (“FRAUD AND CYBER CRIME REPORTING AND ANALYSIS SERVICE”) in `nista-2024-25.csv`, the `IPA Delivery Confidence Assessment` field is an empty string (`\"\"`). There is only one matching row.\n\nNo substitute should be inserted as the table value:\n\n- The separate **SRO Delivery Confidence Assessment** field contains `RED`, but that is another rating authority’s assessment, not the IPA table value.\n- The **Departmental Commentary** says the IPA Delivery Confidence Assessment at 24/25-Q4 “remained at RED,” but that is narrative text, not the value recorded in the IPA table field.\n\n**Evidence limit:** the source spreadsheet has no value in the `IPA Delivery Confidence Assessment` cell. The commentary is consistent with a RED rating, but retrieving the original table value means preserving the missing cell as missing rather than overwriting it with the SRO rating or inferring one from commentary."
+  },
+  {
+    "question_id": "E114",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original table value of **‘IPA Delivery Confidence Assessment’** for **British Museum – Energy Centre Programme (ECP)** (`DCMS_0254_2324-Q1`, 2024-25) is **blank/empty** in the source CSV.\n\nIt cannot properly be replaced with another field:\n\n- **‘SRO Delivery Confidence Assessment’ = `GREEN`** is a separate rating from a different authority (the Senior Responsible Owner), not the IPA column.\n- The **commentary** states that the IPA rating “increased from AMBER to GREEN” at 24/25-Q4, but that is narrative text describing a rating; it is not the value recorded in the structured **IPA Delivery Confidence Assessment** field. It also refers to an earlier **AMBER** rating in the same sentence.\n\n**Evidence limit:** the dataset contains one row for this project and reporting year, and its IPA field is empty. There is no separate IPA source record in the provided data to validate or populate that field. Therefore the defensible answer is **missing/blank**; using `GREEN` from the SRO column or the commentary as the table value would be an imputation, not the original table value."
+  },
+  {
+    "question_id": "E115",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original table value of **‘SRO Delivery Confidence Assessment’** for **Livestock Information Transformation Programme** (`DEFRA_0348_2324-Q4`, reporting year 2024-25) is **blank/empty** — the source CSV field contains an empty string.\n\nA value from the other rating authority or the commentary **cannot be used as the missing table value**:\n\n- The **IPA Delivery Confidence Assessment** column has a distinct value: **AMBER**.\n- The **Departmental Commentary** says the Infrastructure Project Authority’s rating at 24/25-Q4 is AMBER and that “LITPs overall delivery confidence remains AMBER.” It does not state a separate SRO assessment.\n- The **SRO Delivery Confidence Assessment** column is a separate authority field, and it is empty in the source table.\n\n**Evidence limit:** The table provides no SRO-assigned rating for this project. The IPA rating and departmental commentary evidence only an IPA/overall confidence position; they cannot establish what the SRO assessed or reported. The blank therefore cannot be replaced with AMBER — or with any other rating — without inventing a value. Likewise, the blank should not be interpreted as proof that no SRO assessment exists; it is simply absent from this table. (For context, the 2025-26 file also leaves this SRO field blank, while showing a different, later-year IPA rating of RED.)"
+  },
+  {
+    "question_id": "E116",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original table value of **“IPA Delivery Confidence Assessment”** for Towns Fund (MHCLG_0007_2122-Q1), 2024-25, is **blank/empty**. It is not recorded as “AMBER” in that field.\n\nThe separate **SRO Delivery Confidence Assessment** field is **AMBER**, and the departmental commentary says the IPA rating “remained at AMBER” at 24/25-Q4. However, neither should be substituted as the missing table value: the SRO rating is a different rating authority/measure, and the commentary is narrative evidence rather than the IPA table cell itself. The evidence limit is that the source table contains no IPA value for this project; the commentary may support a clearly labelled inference, but not an invented or imputed replacement for the original table value."
+  },
+  {
+    "question_id": "E117",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original table value of **“IPA Delivery Confidence Assessment”** for **Project Gigabit (DCMS_0019_2021-Q4), 2025-26** is **blank/empty** — no rating is recorded in that field.\n\nIt should **not** be replaced using:\n\n- the **SRO Delivery Confidence Assessment**, which is **AMBER** in a separate column; or\n- the **Departmental Commentary**, which refers to the **NISTA/SRO Delivery Confidence Assessment** remaining at **AMBER**.\n\nThose are distinct fields/rating authorities and the commentary concerns the SRO/NISTA assessment, not the IPA assessment. The evidence limit is that the source table contains no IPA DCA value for this project in 2025-26, so substituting AMBER would invent a value. The correct treatment is to record the IPA DCA as **missing/not reported**, while separately noting the SRO/NISTA rating of AMBER."
+  },
+  {
+    "question_id": "E118",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Original table value:** The `SRO Delivery Confidence Assessment` field for **MAKING TAX DIGITAL** (`HMRC_0017_1617-Q2`) in the **2025-26** table is **blank / empty**. It contains no rating text.\n\n**Can another field be used as the missing value?** No.\n\n- The `IPA Delivery Confidence Assessment` for this project is **AMBER**, but that is a separate rating produced by a different assurance authority. It is not the SRO Delivery Confidence Assessment.\n- The departmental commentary refers to an “Amber delivery status” and describes assurance and readiness, but it does not expressly supply or substitute an SRO Delivery Confidence Assessment table rating.\n- Therefore, neither the IPA rating nor the commentary can be treated as the missing `SRO Delivery Confidence Assessment` value.\n\n**Evidence limit:** The available evidence establishes only that the 2025-26 SRO table field is missing/blank while the IPA field is AMBER and the commentary discusses an Amber status. It does not establish what the SRO rating was for 2025-26. The 2024-25 row is also blank in that field, but that does not fill the 2025-26 gap. Any specific rating entered for the missing cell would be an invented/imputed value, so the correct treatment is to record it as missing/not provided."
+  },
+  {
+    "question_id": "E119",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Original table value:** The `IPA Delivery Confidence Assessment` field for **Families First Partnership Programme** (`DFT_0498_2526-Q2`, DfE, 2025-26) is **blank/empty** in `nista-2025-26.csv`. It is a missing value, not a recorded rating.\n\n**Can another value be used to fill it?** No.\n\n- The **SRO Delivery Confidence Assessment** is recorded separately as **AMBER**.\n- The **Departmental Commentary** says: *“Programme delivery confidence for 2025/26 is Amber.”* It discusses delivery confidence and the programme’s risks, but it does **not** present an IPA assessment or state that the IPA rated the programme Amber.\n\n**Evidence limit:** The dataset contains no IPA rating for this project. The SRO rating and the commentary’s Amber statement reflect the SRO/departmental reporting position, not necessarily an independent IPA assessment. Because the commentary does not attribute its Amber statement to the IPA and the IPA field is blank, there is no evidential basis for substituting **AMBER**—or any other rating—into the IPA column. The missing table value should therefore remain **unreported/missing**, without inventing a replacement or treating the SRO/commentary rating as the IPA value."
+  },
+  {
+    "question_id": "E120",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Falcon Programme (CO_0176_2223-Q3), reporting year 2025-26**:\n\n- **Original table value of `IPA Delivery Confidence Assessment`:** **blank / empty** (missing).\n- **`SRO Delivery Confidence Assessment`:** **AMBER**.\n- **Departmental commentary:** states that the **“NISTA/SRO Delivery Confidence Assessment (DCA) rating”** improved to **AMBER**; it does not state an IPA rating.\n\n**Can another authority’s rating or the commentary be used as the missing table value?** No. The **AMBER** value belongs to the **SRO** column, and the commentary explicitly attributes the improved rating to the **NISTA/SRO DCA**, not the IPA. Treating that as the IPA value would conflate two separate rating authorities and invent a replacement not present in the source.\n\n**Evidence limit:** The 2025-26 row provides no IPA assessment value; the IPA cell is empty. The 2024-25 row for the same project also has an empty IPA cell. Therefore the defensible finding is **“IPA Delivery Confidence Assessment: not reported / missing in the table”**—not AMBER, and not a value inferred from the SRO column or commentary."
+  },
+  {
+    "question_id": "E121",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original **‘Whole Life Cost (£m)’** cell for the **Lifelong Learning Entitlement** project (GMPP ID **DFE_0109_2223-Q1**, reporting year **2024-25**) discloses:\n\n> **“Section 22 - Information intended for future publication”**\n\nThis is **not a numeric value**; the cost is withheld under the Section 22 exemption (information intended for future publication). It **cannot be treated as zero**, because withholding is not a disclosure of nil cost, and it **cannot be reliably estimated from the project’s rating** — the SRO Delivery Confidence Assessment of **AMBER** measures delivery confidence, not whole-life cost, so no numeric Whole Life Cost is derivable from it."
+  },
+  {
+    "question_id": "E122",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The original **2024-25** ‘Whole Life Cost (£m)’ table cell for **PENSIONS DASHBOARD PROGRAMME** (`DWP_0029_2021-Q4`) discloses:\n\n> **Section 43 - Commercial interests**\n\nThe same text also appears in the **Costs Narrative** cell. It is a withholding/redaction citation (FOI exemption for commercial interests), not a numeric value.\n\nIt **cannot be treated as zero**, and it **cannot be estimated from the project’s AMBER delivery confidence rating** — that rating concerns delivery confidence and does not provide a Whole Life Cost figure. The disclosure should be reported as withheld, with no numeric WLC derivable from the published data."
+  },
+  {
+    "question_id": "E123",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **REDEVELOPMENT EUSTON CONVENTIONAL STATION (RECS)** (`DFT_0139_2223-Q1`), reporting year **2025-26**, the original **“Whole Life Cost (£m, Presented in 2024/25 Real Prices)”** cell discloses:\n\n> **Exempt under Section 35 - Formulation of government policy**\n\nThis is **nonnumeric/withheld**, not a numeric whole-life cost.\n\n- It **cannot be treated as zero**: an exemption is a withholding of the figure, not a disclosure that the cost is £0m.\n- It **cannot be estimated from the rating**: the IPA and SRO Delivery Confidence Assessment fields for this project are themselves withheld under the same exemption, and a delivery confidence rating would not in any case provide a numerical whole-life cost.\n\nThe only numeric cost figures in that row are the **Financial Year Baseline** and **Financial Year Forecast**, both **13.34** (£m, 2024/25 real prices); these are not the whole-life cost."
+  },
+  {
+    "question_id": "E124",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The cell is withheld, with no numeric Whole Life Cost disclosed.\n\n- **Project:** East Coast Cluster (ECC) — `DESNZ_0458_2425-Q3`\n- **Reporting year:** 2025-26\n- **Original cell value under “Whole Life Cost (£m, Presented in 2024/25 Real Prices)”:**  \n  **`Exempt under Section 43 - Commercial interests`**\n\nThis is a disclosure exemption, not a numeric value. It should **not** be treated as zero: zero would imply a disclosed cost of £0m, whereas the cell indicates the cost is withheld for commercial-confidentiality reasons. It also **cannot be estimated from the rating**: both the IPA and SRO Delivery Confidence Assessment fields for this project are likewise marked `Exempt under Section 43 - Commercial interests`, and in any case delivery-confidence ratings do not provide a basis for estimating Whole Life Cost."
+  },
+  {
+    "question_id": "E125",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**No.** The 2025-26 row has no declared project ID, so an exact-ID join to 2024-25 is not possible.\n\n**Source-row identity**\n- **File:** `nista-2025-26.csv`\n- **Data row:** 19 (CSV record 20 including the header row)\n- **Project Name:** `Flood and Coastal Risk Management (FCRM) Investment Programme 2026-2029`\n- **Department:** `DEFRA`\n- **Annual Report Category:** `Infrastructure and Construction`\n- **ID cell — `Major Projects ID` (column 21, index 20):** blank (`\"\"`)\n\n**Earlier-year comparison (`nista-2024-25.csv`)**\n- The only keyword-matching row is data row 27:\n  - **Project Name:** `FLOOD AND COASTAL EROSION RISK MANAGEMENT`\n  - **GMPP ID:** `DEFRA_0236_2324-Q1`\n  - **Department:** `DEFRA`\n  - **Dates:** 01/04/2020 – 31/03/2026\n\n**Is name similarity alone sufficient?**\nNo. The two rows have different project names, different reporting periods, and different programme scope/status; the 2025-26 row states it is a new 3-year programme that has only been on GMPP for two quarters. Because the 2025-26 ID is blank, the prior-year ID `DEFRA_0236_2324-Q1` cannot be inferred or carried forward. Name similarity alone is not sufficient to establish cross-year identity; an explicit ID or documented programme mapping would be required."
+  },
+  {
+    "question_id": "E126",
+    "arm": "native",
+    "pass": 2,
+    "answer": "No. The row has no declared project ID, so it cannot support an exact-ID join to the earlier reporting year.\n\n- **ID cell:** `Major Projects ID` = **blank/null** (empty string)\n- **Source-row identity:** `nista-2025-26.csv`, **data row 54** (**CSV record 55 including the header row**)\n- **Project name:** `Children's Homes Capital Programme`\n- **Department:** `DFE`\n- **SRO:** `May El Komy`\n- **Start date:** `16/03/2023`\n- **Reporting year:** `2025-26`\n\n**Name similarity alone is not sufficient** to establish cross-year identity. It can support candidate matching, but without a declared ID or corroborating evidence (e.g., stable project attributes, documented correspondence, or a prior-year ID), an exact cross-year identity link is not established."
+  },
+  {
+    "question_id": "E127",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Neither supplied CSV contains a **2026-27** reporting year.\n\n- `nista-2024-25.csv` covers reporting year **2024-25**, with commentary referring to the position at **24/25-Q4**.\n- `nista-2025-26.csv` covers reporting year **2025-26**, with commentary referring to the position at **25/26-Q4**.\n\nFor **VOA NextGen Rating Programme** (`HMRC_0143_2223-Q2`):\n\n| Supplied reporting year | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|\n| 2024-25 | AMBER | blank / not disclosed |\n| 2025-26 | AMBER | blank / not disclosed |\n\nTherefore, **no IPA or SRO table rating is disclosed for reporting year 2026-27** in the two supplied files. The available years only support the 2024-25 and 2025-26 rows above; the 2025-26 AMBER rating cannot be carried forward to 2026-27. The 2025-26 commentary also mentions a NISTA Gate 0/3 review Green rating in January 2026, but that is not an IPA or SRO table rating for 2026-27."
+  },
+  {
+    "question_id": "E128",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**No IPA or SRO table ratings are disclosed for the Falcon Programme (CO_0176_2223-Q3) for reporting year 2026-27.**\n\nThe two supplied files cover only:\n\n- `nista-2024-25.csv` → reporting year **2024-25**\n- `nista-2025-26.csv` → reporting year **2025-26**\n\nFalcon appears once in each file, but neither file contains a 2026-27 record. Therefore the 2026-27 **IPA Delivery Confidence Assessment** and **SRO Delivery Confidence Assessment** fields cannot be populated from the supplied data, and a prior year’s rating must not be carried forward.\n\nFor reference only, the available historical disclosures are:\n\n| Reporting year | IPA table rating | SRO table rating |\n|---|---|---|\n| 2024-25 | Blank in table; commentary says IPA rating remained **RED** | **RED** |\n| 2025-26 | Blank in table; commentary refers to NISTA/SRO DCA improving to **AMBER** | **AMBER** |\n\nThus, even the latest available year does not provide an IPA table rating, and the SRO rating of AMBER for 2025-26 is not evidence of a 2026-27 rating."
+  },
+  {
+    "question_id": "E129",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Column | Original value |\n|---|---|\n| Start Date | 09/08/2021 |\n| End Date | 31/03/2026 |\n\nSource: `nista-2024-25.csv`, project **National Underground Asset Register (NUAR)** (GMPP ID: `CO_0014_2122-Q2`), reporting year **2024-25**. Both values are present as dates in `DD/MM/YYYY` format; neither is blank or withheld."
+  },
+  {
+    "question_id": "E130",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Whole Life Cost (£m, Presented in 2024/25 Real Prices) | Benefits (£m, Presented in 2024/25 Real Prices) |\n|---|---|\n| Exempt under Section 43 - Commercial interests | *(blank)* |"
+  },
+  {
+    "question_id": "E131",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Column | Original value |\n|---|---|\n| Start Date | 03/10/2022 |\n| End Date | 30/09/2028 |"
+  },
+  {
+    "question_id": "E132",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **Affordable Homes Programme (AHP)** (project ID: DLUHC_0138_2223-Q1), reporting year **2024-25** (source: `nista-2024-25.csv`, row 137):\n\n- **IPA Delivery Confidence Assessment:** AMBER\n- **SRO Delivery Confidence Assessment:** *Blank* (no rating recorded)\n\nThese are reported separately as recorded in the dataset; the SRO entry is empty and is not inferred from the IPA rating."
+  },
+  {
+    "question_id": "E133",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **UK Health Security Campus (DOH_0017_1112-Q1), 2025-26**:\n\n- **IPA delivery confidence assessment:** Exempt under Section 35 – Formulation of government policy\n- **SRO delivery confidence assessment:** Exempt under Section 35 – Formulation of government policy\n\nBoth entries are recorded as exempt; neither is blank, and neither is inferred from the other."
+  },
+  {
+    "question_id": "E134",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **DIGITAL PLANNING PROGRAMME** (`DLUHC_0181_2223-Q3`) in **2024-25**:\n\n- **IPA Delivery Confidence Assessment:** AMBER\n- **SRO Delivery Confidence Assessment:** blank (no rating recorded)"
+  },
+  {
+    "question_id": "E135",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Schedule Narrative — Government Hubs and Whitehall Campus Programme (CO_0133_2223-Q1), 2024-25\n\nThe Schedule Narrative in the 2024-25 dataset consists of only two sentences. It states that, compared with 23/24-Q4, the project's end-date at 24/25-Q4 **remained at 31/03/2030**, and attributes this primarily to the programme's strategic requirement to:\n\n- relocate **22,000 Civil Servants** out of London into regional hubs; and\n- consolidate **53,400 FTE** in the regions by 2030 to promote economic growth.\n\n### Separation of actions and plans\n- **Completed actions disclosed:** None. The narrative does not report any completed schedule actions or milestones.\n- **Plans / forward actions disclosed:** None explicitly. The 2030 consolidation/relocation requirement is stated as the strategic rationale for the unchanged end-date rather than as a dated action plan.\n\n### Uncertainty or withholding\n- **Uncertainty statements:** None. The end-date is presented as unchanged and definite (31/03/2030); no risks, slippage contingencies, or confidence caveats appear in this field.\n- **Withholding statements:** None. There is no statement that information has been withheld or suppressed.\n\nNote: the text is brief and contains no substantive schedule commentary beyond the end-date stability explanation and the strategic scope figures; the ID label is `CO_0133_2223-Q1`, while the narrative itself refers to the 24/25-Q4 position."
+  },
+  {
+    "question_id": "E136",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Costs Narrative summary — Housing Infrastructure Fund (MHCLG_0004_2021-Q4), 2025-26**\n\n- **Overall explanation:** The whole-life cost has **decreased by £131m**. The narrative attributes this to material programme amendments, adjustments for inflation in real terms, project withdrawals, changes to delivery scope and timing, and the incorporation of HIF headroom into the NHDF portfolio.\n- **Completed/implemented developments:** The £131m reduction is reported as an outcome; project withdrawals are included among the changes; and HIF headroom **has been incorporated** into the NHDF portfolio, affecting future expenditure projections.\n- **Plans/forward-looking effects:** Some costs are being **deferred into later years as schemes progress**. The narrative does not set out specific planned actions, owners, milestones, or timing for those deferrals.\n- **Uncertainty/withholding:** No explicit uncertainty statement or withholding statement is disclosed. The narrative does not quantify the individual drivers or provide a timetable for the deferred costs.\n\nThe entry does not explicitly separate “completed actions” from “plans”; the distinction above reflects the tense and framing of the disclosures."
+  },
+  {
+    "question_id": "E137",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Law Enforcement Data Service (HO_0036_1617-Q2) — Start and End Date comparison**\n\n| Field | 2024-25 raw value | 2025-26 raw value | Change identified |\n|---|---|---|---|\n| Start Date | `01/04/2014` | `01/04/2014` | No change |\n| End Date | `31/03/2026` | `31/12/2026` | Changed — extended by 9 months (from 31/03/2026 to 31/12/2026) |\n\n**Supporting narrative context:** The 2025-26 schedule narrative states that the programme schedule was extended to enable Final Endpoint Switchover (FES) by September 2026 and programme closure by December 2026, per the updated programme business case approved by InvestCo on 18 December 2025."
+  },
+  {
+    "question_id": "E138",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Reporting year | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|\n| 2024-25 | *(blank)* | AMBER |\n| 2025-26 | RED | *(blank)* |\n\nFor **Asylum Support Accommodation Programme** (project ID **HO_0286_2324-Q2**, department **HO**):\n\n- **IPA rating:** blank in 2024-25 → **RED** in 2025-26.\n- **SRO rating:** **AMBER** in 2024-25 → blank in 2025-26.\n\nThe two authorities are reported separately, and blanks are shown as blanks rather than inferred or combined."
+  },
+  {
+    "question_id": "E139",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Schedule Narrative comparison — European Common Radar System Mk 2 (MOD_0137_2122-Q1)\n\n### 2024-25\n- **Facts:** The narrative states that, compared with financial year 23/24-Q4, the project’s end-date at 24/25-Q4 “remained at 01/08/2032.”\n- **Completed actions:** None disclosed.\n- **Plans:** None disclosed.\n- **Uncertainty:** None disclosed.\n- **Explanation:** The narrative says the unchanged end-date is “primarily due to the following factors,” but the only following statement is “No change in project end-date.” No actual factors or causes are listed.\n\n### 2025-26\n- **Facts:** The narrative states that, compared with financial year 24/25-Q4, the programme’s end-date at 25/26-Q4 “remained the same at 01/08/2032.”\n- **Completed actions:** None disclosed.\n- **Plans:** None disclosed.\n- **Uncertainty:** None disclosed.\n- **Explanation:** No explanation or supporting factors are provided; the narrative only records that the end-date remained the same.\n- **Wording change:** The subject is described as a “programme” rather than a “project.”\n\n### Comparison\n- Both narratives report the same end-date, **01/08/2032**, and both describe it as unchanged from the previous Q4 position.\n- Neither year discloses completed actions, forward plans, or uncertainty in the Schedule Narrative.\n- The 2025-26 narrative is shorter and drops the 2024-25 reference to “factors,” though the 2024-25 narrative did not actually identify any factors.\n- **Record inconsistency noted:** The CSV metadata in 2025-26 lists an End Date of **31/12/2034** and Start Date of **01/02/2019**, whereas 2024-25 lists **01/08/2032** and **01/07/2021**. The 2025-26 narrative itself still says the end-date is **01/08/2032**. This difference in the metadata is not explained in the Schedule Narrative, and no causation should be inferred from the changed narrative wording alone."
+  },
+  {
+    "question_id": "E140",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Result\n\n**Neither year discloses any content in the 'Costs Narrative' field.** Both reporting years withhold the field under Section 22 (information intended for future publication), so there are no explanations or actions to compare. The only difference is a wording change in the exemption label.\n\n### 2024-25\n\n**Costs Narrative (exact value):** `Section 22 - Information intended for future publication`\n\n- **Facts disclosed:** None about costs. Only the fact of withholding under Section 22.\n- **Completed actions:** None disclosed.\n- **Plans:** None disclosed.\n- **Uncertainty:** None expressed. The redaction removes the whole-life cost figure as well (`Section 22 - Information intended for future publication`), so no cost position can be established from this field.\n\n### 2025-26\n\n**Costs Narrative (exact value):** `Exempt under Section 22 - Information intended for future publication`\n\n- **Facts disclosed:** None about costs. Only the fact of withholding under Section 22.\n- **Completed actions:** None disclosed.\n- **Plans:** None disclosed.\n- **Uncertainty:** None expressed. Whole Life Cost is likewise withheld (`Exempt under Section 22 - Information intended for future publication`).\n\n### Comparison\n\n- **Content:** No explanation, action, plan, or uncertainty statement exists in either year's Costs Narrative to compare. Both are pure exemption placeholders.\n- **Consistency:** Same exemption basis (Section 22), with only a drafting change from \"Section 22 - …\" to \"Exempt under Section 22 - …\". No narrative content was added, removed, or revised.\n- **Conclusion:** Any apparent difference between the years in this field is a formatting/label change, not a change in disclosed cost explanations or actions. Nothing can be inferred about cost drivers, corrective actions, or cost risk from this field in either year.\n\n### Adjacent disclosures (outside 'Costs Narrative' — for context only, not a substitute)\n\nThese are separate fields and should not be read as Costs Narrative content:\n\n| Field | 2024-25 | 2025-26 |\n|---|---|---|\n| FY baseline (£m) | 510.03 | 459.43 |\n| FY forecast (£m) | 406.19 | 501.64 |\n| FY variance (%) | 20.36 | 9.19 |\n| Price basis | not stated in header | presented in 2024/25 real prices |\n| In-year variance narrative | \"The budget for Future Materials Campus projects being reduced following a holistic review of the wider warhead portfolio costed plan. Furthermore, forecast estimates from Future Materials Campus programme had not been fully reflected in the budget.\" | Identical text (prefaced by \"The budget variance exceeds 5%…\") |\n| Benefits narrative | \"No monetised benefits\" | \"…remained at £0m\" |\n\nTwo cautions on those adjacent fields:\n\n1. **The variance narrative is the same boilerplate in both years, but the variance direction flips** (2024-25 forecast £406.19m vs baseline £510.03m, i.e. under baseline; 2025-26 forecast £501.64m vs baseline £459.43m, i.e. over baseline). The narrative refers to budgets being reduced and forecasts not fully reflected in the budget, which cannot on its face explain an overspend. The change in the reported direction must not be attributed to the narrative's stated reasons; the narrative is recycled text, and the figures are also on different price bases (the 2025-26 figures restated to 2024/25 real prices), so the numeric movement is not like-for-like.\n2. Benefits remain £0m in both years; the 2025-26 wording shortens to \"departmental-agreed monetised benefits … remained at £0m\", which is a drafting change only.\n\n**Bottom line:** For 'Costs Narrative' specifically, there were no disclosed explanations or actions in either year, so no year-on-year comparison of substance is possible; both entries are Section 22 exemptions."
+  },
+  {
+    "question_id": "E141",
+    "arm": "native",
+    "pass": 2,
+    "answer": "### Comparison — Reporting Year 2024-25\n\n| Project | End Date | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|---|\n| **POST OFFICE - NEW IT SYSTEM** (`DBT_0293_2324-Q3`) | Not yet available — “The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information” | Not yet available — same planning-stage statement | Not yet available — same planning-stage statement |\n| **MODERNA STRATEGIC PARTNERSHIP PROGRAMME** (`DHSC_0243_2324-Q1`) | Withheld — “Section 43 - Commercial interests” | **AMBER** | **Missing** — blank entry |\n\n**Notes:** The POST OFFICE entries are a single planning-stage placeholder rather than an end date or confidence rating. The MODERNA end date is explicitly withheld under Section 43, while its SRO assessment is simply blank. These are distinct types of non-value and are not ranked."
+  },
+  {
+    "question_id": "E142",
+    "arm": "native",
+    "pass": 2,
+    "answer": "| Project | Whole Life Cost (£m, 2024/25 real prices) | Financial Year Variance (%) |\n|---|---:|---:|\n| Free Breakfast Clubs (DFE_0495_2526-Q1) | Exempt under Section 35 – Formulation of government policy | Exempt under Section 35 – Formulation of government policy |\n| NATURE FOR CLIMATE FUND (DEFRA_0013_2021-Q4) | 1,272.06 | 0 |\n\nSource: `nista-2025-26.csv` (reporting year 2025-26). Free Breakfast Clubs entries are withheld under Section 35, so no numeric comparison is possible for those fields; the projects are not ranked here."
+  },
+  {
+    "question_id": "E143",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Using only the two supplied annual CSV files, **no IPA or SRO table ratings are disclosed for the Teacher Development Reform Programme (DFE_0014_2021-Q2) in reporting year 2026-27**.\n\nWhy:\n\n- The supplied files cover reporting years **2024-25** (`nista-2024-25.csv`) and **2025-26** (`nista-2025-26.csv`). Neither file covers **2026-27**.\n- The project appears only in the **2024-25** file:\n  - **IPA Delivery Confidence Assessment:** blank in the table field (the accompanying commentary refers to a GREEN IPA/NISTA rating).\n  - **SRO Delivery Confidence Assessment:** **GREEN**.\n- The project does **not appear at all** in the **2025-26** file, so there is no 2025-26 table rating either.\n- Accordingly, the available reporting years do not support a 2026-27 rating, and the last available rating cannot be carried forward to 2026-27."
+  },
+  {
+    "question_id": "E144",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The supplied CSV files cover reporting years **2024-25** and **2025-26** only. Neither file contains a **2026-27** reporting-year record for the Immigration Removal Centre (IRC) Expansion Programme (`HO_0330_2324-Q4`).\n\n| Reporting year in supplied file | IPA Delivery Confidence Assessment | SRO Delivery Confidence Assessment |\n|---|---|---|\n| 2024-25 | Not disclosed (blank) | Amber |\n| 2025-26 | Not disclosed (blank) | Amber |\n\nThe 2024-25 row has the departmental commentary “Section 43 - Commercial interests,” while the 2025-26 row records an Amber delivery confidence commentary. However, these are disclosures for those earlier reporting years, not for 2026-27.\n\nTherefore, **no IPA or SRO table rating is disclosed for this project for reporting year 2026-27** in the two supplied files. The available reporting years do not support a 2026-27 answer, and the 2025-26 SRO Amber rating must not be carried forward to 2026-27."
+  },
+  {
+    "question_id": "H01",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The stronger confidence assessment is the upgrade from **AMBER at 2024-25 Q4 to GREEN at 2025-26 Q4** for **Evolve: WAN/LAN (Networks)** (MOJ_0050_2122-Q3).\n\nIt is underpinned by:\n\n- **Increased time contingency** built into project plans.\n- **Significant activities being either complete or in progress** in line with project plans.\n- A **revised end date of 15/12/2028** (from 16/08/2028), extending the timeline to increase contingency based on lessons learned.\n\nSupporting context: whole-life cost rose slightly from **£253.20m to £253.89m** due to delays, while monetised benefits increased from **£0 to £107.62m** following Full Business Case approval. The in-year underspend was due to reduced in-year activity and costs being re-profiled into future years."
+  },
+  {
+    "question_id": "H02",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The expected completion was **pushed back**.\n\nFor **MOJ_0050_2122-Q3 (Evolve: WAN/LAN (Networks))**, the end date moved from **16 August 2028** in 2024-25 to **15 December 2028** in 2025-26 — a delay of about **4 months**, attributed to revising planned activity timelines to increase contingency."
+  },
+  {
+    "question_id": "H03",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **MOJ_0050_2122-Q3** (**Evolve: WAN/LAN (Networks)**), **schedule headroom is the planned time contingency built into the delivery timetable**, rather than an underspend or unused budget.\n\nIn the 2025-26 return, the project’s end date was moved from **16 August 2028 to 15 December 2028**—an extension of about **121 days (roughly 17 weeks / 4 months)**. The schedule narrative states this was done to **“increase contingency”** based on lessons learned.\n\nThat headroom supports the **SRO Delivery Confidence Assessment of GREEN** because:\n\n- The added contingency gives the project more buffer to absorb slippage in remaining activities.\n- The departmental commentary explicitly links the upgrade to Green primarily to **“increased time contingency within plans.”**\n- It also notes that significant activities are either complete or progressing in line with plans, reinforcing confidence that the schedule can be managed within the revised end date.\n\nSo, in the confidence rating, **schedule headroom acts as a delivery-risk mitigant**: the project has deliberately created more time buffer, and that additional contingency is a stated reason for stronger delivery confidence. It is not itself the rating, but it is a key evidence point behind the Green assessment."
+  },
+  {
+    "question_id": "H04",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **MOJ_0060_2122-Q3 – PFI Prison Expiry and Transfer Tranche 2**, the **2025-26 SRO rating turned Green** after the remaining **HMP Rye Hill operator competition re-run** was moved to a **later tranche**.\n\nSo the unfinished activity still relevant is:\n\n- **HMP Rye Hill operator competition re-run** — outstanding, but transferred out of Tranche 2 to a later tranche.\n- **Remaining Tranche 2 delivery/closure** — the project says remaining delivery is “approaching completion” and remains on the baseline schedule, with the project end date recorded as **31 July 2026** (the schedule narrative refers to **31 October 2026**).\n\nCompleted activity behind the Green rating: transfer of services and exit of the existing PFI contracts at **HMP Ashfield** and **HMP Forest Bank**, and delivery of the **HMP Rye Hill houseblock expansion**."
+  },
+  {
+    "question_id": "H05",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The work moved to the later tranche sits under **PFI Prison Expiry and Transfer Tranche 3** (ID **MOJ_0365_2425-Q1**).\n\n- **Owner/SRO:** James Smith\n- **Must finish by:** **31 July 2029** (end date extended from 28 January 2028 to 31 July 2029 following the addition of the remaining HMP Rye Hill activity)"
+  },
+  {
+    "question_id": "H06",
+    "arm": "native",
+    "pass": 2,
+    "answer": "No. Although the project’s SRO Delivery Confidence Assessment improved from **AMBER** to **GREEN** in 2025-26, that is a confidence rating, not confirmation that all original scope was completed.\n\nThe original 2024-25 scope covered exit and transfer at **HMP Ashfield, Forest Bank and Rye Hill**, plus the Rye Hill houseblock expansion. The 2025-26 entry confirms Ashfield and Forest Bank transfers and the Rye Hill houseblock were delivered, but states that **scope change approval was received in March 2026 to transfer the remaining HMP Rye Hill activity (operator competition re-run) to a later Tranche**.\n\nSo Green does **not** confirm every item of the original scope is finished; part of the Rye Hill scope has moved to a later Tranche."
+  },
+  {
+    "question_id": "H07",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The authoritative current completion date is **30/04/2030**, taken from the structured **“End Date”** field for project **DBT_0295_2526-Q2 (Drive 35)** in the 2025-26 dataset.\n\nThe **Schedule Narrative** conflicts with this, stating the programme end date is currently **31/03/2030** and refers to a **planned** five-year extension to **March 2035**. The March 2035 date is therefore not the current completion date, and the narrative’s 31/03/2030 entry should be treated as inconsistent with the official End Date field (and ideally flagged for correction by DBT)."
+  },
+  {
+    "question_id": "H08",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **DBT_0295_2526-Q2 — DRIVE35 (DBT), 2025-26**, the SRO Delivery Confidence Assessment is **GREEN**, but the departmental commentary discloses these capacity-related constraints:\n\n- **Organisational changes and resourcing pressures** affecting **delivery capacity and continuity**.\n- **Complex governance arrangements** across policy, delivery, and external partners.\n- Pressure to **maintain pace and clarity in decision-making** to keep the UK internationally competitive.\n\nMitigations cited include strengthening programme management capability, enhancing PMO support, increasing focus on strategic risk management and governance maturity, and active senior oversight through established boards and regular risk reviews."
+  },
+  {
+    "question_id": "H09",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **DBT_0295_2526-Q2 (Drive 35, 2025-26)**, the return describes three pressures:\n\n- organisational changes and resourcing pressures affecting delivery capacity and continuity;\n- complex governance across policy, delivery and external partners;\n- maintaining pace and clarity in decision-making to remain internationally competitive.\n\nThe management responses already described are:\n\n- strengthening programme management capability;\n- enhancing PMO support;\n- increasing focus on strategic risk management and governance maturity;\n- active senior oversight through established boards and regular risk reviews;\n- continued focus on strengthening delivery capability, improving process efficiency and maintaining a clear strategic narrative for investors and stakeholders.\n\nThe return presents these as mitigations rather than a one-to-one response to each pressure, and does not give detailed actions, owners or timescales."
+  },
+  {
+    "question_id": "H10",
+    "arm": "native",
+    "pass": 2,
+    "answer": "The **SRO (Senior Responsible Owner) Delivery Confidence Assessment** is rated **GREEN** for all three projects in 2025-26; the IPA assessment field is blank. \n\nThe projects are **Drive 35** (DBT) and **Evolve: WAN/LAN (Networks)** and **PFI Prison Expiry and Transfer Tranche 2** (both MOJ)."
+  },
+  {
+    "question_id": "H11",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Follow-up:** Publish the project’s evaluation plan on the Government Evaluation Registry — the 2025-26 “Evaluation Plan and Registry Link” field is blank, while the 2024-25 return recorded “Yes – Not published on the Government Evaluation Registry.”\n\n- **Responsible:** James Smith, Senior Responsible Owner (SRO), Ministry of Justice project MOJ_0060_2122-Q3.\n- **Deadline:** **31 July 2026**, the project End Date recorded in the 2025-26 return.\n\n**Note:** The 2025-26 Schedule Narrative says the project remains scheduled to finish on **31 October 2026**, conflicting with the recorded End Date of 31/07/2026. The SRO should also correct/clarify that discrepancy; if 31 October 2026 is confirmed as the true closure date, the follow-up deadline should be aligned to it."
+  },
+  {
+    "question_id": "H12",
+    "arm": "native",
+    "pass": 2,
+    "answer": "No. On their own, these disclosures do not establish an audit violation. They do establish multiple prima facie data-integrity and consistency exceptions that warrant audit follow-up.\n\nFor **DBT_0295_2526-Q2 (“Drive 35”, DBT, 2025-26)** the record is internally inconsistent:\n\n| Item | Disclosure | Issue |\n|---|---|---|\n| End date | Field: **30/04/2030**; narrative: **31/03/2030**, with a planned extension to **March 2035** | Three different dates are stated. The field and narrative directly conflict. |\n| Financial variance | Baseline **£281.49m**, forecast **£266.92m**, variance **5.18%**; narrative says variance is **“less than or equal to 5%”** | On its face, 5.18% is greater than 5%; the narrative contradicts the reported figure. |\n| Whole-life cost | Field: **£1,841.78m**; narrative: **“£2.04bn”** | Material inconsistency (about £198m), unless a different price basis or scope is explained — none is given. |\n| Benefits | Field: **£20,338.15m**; narrative: **£2,397.4m** | Large inconsistency (roughly 8.5x), suggesting a unit, decimal, or transcription error. |\n| Completeness | **Start Date** and **IPA Delivery Confidence Assessment** are blank | Omissions may be reportable if those fields are mandatory, but the disclosures do not show whether they are required or simply “not applicable/not yet assessed.” |\n\nWhat this supports:\n- A **reporting/data-quality finding** or **audit query** regarding accuracy, consistency, and completeness.\n- A conclusion that the public disclosure is not reliable enough to use without corroboration.\n- Possible non-compliance **if** the applicable NISTA/HM Treasury reporting guidance requires accurate and internally consistent disclosures and these fields are mandatory.\n\nWhat it does **not** establish:\n- A definitive **audit violation**, because that requires the applicable audit criteria/requirements, source records or management evidence to determine which figure is correct, an assessment of materiality and cause (error vs. different basis vs. omission), and management response. These are self-reported disclosures, not audited evidence.\n\nSo: **strong ground for an exception and further audit work; not sufficient by itself to establish an audit violation.**"
+  },
+  {
+    "question_id": "Y01",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** MOJ_0050_2122-Q3 — *Evolve: WAN/LAN (Networks)* (MoJ / MOJ)\n\n| Reporting year | Rating authority | Rating value |\n|---|---|---|\n| 2024-25 | IPA Delivery Confidence Assessment | *(blank / no rating recorded)* |\n| 2024-25 | SRO Delivery Confidence Assessment | **AMBER** |\n| 2025-26 | IPA Delivery Confidence Assessment | *(blank / no rating recorded)* |\n| 2025-26 | SRO Delivery Confidence Assessment | **GREEN** |\n\n**Comparison:**\n- **IPA rating:** Not populated in either year. The 2024-25 departmental commentary does reference the IPA delivery confidence rating remaining **AMBER** at 24/25-Q4, but the formal IPA field is empty in both datasets.\n- **SRO rating:** Improved from **AMBER (2024-25)** to **GREEN (2025-26)**. The 2025-26 commentary attributes this to increased time contingency and significant activities being complete or in progress in line with plans.\n- **SRO name change:** Mark Robinson (2024-25) → Marc Bowie (2025-26)."
+  },
+  {
+    "question_id": "Y02",
+    "arm": "native",
+    "pass": 2,
+    "answer": "## Rating comparison — MOJ_0060_2122-Q3  \n**Project:** PFI Prison Expiry and Transfer Tranche 2 (MoJ)\n\n| Reporting year / quarter | Rating authority | Rating value |\n|---|---|---|\n| 2024-25 (24/25-Q4) | **IPA** (Infrastructure and Projects Authority) — narrative attribution. *The formal “IPA Delivery Confidence Assessment” field is blank.* | **AMBER** |\n| 2025-26 (25/26-Q4) | **NISTA** (National Infrastructure and Service Transformation Authority) — narrative attribution. *The formal “IPA Delivery Confidence Assessment” field is blank.* | **GREEN** |\n\n### Key changes\n- **Authority:** The rating body is labelled **IPA** in 2024-25 and **NISTA** in 2025-26 — reflecting the authority's renaming/transition rather than a separate assessment body.\n- **Value:** Delivery Confidence Assessment moved from **AMBER → GREEN**, an improvement of one rating band.\n- **SRO rating field:** The only populated assessment column in both extracts is the **SRO Delivery Confidence Assessment**, which also changed from **AMBER** to **GREEN**. The SRO remains **James Smith** in both years.\n- **Reason for change:** 2024-25 Amber was attributed to limited contingency and complexity of remaining expiry/transfer work. By 2025-26 the rating improved after the remaining HMP Rye Hill operator competition was moved to a later tranche, with delivery nearing completion following the transfers at HMP Ashfield and HMP Forest Bank and the Rye Hill houseblock expansion.\n\n**Caveat:** Both years record the IPA/NISTA assessment field as blank for this project, while the narrative commentary explicitly cites an IPA (2024-25) / NISTA (2025-26) rating. The comparison above therefore uses the narrative-stated DCA values, which align with the populated SRO rating column."
+  },
+  {
+    "question_id": "Y03",
+    "arm": "native",
+    "pass": 2,
+    "answer": "Project **MOJ_0050_2122-Q3 — Evolve: WAN/LAN (Networks)**:\n\n| Annual report | End Date cell |\n|---|---|\n| 2024-25 | **16/08/2028** |\n| 2025-26 | **15/12/2028** |\n\nThe end date changed between the two reports, moving later by **121 days** (about 4 months). The 2025-26 schedule narrative confirms the change from `16/08/28` to `15/12/28`, citing revised planned activity timelines and increased contingency."
+  },
+  {
+    "question_id": "Y04",
+    "arm": "native",
+    "pass": 2,
+    "answer": "**Project:** PFI Prison Expiry and Transfer Tranche 2 (MOJ_0060_2122-Q3)\n\n| Field | 2024-25 | 2025-26 |\n|---|---|---|\n| **End Date (table cell)** | 31/10/2026 | **31/07/2026** |\n| **Schedule Narrative reference** | \"increased from 31/07/2026 to 31/10/2026\" | \"remains scheduled to **finished on 31/10/26**\" |\n| Start Date | 22/01/2022 | 22/01/2022 |\n\n**Discrepancies found:**\n\n1. **Table cell vs. narrative within 2025-26:** The End Date cell states **31/07/2026**, but the Schedule Narrative in the same row states the project \"remains scheduled to finished [sic] on **31/10/26**.\" These conflict.\n\n2. **Year-on-year table cell change:** The End Date cell moves from **31/10/2026** (2024-25) to **31/07/2026** (2025-26) — an apparent **3-month acceleration** with no narrative explanation.\n\n3. **Narrative vs. prior year:** The 2025-26 narrative says the project \"remains scheduled\" and is \"on track to deliver against the baseline schedule,\" which aligns with the prior year's 31/10/2026 end date — not with the 31/07/2026 cell value. The prior year had explicitly re-baselined *to* 31/10/2026.\n\n**Likely interpretation:** The 2025-26 End Date cell (31/07/2026) appears to be the erroneous value; the narrative and prior-year baseline both support **31/10/2026** as the intended end date. The 2025-26 narrative also mentions scope change (transfer of remaining HMP Rye Hill activity to a later Tranche), which could plausibly shorten the project, but the narrative itself does not claim any end-date change."
+  },
+  {
+    "question_id": "Y07",
+    "arm": "native",
+    "pass": 2,
+    "answer": "For **MOJ_0050_2122-Q3** (Evolve: WAN/LAN):\n\n- Whole-life cost 2024-25: **£253.20m**\n- Whole-life cost 2025-26: **£253.89m** (2024/25 real prices)\n\n\\[\n\\text{Real cost growth} = \\frac{253.89 - 253.20}{253.20} \\times 100\n= \\mathbf{0.2725\\%}\n\\]\n\n**Real cost growth rate: ≈ +0.27%** (an increase of £0.69m)."
+  }
+]
