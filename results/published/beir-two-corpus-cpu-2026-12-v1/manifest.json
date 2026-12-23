@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "beir-two-corpus-cpu-2026-12",
+  "status": "complete",
+  "public_label": "SciFact and NFCorpus CPU rerun",
+  "created_at": "2026-12-23",
+  "scope": "retrieval_quality_only",
+  "measured_build": {
+    "cortrix_core_sha": "e4c5c6acaeea448e742f54f0be5d165637326699",
+    "description": "Cortrix core main as of 2026-12-22. Not a release. The server binary was built from this commit and placed in the v1.0.0-rc.2 container image."
+  },
+  "datasets": [
+    {
+      "name": "scifact",
+      "corpus_docs": 5183,
+      "judged_queries": 300,
+      "selected_queries": 300,
+      "qrels_rows": 339,
+      "split": "test",
+      "query_subset_sha256": "26cc483d5ed08c9559e5f99948281accbb9aac17b8c2ea6e1e857286d9ebd684",
+      "archive_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+      "note": "Full corpus, every judged test query.",
+      "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+    },
+    {
+      "name": "nfcorpus",
+      "corpus_docs": 3633,
+      "judged_queries": 323,
+      "selected_queries": 323,
+      "qrels_rows": 12334,
+      "split": "test",
+      "query_subset_sha256": "f3950f7914eaf889ccceeaa0c7d53c787e674db1e442f8fa07ff8d2aec991d44",
+      "archive_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+      "note": "Full corpus, every judged test query.",
+      "archive_sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+    }
+  ],
+  "arms": [
+    {
+      "id": "cross_encoder_rerank",
+      "public_display_label": "Embedding + Reranking",
+      "runner_profile": "bge_m3_rerank_baseline_v2",
+      "description": "Dense retrieval fused with BM25, then a bge-reranker-v2-m3 cross-encoder. No LLM stage at ingest or query time."
+    }
+  ],
+  "cells": {
+    "declared_count": 2,
+    "scorecards": [
+      "nfcorpus-cross-encoder-rerank.json",
+      "scifact-cross-encoder-rerank.json"
+    ]
+  },
+  "source_locks": {
+    "cortrix_core_sha": "e4c5c6acaeea448e742f54f0be5d165637326699",
+    "public_runner_sha": "9490520c24a96ed97b80073ed3ebab096b80550b",
+    "public_runner_content_sha256": "8dd3844ff43ed454bea8b24bf74b317b2fe7654ca289588c6b7447bad638eeb8",
+    "public_profiles_content_sha256": "e86f6fab488a70183b1b8540cee548fdcf3033b640d9a57e7e26c336ef79c012",
+    "source_equivalence": "The queries were sent by a separate script, identified by content hash. For every query it sent the retrieval parameters the published bge_m3_rerank_baseline_v2 profile sends at --top-k 10: top_k 50, rerank true, rag_fusion false, route complex, explain true, namespaces as a list. The scores were then computed from the stored responses with the published runner's own functions for query selection, document collapse, recall and nDCG. The script differs in that it keeps four queries in flight, uses a 180 s client timeout, and would retry a failed query once; no query failed or was retried.",
+    "measuring_runner_content_sha256": {
+      "all_cells": "96baa3c10f4bbca020355dca14289fcae17e8e80402c6863c6e5447bebbfedf2"
+    }
+  },
+  "protocol": {
+    "top_k": 10,
+    "retrieval_depth": 50,
+    "metric_cutoffs": [
+      10
+    ],
+    "query_mode": "four queries in flight; the August round sent one at a time",
+    "request_timeout_seconds": 180,
+    "models": {
+      "embedding": "bge-m3",
+      "reranker": "bge-reranker-v2-m3",
+      "format": "ONNX",
+      "precision": "int8",
+      "content_sha256": {
+        "bge-m3/model.onnx": "2237f770aad5c71bbc1fc2d361a57f9a37400574cc9eff32626f0cdb49234730",
+        "bge-m3/tokenizer.json": "249df0778f236f6ece390de0de746838ef25b9d6954b68c2ee71249e0a9d8fd4",
+        "bge-reranker-v2-m3/model.onnx": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d",
+        "bge-reranker-v2-m3/tokenizer.json": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3"
+      }
+    },
+    "hardware": {
+      "class": "bare-metal dual-socket server, container limited to 16 CPUs and 16 GiB",
+      "cpu": "2 x Intel Xeon Silver 4110",
+      "memory_gb": 187,
+      "accelerator": "none"
+    },
+    "percentile_algorithm": "nearest rank: the ceil(p*n)-th smallest observation"
+  },
+  "artifacts": {
+    "readme": "README.md",
+    "summaries": "summaries.json",
+    "reproduction": "reproduction.md",
+    "checksums": "checksums.sha256",
+    "scorecards": "scorecards/"
+  },
+  "limitations": [
+    "The gain over August cannot be attributed to any single change. Between the two rounds the build moved by 445 commits, the models went from fp32 to int8, the client went from one query at a time to four in flight, the container was limited to 16 CPUs, and the corpora were ingested again.",
+    "Two of the four August corpora were measured again. FiQA and Quora were not, so this is not a statement about BEIR as a whole. In August, reranking lowered nDCG@10 on Quora; whether it still does was not measured.",
+    "One ingest per corpus and one pass over the queries. The August bundle measured a spread of about 0.001-0.003 nDCG between two ingests of the same corpus; both nDCG differences here are well above it. The August round did not keep per-query results, so no paired test against it is possible.",
+    "Measured at top_k=10 with a retrieval depth of 50. Deeper cutoffs were not scored.",
+    "Latency was recorded while other workloads shared the host and with four queries in flight. It is here for completeness and must not be read as server performance or compared with August.",
+    "The build is a commit on main, not a release. The container is the v1.0.0-rc.2 image with the server binary replaced by one built from the measured commit.",
+    "These are maintainer-reported measurements, not an independent rerun. This bundle reports one arm and is not the full set of request shapes tried in the round."
+  ],
+  "not_evidence_of": [
+    "answer quality of any system built on top of retrieval",
+    "production throughput, latency or capacity under concurrent load",
+    "security, privacy or compliance properties",
+    "competitive ranking against other retrieval systems",
+    "business outcomes of any kind"
+  ]
+}
