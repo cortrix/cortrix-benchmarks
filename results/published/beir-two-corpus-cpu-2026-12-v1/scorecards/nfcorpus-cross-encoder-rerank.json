@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "beir-two-corpus-cpu-2026-12",
+  "status": "complete",
+  "dataset": "nfcorpus",
+  "split": "test",
+  "arm": "cross_encoder_rerank",
+  "public_display_label": "Embedding + Reranking",
+  "runner_profile": "bge_m3_rerank_baseline_v2",
+  "namespaces": {
+    "count": 1,
+    "shares_namespaces_with_sibling_arms": false,
+    "note": "One namespace per corpus, ingested for this round without any LLM stage. One file per document: the title, a blank line, then the text."
+  },
+  "query_subset": {
+    "judged_queries": 323,
+    "selected_queries": 323,
+    "selection_rule": "judged qrels ids for the split, sorted lexicographically, truncated",
+    "sha256": "f3950f7914eaf889ccceeaa0c7d53c787e674db1e442f8fa07ff8d2aec991d44"
+  },
+  "counts": {
+    "corpus_docs": 3633,
+    "judged_queries": 323,
+    "qrels_rows": 12334,
+    "requested_queries": 323,
+    "evaluated_queries": 323,
+    "missing_query_text": 0,
+    "query_failures": 0
+  },
+  "metrics": {
+    "recall_at_10": 0.1678,
+    "ndcg_at_10": 0.3431
+  },
+  "latency_ms": {
+    "mean": 17572.2,
+    "p50": 17879.7,
+    "p95": 22065.8,
+    "min": 7023.8,
+    "max": 25896.5,
+    "count": 323,
+    "definition": "one end-to-end HTTP query per selected query, measured client-side, four in flight, on a host shared with other workloads",
+    "percentile_algorithm": "nearest rank: the ceil(p*n)-th smallest observation",
+    "comparison_scope": "not comparable with any other cell"
+  },
+  "validity": {
+    "scientific": {
+      "status": "VALID",
+      "reason": "Every selected query was evaluated with no missing query text, no request failures and no retries."
+    },
+    "feature_completeness": {
+      "status": "PASS",
+      "reason": "The arm ran the stages its profile declares; no reranker failure or degraded route was reported."
+    }
+  },
+  "hardware": {
+    "class": "bare-metal dual-socket server, container limited to 16 CPUs and 16 GiB",
+    "cpu": "2 x Intel Xeon Silver 4110",
+    "memory_gb": 187,
+    "accelerator": "none",
+    "embedding_execution_provider": "cpu",
+    "reranker_execution_provider": "cpu"
+  },
+  "source_locks": {
+    "cortrix_core_sha": "e4c5c6acaeea448e742f54f0be5d165637326699",
+    "public_runner_sha": "9490520c24a96ed97b80073ed3ebab096b80550b",
+    "public_runner_content_sha256": "8dd3844ff43ed454bea8b24bf74b317b2fe7654ca289588c6b7447bad638eeb8",
+    "public_profiles_content_sha256": "e86f6fab488a70183b1b8540cee548fdcf3033b640d9a57e7e26c336ef79c012",
+    "source_equivalence": "The queries were sent by a separate script, identified by content hash. For every query it sent the retrieval parameters the published bge_m3_rerank_baseline_v2 profile sends at --top-k 10: top_k 50, rerank true, rag_fusion false, route complex, explain true, namespaces as a list. The scores were then computed from the stored responses with the published runner's own functions for query selection, document collapse, recall and nDCG. The script differs in that it keeps four queries in flight, uses a 180 s client timeout, and would retry a failed query once; no query failed or was retried.",
+    "measuring_runner_content_sha256": "96baa3c10f4bbca020355dca14289fcae17e8e80402c6863c6e5447bebbfedf2"
+  },
+  "protocol": {
+    "top_k": 10,
+    "retrieval_depth": 50,
+    "metric_cutoffs": [
+      10
+    ],
+    "query_mode": "four queries in flight; the August round sent one at a time",
+    "request_timeout_seconds": 180,
+    "source_document_id_mapping": "BEIR corpus id from document metadata, de-duplicated by document id at best rank",
+    "task_drain": "every ingest task reached a terminal state before the first query"
+  },
+  "provenance": {
+    "measured_window": "2026-12-23/2026-12-23",
+    "scope_boundary": "retrieval_quality_only",
+    "reingested": true
+  },
+  "comparability": {
+    "prior_bundle": "beir-four-corpus-cpu-2026-08",
+    "prior_cell": "nfcorpus-cross-encoder-rerank",
+    "directly_comparable": true,
+    "reason": "Same corpus archive, same query subset, same retrieval parameters and same metric cutoff. Build, model precision, client concurrency, CPU limit and ingest all differ, so read the difference as the sum of all of them, never as the effect of the build alone."
+  },
+  "limitations": [
+    "The gain over August cannot be attributed to any single change. Between the two rounds the build moved by 445 commits, the models went from fp32 to int8, the client went from one query at a time to four in flight, the container was limited to 16 CPUs, and the corpora were ingested again.",
+    "Two of the four August corpora were measured again. FiQA and Quora were not, so this is not a statement about BEIR as a whole. In August, reranking lowered nDCG@10 on Quora; whether it still does was not measured.",
+    "One ingest per corpus and one pass over the queries. The August bundle measured a spread of about 0.001-0.003 nDCG between two ingests of the same corpus; both nDCG differences here are well above it. The August round did not keep per-query results, so no paired test against it is possible.",
+    "Measured at top_k=10 with a retrieval depth of 50. Deeper cutoffs were not scored.",
+    "Latency was recorded while other workloads shared the host and with four queries in flight. It is here for completeness and must not be read as server performance or compared with August.",
+    "The build is a commit on main, not a release. The container is the v1.0.0-rc.2 image with the server binary replaced by one built from the measured commit.",
+    "These are maintainer-reported measurements, not an independent rerun. This bundle reports one arm and is not the full set of request shapes tried in the round."
+  ],
+  "models": {
+    "embedding": "bge-m3",
+    "reranker": "bge-reranker-v2-m3",
+    "format": "ONNX",
+    "precision": "int8",
+    "content_sha256": {
+      "bge-m3/model.onnx": "2237f770aad5c71bbc1fc2d361a57f9a37400574cc9eff32626f0cdb49234730",
+      "bge-m3/tokenizer.json": "249df0778f236f6ece390de0de746838ef25b9d6954b68c2ee71249e0a9d8fd4",
+      "bge-reranker-v2-m3/model.onnx": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d",
+      "bge-reranker-v2-m3/tokenizer.json": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3"
+    }
+  },
+  "llm": null,
+  "arm_config": {
+    "rerank": true,
+    "llm_rerank": false,
+    "route": "complex",
+    "rag_fusion": false,
+    "llm_rerank_top_n": null,
+    "explain": true
+  },
+  "dataset_archive_sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+}
